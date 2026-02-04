@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SEO Analyzer - Intent-Based Content Analysis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>SEO Analyzer</h1>
+      <p class="subtitle">Analyze your content's intent coverage across the purchase journey</p>
+    </header>
+
+    <main>
+      <section class="input-section">
+        <h2>Enter URLs to Analyze</h2>
+        <p class="help-text">Add 1-5 page URLs to analyze their CT/BV scores and purchase stage alignment</p>
+
+        <form id="url-form">
+          <div id="url-inputs">
+            <div class="url-row">
+              <input type="url" name="url" placeholder="https://example.com/page" required>
+              <input type="text" name="label" placeholder="Label (optional)">
+              <button type="button" class="remove-btn" onclick="removeRow(this)" disabled>-</button>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" id="add-url-btn" onclick="addUrlRow()">+ Add URL</button>
+            <button type="submit" id="analyze-btn">Analyze</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Analyzing pages...</p>
+      </section>
+
+      <section id="results" class="results-section hidden">
+        <h2>Analysis Results</h2>
+
+        <div id="summary" class="summary-card">
+          <h3>Coverage Summary</h3>
+          <div class="coverage-grid" id="coverage-grid"></div>
+          <p id="coverage-text"></p>
+        </div>
+
+        <div class="results-table-wrapper">
+          <table id="results-table">
+            <thead>
+              <tr>
+                <th>Page</th>
+                <th>CT Score</th>
+                <th>BV Score</th>
+                <th>Stage</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="results-body"></tbody>
+          </table>
+        </div>
+
+        <div id="details-section" class="details-section"></div>
+      </section>
+
+      <section id="error" class="error-section hidden">
+        <p id="error-message"></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>CT = Category Truth (educational content) | BV = Brand Value (promotional content)</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

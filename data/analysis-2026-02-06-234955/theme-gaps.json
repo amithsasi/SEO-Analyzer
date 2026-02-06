@@ -1,0 +1,51 @@
+{
+  "analysis_id": "analysis-2026-02-06-234955",
+  "themes_by_stage": {
+    "Trigger": {
+      "spicedrop.co.in": [],
+      "www.spiceliquid.com": [],
+      "www.sprig.co.in": []
+    },
+    "Consider": {
+      "spicedrop.co.in": [],
+      "www.spiceliquid.com": [],
+      "www.sprig.co.in": []
+    },
+    "Search/Choose": {
+      "spicedrop.co.in": [
+        "company information and brand story"
+      ],
+      "www.spiceliquid.com": [],
+      "www.sprig.co.in": []
+    },
+    "Buy": {
+      "spicedrop.co.in": [
+        "individual spice extract products",
+        "vanilla extracts",
+        "spice blend products",
+        "herb products",
+        "product catalog"
+      ],
+      "www.spiceliquid.com": [],
+      "www.sprig.co.in": []
+    }
+  },
+  "gaps": [],
+  "stage_gaps": [
+    {
+      "stage": "Trigger",
+      "your_strength": "missing",
+      "strongest_competitor": "none",
+      "competitor_strength": "missing",
+      "priority": "High"
+    },
+    {
+      "stage": "Consider",
+      "your_strength": "missing",
+      "strongest_competitor": "none",
+      "competitor_strength": "missing",
+      "priority": "High"
+    }
+  ],
+  "created_at": "2026-02-06T18:22:14.140Z"
+}

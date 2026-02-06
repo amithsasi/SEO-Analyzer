@@ -1,0 +1,549 @@
+{
+  "analysis_id": "analysis-2026-02-07-001214",
+  "brand_content": {
+    "culinaryconnections.co": {
+      "pages": [],
+      "stage_coverage": {
+        "Trigger": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        },
+        "Consider": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        },
+        "Search/Choose": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        },
+        "Buy": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        }
+      }
+    },
+    "www.holylama.com": {
+      "pages": [
+        {
+          "url": "https://www.holylama.com",
+          "title": "Holylama",
+          "ct_score": 5,
+          "bv_score": 95,
+          "stage": "Buy",
+          "ct_reasoning": "This is purely a product catalog/e-commerce page with no educational content about spice extracts, oleoresins, or category problems. It's entirely focused on specific products, pricing, and 'buy now' actions. There's no explanation of liquid spice benefits, usage guidance, or category education - just product listings with prices and purchase buttons.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.holylama.com/category/holy-lama-natural-handmade-soap",
+          "title": "Holy Lama",
+          "ct_score": 5,
+          "bv_score": 95,
+          "stage": "Buy",
+          "ct_reasoning": "This is purely a product catalog/shopping page with no educational content about liquid spice extracts, oleoresins, or category-wide problems. It shows product listings with prices and 'click here' purchase buttons, focusing entirely on brand-specific products and transactional elements. There's no education about dosage anxiety, purity paradox, ritual void, or any category truths - just product names, prices, and purchase pathways.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.holylama.com/category/Holylama-Naturals-Body-Care",
+          "title": "Holy Lama",
+          "ct_score": 5,
+          "bv_score": 95,
+          "stage": "Buy",
+          "ct_reasoning": "This is a pure product catalog/e-commerce page with navigation menus, product listings, and pricing (Face Wash 185.00/-, Hand Wash 185.00/-, Shower Gel 195.00/-). It contains zero educational content about liquid spice extracts, category problems like the 'purity paradox' or 'dosage anxiety', or any information that would help users understand the category. This is entirely transactional content focused on Holy Lama's specific products and pricing, making it almost purely Brand Value with minimal Category Truth.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.holylama.com/category/Holylama-Naturals-Hair-Care",
+          "title": "Holy Lama",
+          "ct_score": 5,
+          "bv_score": 95,
+          "stage": "Buy",
+          "ct_reasoning": "This is purely a product catalog page showing specific Holy Lama products with pricing and purchase options. There is zero educational content about liquid spice extracts, category problems like the Purity Paradox or Dosage Anxiety, or any teaching about oleoresins vs powders. It's entirely focused on brand-specific products, sizes, and pricing to facilitate immediate purchase decisions.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.holylama.com/category/holylama-naturals-skin-care",
+          "title": "Holy Lama",
+          "ct_score": 5,
+          "bv_score": 95,
+          "stage": "Buy",
+          "ct_reasoning": "This is purely a product catalog/e-commerce page showing Holy Lama's natural skincare products with prices and purchase options. There's no educational content about category problems, spice extract usage, or general knowledge. It's entirely focused on brand-specific products, pricing, and direct purchase functionality. The content addresses 'Why this brand? Why now?' with product listings and pricing rather than any category education.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.holylama.com/category/Naturals-bathoils",
+          "title": "Holy Lama",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product catalog page showing specific Holy Lama bath oil products with prices and purchase options. There's no educational content about bath oils as a category, no explanation of benefits or how to choose between options. It's purely transactional commerce content focused on Holy Lama's specific product lineup and pricing. The content assumes users already know they want bath oils and are ready to purchase from this specific brand.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.holylama.com/category/Holylama-Naturals-Aromatherapy",
+          "title": "Holy Lama",
+          "ct_score": 5,
+          "bv_score": 95,
+          "stage": "Buy",
+          "ct_reasoning": "This is a pure navigation/commerce page with zero educational content about liquid spice extracts, oleoresins, or category problems like the purity paradox, dosage anxiety, or ritual void. Contains only product categories, brand navigation, and commerce elements with no explanation of what spice extracts are or how they solve cooking problems. Completely brand-focused commercial content.",
+          "aligned": false,
+          "success": true
+        },
+        {
+          "url": "https://www.holylama.com/category/Holylama-Naturals-Herbal-Flavoured-Tea",
+          "error": "Claude analysis failed: 429 {\"type\":\"error\",\"error\":{\"type\":\"rate_limit_error\",\"message\":\"This request would exceed your organization's rate limit of 30,000 input tokens per minute (org: 8d81d774-dd8b-46d5-8f93-bc018fcfc1cd, model: claude-sonnet-4-20250514). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://www.anthropic.com/contact-sales to discuss your options for a rate limit increase.\"},\"request_id\":\"req_011CXsJp9rtgaHJSxPExMQXf\"}",
+          "success": false
+        },
+        {
+          "url": "https://www.holylama.com/category/Holy-Lama-Natural-Air-Fresheners",
+          "error": "Claude analysis failed: 429 {\"type\":\"error\",\"error\":{\"type\":\"rate_limit_error\",\"message\":\"This request would exceed your organization's rate limit of 30,000 input tokens per minute (org: 8d81d774-dd8b-46d5-8f93-bc018fcfc1cd, model: claude-sonnet-4-20250514). For details, refer to: https://docs.claude.com/en/api/rate-limits. You can see the response headers for current usage. Please reduce the prompt length or the maximum tokens requested, or try again later. You may also contact sales at https://www.anthropic.com/contact-sales to discuss your options for a rate limit increase.\"},\"request_id\":\"req_011CXsJpSKbVWmrctSiF5oUF\"}",
+          "success": false
+        },
+        {
+          "url": "https://www.holylama.com/category/Holy-Lama-Fragrances",
+          "title": "Holy Lama",
+          "ct_score": 5,
+          "bv_score": 95,
+          "stage": "Buy",
+          "ct_reasoning": "This is purely a brand navigation page with product categories and contact information. It provides zero educational content about liquid spice extracts, category problems like the 'purity paradox' or 'dosage anxiety', or how-to guidance. The content is entirely focused on Holy Lama's specific product catalog and company branding, making it almost exclusively Brand Value focused.",
+          "aligned": false,
+          "success": true
+        },
+        {
+          "url": "https://www.holylama.com/category/Natural-Hygiene-Floor-Cleaner",
+          "title": "Holy Lama",
+          "ct_score": 5,
+          "bv_score": 95,
+          "stage": "Buy",
+          "ct_reasoning": "This is purely a product catalog/e-commerce page with product names, prices, and purchase buttons. There's zero educational content about category problems (like the purity paradox, dosage anxiety, or ritual void). No explanation of what spice extracts are, how to use them, or why liquid format exists. It's entirely transactional - showing specific Holy Lama products with pricing to drive immediate purchase decisions.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.holylama.com/category/Holy-Lama-Spice-Extract",
+          "title": "Holy Lama",
+          "ct_score": 5,
+          "bv_score": 95,
+          "stage": "Buy",
+          "ct_reasoning": "This is a pure product catalog page with no educational content about liquid spice extracts, oleoresins, or category problems. It's entirely focused on specific Holy Lama products with prices and purchase options. There's no content addressing the Purity Paradox, Dosage Anxiety, Ritual Void, or any other category truths. This is designed for users who already understand the category and are ready to make a purchase decision.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.holylama.com/about",
+          "title": "Holy LamaAbout Us",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a pure brand story page focused entirely on Holy Lama's company history, founder background, manufacturing credentials, and brand differentiation. It contains no educational content about liquid spice extracts, the category problems, or how-to information. The content is designed to build brand trust and credibility with details about ISO/GMP certification, all-women enterprise story, and 70+ years of heritage - all brand-specific value propositions that help convert prospects already considering purchase.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.holylama.com/HolylamaRange",
+          "title": "Holy LamaHolylama Range",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a comprehensive product catalog page listing Holy Lama's entire range with specific product names, features, and benefits. It contains minimal category education about liquid spice extracts, oleoresins, or addressing category-wide problems like the 'purity paradox' or 'dosage anxiety.' Instead, it focuses heavily on brand-specific products, their unique formulations, and positioning Holy Lama as the solution across multiple categories (fragrances, skincare, spice extracts, etc.). The content assumes users already understand the category and are ready to explore specific brand offerings.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.holylama.com/news",
+          "title": "Holy LamaNews & Updates",
+          "ct_score": 95,
+          "bv_score": 5,
+          "stage": "Trigger",
+          "ct_reasoning": "This content is almost purely educational, providing general beauty tips and home remedies that address category-wide problems (hair care, skin care, body care) without focusing on specific product features or brand differentiators. While it mentions Holy Lama products as ingredients in DIY recipes, the core value is teaching natural beauty techniques that could work with any similar products. The content addresses the fundamental consumer question 'Is this for me? Do I have this problem?' by educating about natural beauty solutions.",
+          "aligned": true,
+          "success": true
+        }
+      ],
+      "stage_coverage": {
+        "Trigger": {
+          "count": 1,
+          "strength": "strong",
+          "avg_ct": 95
+        },
+        "Consider": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        },
+        "Search/Choose": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        },
+        "Buy": {
+          "count": 12,
+          "strength": "weak",
+          "avg_ct": 8
+        }
+      }
+    },
+    "www.sprig.co.in": {
+      "pages": [
+        {
+          "url": "https://www.sprig.co.in",
+          "title": "Sprig Official Online Store - Buy Premium Gourmet Products – SPRIG",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is Sprig's homepage focused almost entirely on brand positioning ('finest gourmet ingredients'), product showcase with specific pricing, and conversion optimization (discounts, free shipping, COD). There's minimal category education about oleoresins, liquid extracts, or solving category-wide problems. The content assumes users already understand the product category and are ready to evaluate Sprig specifically as a brand choice. Even the blog recipes are brand-centric, featuring Sprig products rather than educating about the broader category of liquid spice extracts.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.sprig.co.in/products/extract-of-natural-bourbon-vanilla-100-ml",
+          "title": "SPRIG Natural Bourbon Vanilla Extract, 50 ml| Made with Madagascar Vanilla Beans| 100% Alcohol Free | Pure, Gluten Free, Non-GMO | For Baking & Cooking",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a highly brand-focused product page with minimal category education. While it mentions vanilla being the world's second most expensive spice and briefly touches on extraction processes, the vast majority of content is dedicated to Sprig's specific product features (alcohol-free, Madagascar beans, proprietary process), pricing, product variants, customer reviews, and purchase-oriented elements. The content assumes the user already understands vanilla extracts and is ready to make a purchase decision rather than educating about category-wide topics like extraction methods, vanilla types, or addressing the broader category truths around liquid extracts.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.sprig.co.in/products/bhut-jolokia-sauce-120-g",
+          "title": "Buy Sprig Bhut Jolokia Hot Sauce Online – SPRIG",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a pure product purchase page for Sprig's Bhut Jolokia Hot Sauce with heavy focus on specific brand features (75,000 Scoville units, Ghost Pepper branding, Sprig quality claims), pricing, add-to-cart functionality, and brand-specific product details. While it mentions some general applications (chicken wings, curries), the content is entirely centered around convincing users to buy this specific Sprig product rather than educating about the hot sauce category broadly. The page assumes users already understand hot sauces and are ready to purchase.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.sprig.co.in/products/classic-salted-caramel-290-g",
+          "title": "Buy Sprig Milk Based Salted Caramel Spread - No Plam Oil – SPRIG",
+          "ct_score": 5,
+          "bv_score": 95,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product purchase page focused entirely on Sprig's specific salted caramel spread. Contains detailed product specifications, pricing, customer reviews, and purchase functionality. No educational content about the broader category of sweet spreads or general cooking knowledge. Purely transactional and brand-specific content designed to convert browsers into buyers.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.sprig.co.in/products/natural-extract-of-cocoa-for-baking-and-beverages",
+          "title": "Sprig Natural Extract of Cocoa for Baking and Beverages – SPRIG",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page focused almost entirely on Sprig's specific cocoa extract with detailed product features, pricing, sizes, and brand-specific benefits. While it mentions some basic usage applications (baking, beverages), it doesn't educate about the category problems like the 'purity paradox' or 'dosage anxiety' that plague liquid extracts. The content assumes the user already understands what natural extracts are and is ready to purchase this specific brand's solution.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.sprig.co.in/products/gourmet-six-pepper-medley-85-g",
+          "title": "Buy Sprig Gourmet Six Pepper Medley, 85 g Mix of Peppercorns Around the World – SPRIG",
+          "ct_score": 25,
+          "bv_score": 75,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product purchase page heavily focused on Sprig brand-specific features (ceramic-glass grinder bottle, specific pricing, brand positioning as 'gourmet'). While it provides some category education about different pepper types and applications, the primary intent is conversion with pricing, add-to-cart functionality, customer reviews, and detailed brand-specific product specifications. The content assumes the user already understands they want a pepper blend and is now deciding on this specific Sprig product.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.sprig.co.in/products/italian-seasoning-40g",
+          "title": "Sprig Gourmet Italian Seasoning, 40g – SPRIG",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page focused entirely on one specific brand's Italian seasoning blend. Content is dominated by product specifications, pricing, ingredient lists, and brand-specific features like 'freeze-dried herbs' and 'More Herbs & Less Salt' positioning. While it mentions general applications (pasta, pizza), these are presented as selling points for this specific product rather than educational content about Italian seasoning as a category. No discussion of category problems, comparison of different approaches, or general education about herb blends.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.sprig.co.in/products/vanilla-bean-paste-with-seeds-125gm",
+          "title": "Vanilla Bean Paste With Seeds – SPRIG",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page focused entirely on one specific brand's vanilla bean paste with detailed product features, pricing, size options, and customer reviews. There's minimal educational content about vanilla extracts as a category - it doesn't address the broader category problems like the Purity Paradox, Dosage Anxiety, or Ritual Void. Instead it emphasizes brand-specific benefits like 'VISUAL FLAIR,' 'UNIQUE EXTRACTION PROCESS,' and 'AWARD WINNER' status, making it primarily brand value content designed to convert users who already understand they want vanilla paste.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.sprig.co.in/products/sprig-seasoning-combo-italian-seasoning-peri-peri-seasoning",
+          "title": "Sprig Seasoning combo - Italian Seasoning & Peri Peri Seasoning, 105g – SPRIG",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a pure product page focused entirely on Sprig's specific seasoning combo with detailed product descriptions, pricing, ingredients, and purchase functionality. There's no educational content about seasoning categories, cooking techniques, or addressing broader category problems. The content assumes users already know they want seasoning blends and are evaluating this specific Sprig product offering.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.sprig.co.in/products/combo-pack-habanero-55ml-premium-woodaged-hot-sauce-mango-jalapeno-60ml-jalapeno-salsa-sauce-55ml-pack-of-4-225ml-1",
+          "title": "Sprig Small Sauce Combo Pack - Habanero 55ml Premium Woodaged Hot Sauce, Mango Jalapeno 60ml & Jalapeno Salsa Sauce 55ml (Pack of 4) 225ml – SPRIG",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is purely product-focused content with detailed product descriptions, pricing, specific features, and purchase functionality. There's no educational content about hot sauce categories, no problem-solving information, and no general category guidance. It's entirely about Sprig's specific combo pack with ingredient lists, applications, and direct purchase prompts - classic conversion-focused content.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.sprig.co.in/products/combo-pack-habanero-55ml-premium-wood-pack-of-4-220ml",
+          "title": "Sprig Hot Sauce Combo Pack - Habanero 55ml Premium Wood Aged Hot Sauce (Pack Of 4) 220ml – SPRIG",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product listing page focused entirely on selling Sprig's specific Habanero hot sauce combo pack. Content is heavily brand-focused with detailed product features, pricing, ingredients, and purchase options. While it mentions some general applications like tacos and marinades, the primary purpose is converting visitors to purchase this specific product rather than educating about hot sauce categories or addressing broader consumer problems.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.sprig.co.in/products/combo-pack-habanero-55ml-premium-woodaged-hot-sauce-mango-jalapeno-60ml-pack-of-4-230ml",
+          "title": "Sprig Small Sauce Combo Pack - Habanero 55ml Premium Woodaged Hot Sauce & Mango Jalapeno 60ml (Pack of 4) 230ml – SPRIG",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page focused entirely on Sprig's specific combo pack with detailed product descriptions, pricing, ingredients, and purchase options. It contains zero educational content about hot sauce categories, choosing criteria, or general problem-solving. The content assumes users already understand hot sauces and are evaluating this specific brand offering with features like 'wood-aged' and 'Alphonso mango' positioning.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.sprig.co.in/products/combo-pack-mango-jalapeno-60ml-pack-of-4-240ml",
+          "title": "Combo Pack - Mango Jalapeno Hot and Sweet Sauce 60ml (Pack of 4) 240ml – SPRIG",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page focused almost entirely on selling Sprig's specific Mango Jalapeno sauce combo pack. While it includes extensive application examples (dipping, marinade, glaze, etc.), these serve as purchase justification rather than category education. The content emphasizes brand-specific features (Alphonso mangoes, Sprig's variety, dietary preferences), pricing, and purchase urgency. There's minimal educational content about sauce categories, flavor pairing principles, or cooking techniques - it's purely transactional content designed to convert browsers into buyers.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.sprig.co.in/products/combo-pack-jalapeno-habanero-bhut-jolokia-sauce",
+          "title": "Combo Pack - Jalapeno 110g, Habanero 100g & Bhut Jolokia Sauce 120g – SPRIG",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a pure product purchase page for a specific brand combo pack. Content is entirely focused on Sprig brand products, specific pricing (Rs. 930.00), product specifications, ingredients, and direct purchase elements like 'Add to cart'. No category education about hot sauces, heat levels, or general buying guidance - just detailed brand-specific product information to facilitate immediate purchase decision.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://www.sprig.co.in/collections/vanilla-baking-range",
+          "title": "Vanilla & Baking Range – SPRIG",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is primarily a product catalog/e-commerce page showcasing specific Sprig brand products with prices, reviews, and purchase options. While it shows vanilla and baking products (category context), the content is entirely focused on driving immediate purchase decisions through product listings, pricing, discounts, and 'Add to cart' functionality. There's minimal educational content about the category problems like the purity paradox, dosage anxiety, or ritual void that would help users understand oleoresins/extracts as a category.",
+          "aligned": true,
+          "success": true
+        }
+      ],
+      "stage_coverage": {
+        "Trigger": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        },
+        "Consider": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        },
+        "Search/Choose": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        },
+        "Buy": {
+          "count": 15,
+          "strength": "weak",
+          "avg_ct": 15
+        }
+      }
+    },
+    "spicedrop.co.in": {
+      "pages": [
+        {
+          "url": "https://spicedrop.co.in",
+          "title": "Indian Spice Extract Online - Universal Oleoresins | Spice Drop\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product catalog page focused on brand-specific offerings, pricing, and purchase conversion. While it briefly touches on category concepts like 'natural.consistent.convenient' and shows usage ('A drop is all you need'), the primary focus is on Spice Drop's specific products, prices, customer testimonials, and purchase actions. The content doesn't educate about category-wide problems like the Purity Paradox or Dosage Anxiety, nor does it explain why liquid extracts exist as a category. It's designed to convert users who already understand the category and are ready to buy this specific brand's solution.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/ginger",
+          "title": "Ginger\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page heavily focused on brand-specific features (Spice Drop™ brand, specific pricing ₹300.00, product codes, stock status). While it briefly mentions category benefits like 'no more peeling, cleaning, chopping' it immediately ties this to their specific product solution. The content is primarily about product specifications, purchase details, branded recipe, and similar branded products rather than educating about ginger extracts as a category or addressing the fundamental category truths like purity paradox or dosage anxiety.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/cardamom",
+          "title": "Cardamom\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page focused entirely on Spice Drop's Cardamom extract with pricing, specific product features, and purchase functionality. While it briefly mentions the category problem of dosage confusion ('tricky to decipher how much'), the content immediately pivots to selling this specific brand's solution (dropper system). The page is dominated by product-specific details, pricing, cart functionality, recipe using their product, and similar products from their range. No broader category education about oleoresins, liquid extracts vs powders, or industry-wide considerations.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/cinnamon",
+          "title": "Cassia\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page focused almost entirely on brand-specific content - pricing (₹300.00), specific product features (dropper, 2-year expiry, EAN code), brand recipe using their specific products, and direct purchase functionality. There's minimal category education about oleoresins, extraction processes, or addressing core category truths like the purity paradox or dosage anxiety. The brief flavor description doesn't educate about the category's fundamental trade-offs between convenience and cooking ritual.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/peppermint",
+          "title": "Peppermint\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is heavily brand-focused product page content with flowery marketing language about 'liquid elixir' and 'nature's minty embrace.' While it mentions some applications (tea, hot chocolate, desserts), it doesn't educate about category problems like the purity paradox, dosage anxiety, or ritual void that define liquid spice extracts. The content is purely promotional, focusing on product features, pricing, and purchase conversion rather than addressing broader category education about why liquid extracts exist or how they solve cooking problems.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/liquid-bourbon-vanilla-extract-100-ml",
+          "title": "Liquid Bourbon Vanilla Extract (50ml/100 ml)\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is primarily a product page focused on selling a specific brand's Bourbon Madagascar Vanilla Extract. While it mentions some basic usage applications (baking, coffee, smoothies), it doesn't educate about category problems like the Purity Paradox, Dosage Anxiety, or Ritual Void that define liquid spice extracts. The content is 85% brand-focused (premium positioning, Madagascar sourcing, gourmet quality, professional chef trust) with minimal category education. It's essentially a product listing with promotional copy rather than content that helps users understand whether liquid extracts are right for them or how to navigate category-wide challenges.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/nutmeg-extract",
+          "title": "Nutmeg\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page focused entirely on selling Pure Nutmeg Liquid Extract with promotional language like 'aromatic elixir', 'liquid gold', and 'passport to enhancing richness'. It includes pricing, add-to-cart functionality, and brand-specific product descriptions. There's minimal category education about liquid spice extracts in general - no explanation of the purity paradox, dosage anxiety, or ritual void that defines the category truth. The content assumes the user already understands what liquid extracts are and is ready to purchase this specific brand's nutmeg product.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/pumpkin-spice",
+          "title": "Pumpkin Spice Blend\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page focused almost entirely on selling Spice Drop's specific Pumpkin Spice Blend extract. The content is heavy on brand-specific marketing language ('liquid masterpiece', 'exquisite', '100% natural'), product features (liquid form, specific ingredients), pricing, and purchase functionality. There's minimal educational content about the category of spice extracts, their benefits over powders, or how to use liquid spices generally. The recipe provided uses their own branded products. This clearly targets users ready to buy this specific brand and product.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/pumpkin-spice-blend-copy",
+          "title": "Orange Ginger Extract\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page heavily focused on Spice Drop's specific Orange Ginger Extract with brand-specific features, pricing, and purchase options. While it mentions some general usage applications, the content is primarily designed to sell this particular product rather than educate about the category of liquid spice extracts. It includes specific product benefits ('No peeling. No grating. No fuss'), brand-specific recipe, pricing, and add-to-cart functionality - all indicating purchase-ready content.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/garlic",
+          "title": "Garlic\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is heavily brand-focused product page content. While it briefly mentions category problems like 'peeling, chopping, crushing' hassle, the majority addresses specific Spice Drop product features, pricing, usage instructions, recipe with multiple Spice Drop products, and purchase elements. It assumes the user already understands liquid spice extracts and is ready to buy this specific brand's garlic extract.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/black-pepper",
+          "title": "Black Pepper\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product-focused page primarily about Spice Drop's black pepper extract with specific pricing, features, and purchasing options. While it briefly touches on category benefits like convenience vs grinding peppercorns, the content is overwhelmingly brand-specific - detailing Spice Drop's exact product specifications, usage instructions, recipe featuring their brand, and direct purchase functionality. The minimal educational content about pepper or liquid extracts is heavily wrapped in brand messaging.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/chilli",
+          "title": "Chilli\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page heavily focused on Spice Drop brand-specific features (dropper packaging, specific drop quantities, brand convenience benefits). While it mentions some category behaviors like 'fingers don't burn' and 'kitchen stays clean', the majority of content is about this specific product's pricing, usage instructions, recipe with exact Spice Drop quantities, and purchase functionality. There's minimal education about liquid spice extracts as a category or addressing the fundamental category truths like the purity paradox or ritual void.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/pages/about-us",
+          "title": "About Us\n– Spice Drop India",
+          "ct_score": 35,
+          "bv_score": 65,
+          "stage": "Search/Choose",
+          "ct_reasoning": "Content provides balanced mix of category education (explaining oleoresin process, distillation, why liquid format exists) and brand-specific value propositions. While it addresses category truth elements like 'purity paradox' and explains the scientific extraction process, significant portions focus on brand heritage, company story, and specific product advantages. The educational content helps users understand the liquid spice category but is framed within brand context.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/collections/all",
+          "title": "All\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product catalog page showing only brand-specific products with prices and purchase options. It contains no educational content about liquid spice extracts, category problems like 'The Purity Paradox' or 'Dosage Anxiety,' or guidance on how to choose between different spice formats. The content assumes users already understand what these products are and are ready to make specific product selections and purchases.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/collections/herb-brews",
+          "title": "Herb Brews\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is purely a product catalog page showing specific Spice Drop branded products (Tulsi Extract, Kaadha, Kashmiri Kaahwa, etc.) with prices and purchase options. There's no educational content about herb brewing techniques, health benefits, preparation methods, or category-wide problems like dosage anxiety or ritual void. The content assumes users already understand what these products are and are ready to make a purchase decision.",
+          "aligned": true,
+          "success": true
+        }
+      ],
+      "stage_coverage": {
+        "Trigger": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        },
+        "Consider": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        },
+        "Search/Choose": {
+          "count": 1,
+          "strength": "weak",
+          "avg_ct": 35
+        },
+        "Buy": {
+          "count": 14,
+          "strength": "weak",
+          "avg_ct": 15
+        }
+      }
+    }
+  },
+  "created_at": "2026-02-06T18:50:13.991Z"
+}

@@ -1,0 +1,296 @@
+{
+  "analysis_id": "analysis-2026-02-07-001214",
+  "briefs": [
+    {
+      "priority": "High",
+      "target_theme": "Educational content about culinary ingredients and cooking techniques",
+      "target_stage": "Trigger",
+      "consumer_question": "What are the essential ingredients that professional chefs use to elevate home cooking?",
+      "recommended_ct_bv": {
+        "ct": 80,
+        "bv": 20
+      },
+      "content_angle": "Focus on building connections between global culinary traditions and modern cooking through ingredient education",
+      "differentiator": "Leverage the 'connections' aspect to show how ingredients create bridges between different cuisines and cooking styles",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Natural ingredient properties",
+          "Traditional uses"
+        ],
+        "what_they_miss": [
+          "Cross-cultural ingredient connections",
+          "Chef-to-home-cook knowledge transfer"
+        ]
+      },
+      "suggested_sections": [
+        "The Universal Language of Flavor",
+        "From Professional Kitchens to Your Home",
+        "Connecting Culinary Traditions Through Ingredients",
+        "Building Your Global Pantry",
+        "The Science Behind Flavor Connections"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Premium gourmet ingredients and extracts",
+      "target_stage": "Buy",
+      "consumer_question": "Where can I find restaurant-quality ingredients that will transform my home cooking?",
+      "recommended_ct_bv": {
+        "ct": 20,
+        "bv": 80
+      },
+      "content_angle": "Position as the curator connecting discerning home cooks with chef-grade ingredients from global sources",
+      "differentiator": "Emphasize the curation and connection aspect - not just selling ingredients but creating culinary relationships",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Premium quality sourcing",
+          "Global ingredient selection"
+        ],
+        "what_they_miss": [
+          "Curated culinary experiences",
+          "Chef-endorsed ingredient pairings"
+        ]
+      },
+      "suggested_sections": [
+        "Chef-Curated Premium Collection",
+        "Global Ingredient Sourcing Stories",
+        "Professional-Grade Quality Standards",
+        "Culinary Partnership Program",
+        "Ingredient Authenticity Guarantee"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Natural and artisanal food products",
+      "target_stage": "Buy",
+      "consumer_question": "How do I know I'm buying truly natural, artisanal ingredients without artificial additives?",
+      "recommended_ct_bv": {
+        "ct": 25,
+        "bv": 75
+      },
+      "content_angle": "Connect consumers directly with artisan producers and their traditional methods through storytelling",
+      "differentiator": "Focus on the human connections behind each product - the artisans, their stories, and traditional methods",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Natural ingredient claims",
+          "Traditional production methods"
+        ],
+        "what_they_miss": [
+          "Direct artisan connections",
+          "Transparent producer relationships"
+        ]
+      },
+      "suggested_sections": [
+        "Meet Your Artisan Producers",
+        "Traditional Craftsmanship Standards",
+        "Natural Ingredient Verification Process",
+        "Artisan Partnership Stories",
+        "Sustainable Production Practices"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Brand story and company mission in culinary space",
+      "target_stage": "Search/Choose",
+      "consumer_question": "What makes this culinary brand different from other gourmet ingredient suppliers?",
+      "recommended_ct_bv": {
+        "ct": 60,
+        "bv": 40
+      },
+      "content_angle": "Tell the story of how culinary connections bridge cultures, chefs, and home cooks through shared ingredient experiences",
+      "differentiator": "Position as facilitators of culinary connections rather than just ingredient suppliers",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Company heritage",
+          "Quality commitments"
+        ],
+        "what_they_miss": [
+          "Community-building mission",
+          "Cultural bridge-building through food"
+        ]
+      },
+      "suggested_sections": [
+        "Our Mission: Connecting Culinary Worlds",
+        "The Story Behind Culinary Connections",
+        "Building Bridges Through Food",
+        "Our Global Chef Network",
+        "Community Impact Through Cuisine"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Convenience-focused culinary solutions",
+      "target_stage": "Buy",
+      "consumer_question": "What cooking solutions can help me create gourmet meals without spending hours in preparation?",
+      "recommended_ct_bv": {
+        "ct": 30,
+        "bv": 70
+      },
+      "content_angle": "Offer convenient solutions that maintain the connection to traditional cooking methods and authentic flavors",
+      "differentiator": "Balance convenience with authenticity by maintaining the story and connection to traditional methods",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Time-saving products",
+          "Easy-to-use formats"
+        ],
+        "what_they_miss": [
+          "Maintaining culinary authenticity",
+          "Educational context with convenience"
+        ]
+      },
+      "suggested_sections": [
+        "Authentic Flavors Made Simple",
+        "Chef-Tested Quick Solutions",
+        "Traditional Methods, Modern Convenience",
+        "Time-Saving Gourmet Essentials",
+        "Convenience Without Compromise"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Professional-grade culinary products",
+      "target_stage": "Buy",
+      "consumer_question": "Where can home cooks access the same quality ingredients that professional chefs use?",
+      "recommended_ct_bv": {
+        "ct": 25,
+        "bv": 75
+      },
+      "content_angle": "Connect home cooks directly with chef-approved ingredients through professional culinary networks",
+      "differentiator": "Leverage actual connections with professional chefs to validate and recommend products for home use",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Professional quality standards",
+          "Chef-grade ingredients"
+        ],
+        "what_they_miss": [
+          "Direct chef endorsements",
+          "Professional kitchen insights for home use"
+        ]
+      },
+      "suggested_sections": [
+        "Professional Chef Recommendations",
+        "Restaurant-Quality Standards",
+        "Chef-to-Home Cook Insights",
+        "Professional Grade Ingredient Guide",
+        "Industry Partnership Benefits"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Educational content about culinary ingredients and cooking techniques",
+      "target_stage": "Trigger",
+      "consumer_question": "How can I learn advanced cooking techniques that will make my food taste like restaurant quality?",
+      "recommended_ct_bv": {
+        "ct": 85,
+        "bv": 15
+      },
+      "content_angle": "Create educational content that connects cooking techniques with the stories of ingredients and their cultural origins",
+      "differentiator": "Combine technique education with cultural storytelling and ingredient provenance",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Basic cooking tips",
+          "Ingredient properties"
+        ],
+        "what_they_miss": [
+          "Advanced technique education",
+          "Cultural context and storytelling"
+        ]
+      },
+      "suggested_sections": [
+        "Master Chef Techniques at Home",
+        "The Cultural Stories Behind Techniques",
+        "Ingredient-Technique Pairings",
+        "Professional Cooking Methods Simplified",
+        "Global Technique Traditions"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Premium gourmet ingredients and extracts",
+      "target_stage": "Buy",
+      "consumer_question": "What makes certain ingredients worth the premium price compared to regular grocery store options?",
+      "recommended_ct_bv": {
+        "ct": 35,
+        "bv": 65
+      },
+      "content_angle": "Educate on value through the lens of culinary connections - how premium ingredients create better chef-home cook connections",
+      "differentiator": "Demonstrate value through the relationship-building aspect of sharing great ingredients",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Quality differences",
+          "Premium sourcing"
+        ],
+        "what_they_miss": [
+          "Value education through relationships",
+          "Community aspect of premium ingredients"
+        ]
+      },
+      "suggested_sections": [
+        "Understanding Premium Ingredient Value",
+        "The Connection Between Quality and Results",
+        "Investment in Culinary Excellence",
+        "Premium Ingredient Impact Stories",
+        "Cost-Per-Use Analysis for Home Cooks"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Brand story and company mission in culinary space",
+      "target_stage": "Search/Choose",
+      "consumer_question": "Why should I trust this brand with my important cooking projects and special occasions?",
+      "recommended_ct_bv": {
+        "ct": 50,
+        "bv": 50
+      },
+      "content_angle": "Build trust through the network of culinary connections and partnerships with trusted chefs and producers",
+      "differentiator": "Demonstrate trustworthiness through the quality of culinary relationships and partnerships",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Company credentials",
+          "Quality certifications"
+        ],
+        "what_they_miss": [
+          "Network-based trust building",
+          "Partnership validation"
+        ]
+      },
+      "suggested_sections": [
+        "Our Trusted Culinary Network",
+        "Partnership with Industry Leaders",
+        "Customer Success Stories",
+        "Quality Assurance Through Relationships",
+        "Commitment to Culinary Excellence"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Natural and artisanal food products",
+      "target_stage": "Buy",
+      "consumer_question": "How can I support traditional food artisans while getting the best ingredients for my cooking?",
+      "recommended_ct_bv": {
+        "ct": 40,
+        "bv": 60
+      },
+      "content_angle": "Position purchases as supporting a network of traditional artisans while connecting customers to authentic culinary heritage",
+      "differentiator": "Emphasize the impact of purchases on preserving traditional food crafts and supporting artisan communities",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Artisanal production methods",
+          "Traditional techniques"
+        ],
+        "what_they_miss": [
+          "Community impact messaging",
+          "Artisan support programs"
+        ]
+      },
+      "suggested_sections": [
+        "Supporting Traditional Food Artisans",
+        "Preserving Culinary Heritage",
+        "Artisan Community Impact",
+        "Authentic Traditional Methods",
+        "Your Purchase Makes a Difference"
+      ]
+    }
+  ],
+  "created_at": "2026-02-06T18:51:10.051Z"
+}

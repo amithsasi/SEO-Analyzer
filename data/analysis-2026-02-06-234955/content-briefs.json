@@ -1,0 +1,218 @@
+{
+  "analysis_id": "analysis-2026-02-06-234955",
+  "briefs": [
+    {
+      "priority": "High",
+      "target_theme": "Spice extract convenience awareness",
+      "target_stage": "Trigger",
+      "consumer_question": "Why is cooking with spices so messy and time-consuming?",
+      "recommended_ct_bv": {
+        "ct": 85,
+        "bv": 15
+      },
+      "content_angle": "The hidden time and mess costs of traditional spice cooking",
+      "differentiator": "Eliminates food prep hassles - no peeling, chopping, crushing, or grinding required",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Traditional spice preparation pain points",
+          "Time waste in spice prep",
+          "Kitchen mess from spice handling"
+        ]
+      },
+      "suggested_sections": [
+        "The Real Cost of Traditional Spice Preparation",
+        "5 Minutes Lost to Grinding vs. 5 Seconds with Liquid Extracts",
+        "Why Your Spice Cabinet is Working Against You",
+        "The Modern Cook's Dilemma: Authentic Flavor vs. Convenience"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Natural liquid spice solutions",
+      "target_stage": "Trigger",
+      "consumer_question": "Are there natural alternatives to artificial flavor enhancers?",
+      "recommended_ct_bv": {
+        "ct": 80,
+        "bv": 20
+      },
+      "content_angle": "Natural flavor enhancement without artificial additives",
+      "differentiator": "100% natural extracts made from real spices with no artificial additives",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Natural vs artificial flavor comparison",
+          "Health concerns with artificial enhancers",
+          "Real spice extraction benefits"
+        ]
+      },
+      "suggested_sections": [
+        "The Problem with Artificial Flavor Enhancers",
+        "What Makes a Spice Extract Truly Natural",
+        "Real Spices vs. Chemical Alternatives: A Health Perspective",
+        "Why Natural Extraction Methods Matter"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Spice storage and freshness challenges",
+      "target_stage": "Trigger",
+      "consumer_question": "Why do my spices lose their flavor so quickly?",
+      "recommended_ct_bv": {
+        "ct": 75,
+        "bv": 25
+      },
+      "content_angle": "The spice freshness problem and space-saving solutions",
+      "differentiator": "Long shelf life of 2 years with consistent flavor quality and space-saving liquid format",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Whole spice degradation issues",
+          "Storage space challenges",
+          "Flavor consistency problems"
+        ]
+      },
+      "suggested_sections": [
+        "Why Whole Spices Lose Potency So Fast",
+        "The Space Problem: When Your Spice Cabinet Takes Over",
+        "Inconsistent Flavoring: The Home Cook's Frustration",
+        "Revolutionary Liquid Solutions for Ancient Flavor Problems"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Spice extract benefits and uses",
+      "target_stage": "Consider",
+      "consumer_question": "How do liquid spice extracts compare to traditional spices?",
+      "recommended_ct_bv": {
+        "ct": 60,
+        "bv": 40
+      },
+      "content_angle": "Comprehensive comparison of liquid extracts vs. traditional spices",
+      "differentiator": "Convenient dropper format for precise measurement and instant flavor transformation",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Precise measurement benefits",
+          "Instant flavor release",
+          "Dropper convenience advantages"
+        ]
+      },
+      "suggested_sections": [
+        "Liquid Extracts vs. Whole Spices: The Complete Comparison",
+        "Precision Flavoring: Why Dropper Format Wins",
+        "Instant Transformation: No Waiting for Flavor Release",
+        "Cost Analysis: Extract Efficiency vs. Traditional Spices",
+        "When to Use Each: A Practical Guide"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Versatile spice extract applications",
+      "target_stage": "Consider",
+      "consumer_question": "What can I actually make with liquid spice extracts?",
+      "recommended_ct_bv": {
+        "ct": 55,
+        "bv": 45
+      },
+      "content_angle": "Unlimited culinary possibilities with liquid spice extracts",
+      "differentiator": "Versatile usage across both sweet and savory dishes, beverages and cooking",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Sweet and savory versatility",
+          "Beverage applications",
+          "Cross-cuisine usage"
+        ]
+      },
+      "suggested_sections": [
+        "Beyond Traditional Cooking: Sweet Applications for Spice Extracts",
+        "Revolutionary Beverage Flavoring with Liquid Spices",
+        "Cross-Cultural Cuisine Made Simple",
+        "Creative Applications: From Cocktails to Desserts",
+        "Professional Chef Techniques for Home Cooks"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Natural spice extraction methods",
+      "target_stage": "Consider",
+      "consumer_question": "How are natural spice extracts made and are they safe?",
+      "recommended_ct_bv": {
+        "ct": 65,
+        "bv": 35
+      },
+      "content_angle": "The science and safety behind natural spice extraction",
+      "differentiator": "100% natural extracts made from real spices with no artificial additives",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Natural extraction processes",
+          "Safety and purity standards",
+          "Real spice sourcing"
+        ]
+      },
+      "suggested_sections": [
+        "The Science of Natural Spice Extraction",
+        "From Farm to Bottle: Our Sourcing Standards",
+        "Safety and Purity in Natural Extract Production",
+        "Why No Artificial Additives Matters",
+        "Quality Control in Natural Extract Manufacturing"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Convenient cooking solutions",
+      "target_stage": "Trigger",
+      "consumer_question": "How can I cook flavorful meals without all the prep work?",
+      "recommended_ct_bv": {
+        "ct": 85,
+        "bv": 15
+      },
+      "content_angle": "Instant flavor solutions for the time-pressed cook",
+      "differentiator": "Eliminates food prep hassles and instant flavor transformation",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Time-saving cooking methods",
+          "Prep-free flavor solutions",
+          "Instant transformation techniques"
+        ]
+      },
+      "suggested_sections": [
+        "The Busy Cook's Flavor Dilemma",
+        "5-Minute Meals That Don't Taste Like It",
+        "Professional Flavor in Home Kitchens",
+        "Why Prep Time is Killing Your Cooking Motivation"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Precise flavor control",
+      "target_stage": "Consider",
+      "consumer_question": "How can I get consistent flavoring in my cooking?",
+      "recommended_ct_bv": {
+        "ct": 50,
+        "bv": 50
+      },
+      "content_angle": "Achieving restaurant-quality flavor consistency at home",
+      "differentiator": "Convenient dropper format for precise measurement and consistent flavor quality",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Precise measurement techniques",
+          "Consistency in home cooking",
+          "Professional-level flavor control"
+        ]
+      },
+      "suggested_sections": [
+        "The Art of Precise Flavor Measurement",
+        "Why Dropper Format Changes Everything",
+        "Achieving Restaurant Consistency at Home",
+        "Flavor Scaling: From Single Serving to Family Meals",
+        "Common Flavoring Mistakes and How to Avoid Them"
+      ]
+    }
+  ],
+  "created_at": "2026-02-06T18:22:45.036Z"
+}

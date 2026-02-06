@@ -1,0 +1,131 @@
+{
+  "analysis_id": "analysis-2026-02-07-001214",
+  "themes_by_stage": {
+    "Trigger": {
+      "www.holylama.com": [
+        "Natural wellness education",
+        "Traditional wellness practices",
+        "News and updates in natural care"
+      ]
+    },
+    "Consider": {},
+    "Search/Choose": {
+      "spicedrop.co.in": [
+        "Company information and brand story",
+        "About the brand and mission"
+      ]
+    },
+    "Buy": {
+      "www.holylama.com": [
+        "Natural personal care products",
+        "Handmade herbal products",
+        "Essential oils and aromatherapy",
+        "Ayurvedic wellness products"
+      ],
+      "www.sprig.co.in": [
+        "Premium gourmet ingredients",
+        "Madagascar vanilla extracts",
+        "Artisanal seasonings and spice blends",
+        "Hot sauces and condiments",
+        "Baking ingredients and extracts",
+        "Professional-grade culinary products"
+      ],
+      "spicedrop.co.in": [
+        "Liquid spice extracts",
+        "Natural oleoresins",
+        "Convenient cooking solutions",
+        "Individual spice drops",
+        "Herb brews"
+      ]
+    }
+  },
+  "gaps": [
+    {
+      "theme": "Educational content about culinary ingredients and cooking techniques",
+      "stage": "Trigger",
+      "priority": "High",
+      "reason": "All competitors have some form of educational or awareness content, but culinaryconnections.co has no trigger stage content",
+      "competitors_covering": [
+        "www.holylama.com"
+      ]
+    },
+    {
+      "theme": "Brand story and company mission in culinary space",
+      "stage": "Search/Choose",
+      "priority": "Medium",
+      "reason": "Competitors establish credibility through brand storytelling, but culinaryconnections.co has no search/choose stage content",
+      "competitors_covering": [
+        "spicedrop.co.in"
+      ]
+    },
+    {
+      "theme": "Premium gourmet ingredients and extracts",
+      "stage": "Buy",
+      "priority": "High",
+      "reason": "Multiple competitors focus on high-quality culinary ingredients, which aligns with culinary connections theme",
+      "competitors_covering": [
+        "www.sprig.co.in",
+        "spicedrop.co.in"
+      ]
+    },
+    {
+      "theme": "Natural and artisanal food products",
+      "stage": "Buy",
+      "priority": "High",
+      "reason": "Strong theme across competitors focusing on natural, handmade, and premium food ingredients",
+      "competitors_covering": [
+        "www.sprig.co.in",
+        "spicedrop.co.in"
+      ]
+    },
+    {
+      "theme": "Convenience-focused culinary solutions",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Spice Drop focuses on convenient cooking solutions which could align with culinary connections",
+      "competitors_covering": [
+        "spicedrop.co.in"
+      ]
+    },
+    {
+      "theme": "Professional-grade culinary products",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "SPRIG targets professional chefs and serious home cooks, indicating market opportunity",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    }
+  ],
+  "stage_gaps": [
+    {
+      "stage": "Trigger",
+      "your_strength": "missing",
+      "strongest_competitor": "www.holylama.com",
+      "competitor_strength": "strong",
+      "priority": "High"
+    },
+    {
+      "stage": "Consider",
+      "your_strength": "missing",
+      "strongest_competitor": "none",
+      "competitor_strength": "missing",
+      "priority": "Low"
+    },
+    {
+      "stage": "Search/Choose",
+      "your_strength": "missing",
+      "strongest_competitor": "spicedrop.co.in",
+      "competitor_strength": "weak",
+      "priority": "Medium"
+    },
+    {
+      "stage": "Buy",
+      "your_strength": "missing",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "weak",
+      "priority": "High"
+    }
+  ],
+  "created_at": "2026-02-06T18:50:29.519Z"
+}

@@ -1,0 +1,42 @@
+{
+  "analysis_id": "analysis-2026-02-07-001214",
+  "status": "complete",
+  "config": {
+    "your_site": "https://culinaryconnections.co/",
+    "competitors": [
+      {
+        "name": "HolyLama",
+        "url": "https://www.holylama.com"
+      },
+      {
+        "name": "Sprig",
+        "url": "https://www.sprig.co.in"
+      },
+      {
+        "name": "Spice Drops",
+        "url": "https://spicedrop.co.in"
+      }
+    ]
+  },
+  "steps": {
+    "1": {
+      "name": "Crawl + Profile + Scoring",
+      "status": "complete",
+      "progress": 100,
+      "detail": "Profiled and scored 4 brands"
+    },
+    "2": {
+      "name": "Theme & Gap Mapping",
+      "status": "complete",
+      "progress": 100,
+      "detail": "Found 6 content gaps, 4 stage gaps"
+    },
+    "3": {
+      "name": "Insights & Briefs",
+      "status": "complete",
+      "progress": 100,
+      "detail": "Generated 10 content briefs"
+    }
+  },
+  "created_at": "2026-02-06T18:42:14.949Z"
+}

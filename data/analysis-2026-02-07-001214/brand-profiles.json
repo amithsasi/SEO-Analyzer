@@ -1,0 +1,151 @@
+{
+  "analysis_id": "analysis-2026-02-07-001214",
+  "brands": {
+    "culinaryconnections.co": {
+      "name": "culinaryconnections.co",
+      "positioning": "Extraction failed",
+      "value_props": [],
+      "key_terms": [],
+      "industry": "Unknown",
+      "target_audience": "Unknown",
+      "pages_crawled": 6,
+      "error": "Failed to parse brand profile response"
+    },
+    "www.holylama.com": {
+      "name": "Holy Lama Naturals",
+      "positioning": "Natural enhancers inspired by the lofty ideals of Lama Guru of Bhutan, bringing nature's freshness and goodness with purity and richness of Indian tradition",
+      "value_props": [
+        "100% natural and herbal products with no chemicals",
+        "Handmade products using traditional Indian methods",
+        "ISO and GMP certified quality standards",
+        "Eco-friendly packaging and sustainable practices",
+        "Wide range of personal care and wellness products",
+        "Products exported to over 30 countries with proven reliability"
+      ],
+      "key_terms": [
+        "Natural",
+        "Handmade",
+        "Herbal",
+        "Essential oils",
+        "Aromatherapy",
+        "Ayurvedic",
+        "Virgin coconut oil",
+        "Organic",
+        "Pure",
+        "Traditional"
+      ],
+      "industry": "Natural personal care and wellness products",
+      "target_audience": "Health-conscious consumers seeking natural alternatives to chemical-based personal care products, with particular focus on women interested in traditional Indian wellness practices and eco-friendly lifestyle choices",
+      "pages_crawled": 15,
+      "crawl_source": "crawl",
+      "pages": [
+        "https://www.holylama.com",
+        "https://www.holylama.com/category/holy-lama-natural-handmade-soap",
+        "https://www.holylama.com/category/Holylama-Naturals-Body-Care",
+        "https://www.holylama.com/category/Holylama-Naturals-Hair-Care",
+        "https://www.holylama.com/category/holylama-naturals-skin-care",
+        "https://www.holylama.com/category/Naturals-bathoils",
+        "https://www.holylama.com/category/Holylama-Naturals-Aromatherapy",
+        "https://www.holylama.com/category/Holylama-Naturals-Herbal-Flavoured-Tea",
+        "https://www.holylama.com/category/Holy-Lama-Natural-Air-Fresheners",
+        "https://www.holylama.com/category/Holy-Lama-Fragrances",
+        "https://www.holylama.com/category/Natural-Hygiene-Floor-Cleaner",
+        "https://www.holylama.com/category/Holy-Lama-Spice-Extract",
+        "https://www.holylama.com/about",
+        "https://www.holylama.com/HolylamaRange",
+        "https://www.holylama.com/news"
+      ]
+    },
+    "www.sprig.co.in": {
+      "name": "SPRIG",
+      "positioning": "A brand that scours the world to get the finest gourmet ingredients into kitchens of people who pride themselves on preparing good food",
+      "value_props": [
+        "World's finest gourmet ingredients sourced globally from certified growers",
+        "100% natural products with no artificial additives, alcohol-free and gluten-free options",
+        "Premium quality with artisanal craftsmanship and unique extraction processes",
+        "Comprehensive range covering baking, cooking, seasoning and finishing needs",
+        "Authentic flavors from traditional recipes and time-tested methods",
+        "Professional-grade products suitable for connoisseurs and culinary enthusiasts"
+      ],
+      "key_terms": [
+        "gourmet ingredients",
+        "natural extracts",
+        "artisanal",
+        "connoisseur",
+        "premium quality",
+        "Madagascar vanilla beans",
+        "freeze-dried herbs",
+        "alcohol-free",
+        "food enhancer",
+        "culinary creations"
+      ],
+      "industry": "Gourmet food ingredients and culinary products",
+      "target_audience": "Home cooking enthusiasts, professional chefs, baking connoisseurs, and food lovers who prioritize quality ingredients and take pride in preparing exceptional dishes",
+      "pages_crawled": 15,
+      "crawl_source": "crawl",
+      "pages": [
+        "https://www.sprig.co.in",
+        "https://www.sprig.co.in/products/extract-of-natural-bourbon-vanilla-100-ml",
+        "https://www.sprig.co.in/products/bhut-jolokia-sauce-120-g",
+        "https://www.sprig.co.in/products/classic-salted-caramel-290-g",
+        "https://www.sprig.co.in/products/natural-extract-of-cocoa-for-baking-and-beverages",
+        "https://www.sprig.co.in/products/gourmet-six-pepper-medley-85-g",
+        "https://www.sprig.co.in/products/italian-seasoning-40g",
+        "https://www.sprig.co.in/products/vanilla-bean-paste-with-seeds-125gm",
+        "https://www.sprig.co.in/products/sprig-seasoning-combo-italian-seasoning-peri-peri-seasoning",
+        "https://www.sprig.co.in/products/combo-pack-habanero-55ml-premium-woodaged-hot-sauce-mango-jalapeno-60ml-jalapeno-salsa-sauce-55ml-pack-of-4-225ml-1",
+        "https://www.sprig.co.in/products/combo-pack-habanero-55ml-premium-wood-pack-of-4-220ml",
+        "https://www.sprig.co.in/products/combo-pack-habanero-55ml-premium-woodaged-hot-sauce-mango-jalapeno-60ml-pack-of-4-230ml",
+        "https://www.sprig.co.in/products/combo-pack-mango-jalapeno-60ml-pack-of-4-240ml",
+        "https://www.sprig.co.in/products/combo-pack-jalapeno-habanero-bhut-jolokia-sauce",
+        "https://www.sprig.co.in/collections/vanilla-baking-range"
+      ]
+    },
+    "spicedrop.co.in": {
+      "name": "Spice Drop",
+      "positioning": "Natural, consistent, convenient spice extracts - A drop is all you need to instantly transform your food and beverages",
+      "value_props": [
+        "100% natural spice extracts with no artificial additives",
+        "Convenience - eliminates peeling, chopping, grinding of spices",
+        "Precise dosing with dropper - one drop per portion",
+        "Long shelf life - 2 years from manufacture",
+        "Versatile use in both sweet and savory dishes",
+        "Ready-to-use liquid form for instant flavor transformation"
+      ],
+      "key_terms": [
+        "spice extracts",
+        "oleoresins",
+        "liquid extracts",
+        "dropper",
+        "natural flavoring",
+        "spice drops",
+        "universal oleoresins",
+        "instant flavor",
+        "culinary preparations",
+        "authentic flavour"
+      ],
+      "industry": "Food & Beverages - Spice Extracts and Natural Flavoring",
+      "target_audience": "Home cooks, baking enthusiasts, and culinary experimenters who value convenience, natural ingredients, and authentic flavors in their cooking and beverages",
+      "pages_crawled": 15,
+      "crawl_source": "crawl",
+      "pages": [
+        "https://spicedrop.co.in",
+        "https://spicedrop.co.in/products/ginger",
+        "https://spicedrop.co.in/products/cardamom",
+        "https://spicedrop.co.in/products/cinnamon",
+        "https://spicedrop.co.in/products/peppermint",
+        "https://spicedrop.co.in/products/liquid-bourbon-vanilla-extract-100-ml",
+        "https://spicedrop.co.in/products/nutmeg-extract",
+        "https://spicedrop.co.in/products/pumpkin-spice",
+        "https://spicedrop.co.in/products/pumpkin-spice-blend-copy",
+        "https://spicedrop.co.in/products/garlic",
+        "https://spicedrop.co.in/products/black-pepper",
+        "https://spicedrop.co.in/products/chilli",
+        "https://spicedrop.co.in/pages/about-us",
+        "https://spicedrop.co.in/collections/all",
+        "https://spicedrop.co.in/collections/herb-brews"
+      ]
+    }
+  },
+  "created_at": "2026-02-06T18:50:13.990Z"
+}

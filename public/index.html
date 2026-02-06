@@ -14,7 +14,15 @@
     </header>
 
     <main>
-      <section class="input-section">
+      <!-- Mode Toggle -->
+      <div class="mode-toggle">
+        <button id="mode-pages" class="mode-btn active" onclick="setMode('pages')">Analyze Pages</button>
+        <button id="mode-sites" class="mode-btn" onclick="setMode('sites')">Analyze Sites</button>
+        <button id="mode-intelligence" class="mode-btn" onclick="setMode('intelligence')">Content Intelligence</button>
+      </div>
+
+      <!-- Phase 1: Page-level Input -->
+      <section id="pages-input-section" class="input-section">
         <h2>Enter URLs to Analyze</h2>
         <p class="help-text">Add 1-5 page URLs to analyze their CT/BV scores and purchase stage alignment</p>
 
@@ -29,27 +37,217 @@
 
           <div class="form-actions">
             <button type="button" id="add-url-btn" onclick="addUrlRow()">+ Add URL</button>
+          </div>
+
+          <!-- Competitor Sections -->
+          <div id="competitor-sections"></div>
+
+          <div class="form-actions competitor-actions">
+            <button type="button" id="add-competitor-btn" onclick="addCompetitor()">+ Add Competitor</button>
             <button type="submit" id="analyze-btn">Analyze</button>
           </div>
         </form>
       </section>
 
+      <!-- Phase 2: Site-level Input -->
+      <section id="sites-input-section" class="input-section hidden">
+        <h2>Analyze Websites</h2>
+        <p class="help-text">Enter website URLs to automatically crawl and analyze pages</p>
+
+        <!-- CT/BV Definitions Status -->
+        <div id="definitions-status" class="definitions-status">
+          <h3>CT/BV Definitions</h3>
+          <div class="definitions-grid">
+            <div class="definition-card">
+              <span class="definition-label">Category Truth (CT)</span>
+              <span id="ct-status" class="status-badge status-pending">Not configured</span>
+            </div>
+            <div class="definition-card">
+              <span class="definition-label">Brand Value (BV)</span>
+              <span id="bv-status" class="status-badge status-pending">Not configured</span>
+            </div>
+          </div>
+          <p class="help-text">Edit <code>Workflow/CT.md</code> and <code>Workflow/BV.md</code> to configure your definitions</p>
+        </div>
+
+        <form id="sites-form">
+          <div class="site-input-group">
+            <label for="your-site">Your Website URL</label>
+            <input type="url" id="your-site" placeholder="https://yourcompany.com" required>
+          </div>
+
+          <div id="site-competitor-sections">
+            <!-- Competitor sites will be added here -->
+          </div>
+
+          <div class="form-actions">
+            <button type="button" id="add-site-competitor-btn" onclick="addSiteCompetitor()">+ Add Competitor</button>
+          </div>
+
+          <div class="crawl-options">
+            <label for="max-pages">Max pages per site:</label>
+            <input type="number" id="max-pages" value="10" min="5" max="20">
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="analyze-sites-btn">Analyze Sites</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Phase 3: Intelligence Input -->
+      <section id="intelligence-input-section" class="input-section hidden">
+        <h2>Competitive Content Intelligence</h2>
+        <p class="help-text">Build brand profiles, map content themes, and discover competitive gaps</p>
+
+        <form id="intelligence-form">
+          <div class="site-input-group">
+            <label for="intel-your-site">Your Website URL</label>
+            <input type="url" id="intel-your-site" placeholder="https://yourcompany.com" required>
+          </div>
+
+          <div class="intel-competitors">
+            <div class="site-input-group intel-competitor-row" data-index="1">
+              <div class="competitor-header">
+                <label>Competitor 1 <span class="required-tag">(required)</span></label>
+              </div>
+              <input type="text" class="intel-comp-name" placeholder="Competitor Name" required>
+              <input type="url" class="intel-comp-url" placeholder="https://competitor1.com" required>
+            </div>
+          </div>
+
+          <div id="intel-extra-competitors"></div>
+
+          <div class="form-actions">
+            <button type="button" id="add-intel-competitor-btn" onclick="addIntelCompetitor()">+ Add Competitor</button>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="start-intelligence-btn">Start Intelligence Analysis</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Phase 3: Progress Display -->
+      <section id="intel-progress" class="intel-progress hidden">
+        <h2>Analysis in Progress...</h2>
+        <p id="intel-analysis-id" class="intel-analysis-id"></p>
+        <div class="intel-steps">
+          <div class="intel-step" id="intel-step-1">
+            <span class="step-icon">&#9675;</span>
+            <span class="step-name">Step 1: Crawl + Profile + Scoring</span>
+            <span class="step-status" id="intel-step-1-status">Pending</span>
+          </div>
+          <div class="intel-step" id="intel-step-2">
+            <span class="step-icon">&#9675;</span>
+            <span class="step-name">Step 2: Theme & Gap Mapping</span>
+            <span class="step-status" id="intel-step-2-status">Pending</span>
+          </div>
+          <div class="intel-step" id="intel-step-3">
+            <span class="step-icon">&#9675;</span>
+            <span class="step-name">Step 3: Insights & Briefs</span>
+            <span class="step-status" id="intel-step-3-status">Pending</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Phase 3: Results Display -->
+      <section id="intel-results" class="results-section hidden">
+        <h2>Intelligence Analysis Results</h2>
+        <p id="intel-results-id" class="intel-analysis-id"></p>
+
+        <!-- Brand Profiles -->
+        <div id="intel-brand-profiles" class="intel-card">
+          <h3>Brand Profiles</h3>
+          <div id="intel-brands-grid" class="intel-brands-grid"></div>
+        </div>
+
+        <!-- Stage Coverage Comparison -->
+        <div id="intel-stage-coverage" class="intel-card hidden">
+          <h3>Stage Coverage Comparison</h3>
+          <div id="intel-stage-matrix" class="matrix-grid"></div>
+          <div class="matrix-legend">
+            <span class="legend-item"><span class="dot dot-strong"></span> Strong (70+)</span>
+            <span class="legend-item"><span class="dot dot-moderate"></span> Moderate (40-69)</span>
+            <span class="legend-item"><span class="dot dot-weak"></span> Weak (1-39)</span>
+            <span class="legend-item"><span class="dot dot-missing"></span> Missing</span>
+          </div>
+        </div>
+
+        <!-- Content Gaps -->
+        <div id="intel-content-gaps" class="intel-card hidden">
+          <h3>Content Gaps</h3>
+          <div id="intel-gaps-list" class="gaps-list"></div>
+        </div>
+
+        <!-- Stage Gaps -->
+        <div id="intel-stage-gaps" class="intel-card hidden">
+          <h3>Stage Gaps</h3>
+          <div id="intel-stage-gaps-list" class="stage-gaps-list"></div>
+        </div>
+
+        <!-- Content Briefs -->
+        <div id="intel-content-briefs" class="intel-card hidden">
+          <h3>Content Strategy Recommendations</h3>
+          <div id="intel-briefs-list" class="briefs-list"></div>
+          <button id="export-briefs-btn" class="export-btn" onclick="exportBriefsMarkdown()">Export Briefs as Markdown</button>
+        </div>
+      </section>
+
       <section id="loading" class="loading hidden">
         <div class="spinner"></div>
-        <p>Analyzing pages...</p>
+        <p id="loading-text">Analyzing pages...</p>
+        <div id="crawl-progress" class="crawl-progress hidden">
+          <p id="crawl-status">Discovering pages...</p>
+        </div>
       </section>
 
       <section id="results" class="results-section hidden">
         <h2>Analysis Results</h2>
 
+        <!-- Definitions Used (Phase 2) -->
+        <div id="definitions-used" class="definitions-used hidden">
+          <p><strong>Analysis context:</strong>
+            <span id="ct-used-badge" class="context-badge">CT: Default</span>
+            <span id="bv-used-badge" class="context-badge">BV: Default</span>
+          </p>
+        </div>
+
         <div id="summary" class="summary-card">
-          <h3>Coverage Summary</h3>
+          <h3>Your Coverage Summary</h3>
           <div class="coverage-grid" id="coverage-grid"></div>
           <p id="coverage-text"></p>
         </div>
 
+        <!-- Stage Coverage Matrix -->
+        <div id="coverage-matrix" class="matrix-card hidden">
+          <h3>Stage Coverage Matrix</h3>
+          <div id="matrix-grid" class="matrix-grid"></div>
+          <div class="matrix-legend">
+            <span class="legend-item"><span class="dot dot-strong"></span> Strong (70+)</span>
+            <span class="legend-item"><span class="dot dot-moderate"></span> Moderate (40-69)</span>
+            <span class="legend-item"><span class="dot dot-weak"></span> Weak (1-39)</span>
+            <span class="legend-item"><span class="dot dot-missing"></span> Missing</span>
+          </div>
+        </div>
+
+        <!-- Competitive Insights -->
+        <div id="insights-panel" class="insights-card hidden">
+          <h3>Competitive Insights</h3>
+          <div id="opportunities" class="insight-section opportunities"></div>
+          <div id="threats" class="insight-section threats"></div>
+          <div id="strengths" class="insight-section strengths"></div>
+        </div>
+
+        <!-- Site Crawl Info (Phase 2) -->
+        <div id="crawl-info" class="crawl-info hidden">
+          <h3>Pages Discovered</h3>
+          <p id="your-crawl-info"></p>
+        </div>
+
         <div class="results-table-wrapper">
-          <table id="results-table">
+          <h3 id="your-results-title">Your Results</h3>
+          <table id="results-table" class="results-table">
             <thead>
               <tr>
                 <th>Page</th>
@@ -64,6 +262,12 @@
         </div>
 
         <div id="details-section" class="details-section"></div>
+
+        <!-- Competitor Results -->
+        <div id="competitor-results"></div>
+
+        <!-- Export Button -->
+        <button id="export-btn" class="export-btn hidden" onclick="exportJSON()">Export as JSON</button>
       </section>
 
       <section id="error" class="error-section hidden">
@@ -73,6 +277,7 @@
 
     <footer>
       <p>CT = Category Truth (educational content) | BV = Brand Value (promotional content)</p>
+      <p class="purchase-stages">Trigger -> Consider -> Search/Choose -> Buy</p>
     </footer>
   </div>
 

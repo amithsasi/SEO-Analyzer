@@ -1,0 +1,71 @@
+{
+  "analysis_id": "analysis-2026-02-06-234955",
+  "brands": {
+    "spicedrop.co.in": {
+      "name": "Spice Drop",
+      "positioning": "Natural, consistent, convenient spice extracts - A drop is all you need to instantly transform your food and beverages",
+      "value_props": [
+        "Eliminates food prep hassles - no peeling, chopping, crushing, or grinding required",
+        "100% natural extracts made from real spices with no artificial additives",
+        "Convenient dropper format for precise measurement and instant flavor transformation",
+        "Long shelf life of 2 years with consistent flavor quality",
+        "Versatile usage across both sweet and savory dishes, beverages and cooking",
+        "Space-saving liquid format eliminates need for storing whole spices"
+      ],
+      "key_terms": [
+        "spice extracts",
+        "oleoresins",
+        "liquid extracts",
+        "dropper format",
+        "natural flavoring",
+        "instant transformation",
+        "ready-to-use",
+        "culinary preparations",
+        "authentic flavor",
+        "convenient cooking"
+      ],
+      "industry": "Food ingredients and flavor extracts / Specialty cooking products",
+      "target_audience": "Home cooking enthusiasts, busy professionals seeking convenience, tea and beverage lovers, experimental cooks, and anyone looking for hassle-free authentic spice flavoring solutions",
+      "pages_crawled": 15,
+      "crawl_source": "crawl",
+      "pages": [
+        "https://spicedrop.co.in",
+        "https://spicedrop.co.in/products/ginger",
+        "https://spicedrop.co.in/products/cardamom",
+        "https://spicedrop.co.in/products/cinnamon",
+        "https://spicedrop.co.in/products/peppermint",
+        "https://spicedrop.co.in/products/liquid-bourbon-vanilla-extract-100-ml",
+        "https://spicedrop.co.in/products/nutmeg-extract",
+        "https://spicedrop.co.in/products/pumpkin-spice",
+        "https://spicedrop.co.in/products/pumpkin-spice-blend-copy",
+        "https://spicedrop.co.in/products/garlic",
+        "https://spicedrop.co.in/products/black-pepper",
+        "https://spicedrop.co.in/products/chilli",
+        "https://spicedrop.co.in/pages/about-us",
+        "https://spicedrop.co.in/collections/all",
+        "https://spicedrop.co.in/collections/herb-brews"
+      ]
+    },
+    "www.spiceliquid.com,": {
+      "name": "Spice Liquid",
+      "positioning": "Unknown - crawl failed",
+      "value_props": [],
+      "key_terms": [],
+      "industry": "Unknown",
+      "target_audience": "Unknown",
+      "pages_crawled": 0,
+      "error": "No pages found"
+    },
+    "www.sprig.co.in,": {
+      "name": "Sprig",
+      "positioning": "Unknown - crawl failed",
+      "value_props": [],
+      "key_terms": [],
+      "industry": "Unknown",
+      "target_audience": "Unknown",
+      "pages_crawled": 0,
+      "error": "No pages found"
+    }
+  },
+  "created_at": "2026-02-06T18:22:08.724Z"
+}

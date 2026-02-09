@@ -1,0 +1,71 @@
+{
+  "analysis_id": "analysis-2026-02-07-113334",
+  "brands": {
+    "spicedrop.co.in": {
+      "name": "Spice Drop India",
+      "positioning": "Natural. Consistent. Convenient. - Transforming the way you cook with ready-to-use liquid spice extracts where 'a drop is all you need'",
+      "value_props": [
+        "Eliminates prep work - no more peeling, cleaning, chopping, crushing",
+        "100% natural spice extracts made from real spices",
+        "Convenient dropper format for precise measurement and consistent flavor",
+        "Versatile usage across sweet and savory dishes, beverages, and cuisines",
+        "2-year shelf life with no artificial additives or preservatives",
+        "Transforms ordinary food and beverages instantly"
+      ],
+      "key_terms": [
+        "spice extract",
+        "liquid extract",
+        "oleoresins",
+        "dropper",
+        "natural",
+        "one drop",
+        "instant transform",
+        "ready-to-use",
+        "authentic flavour",
+        "culinary preparations"
+      ],
+      "industry": "Food & Beverage - Spice Extracts/Natural Food Flavoring",
+      "target_audience": "Home cooks, food enthusiasts, and busy individuals seeking convenience in cooking without compromising on authentic flavors - particularly those interested in Indian cuisine, baking, and beverage preparation",
+      "pages_crawled": 15,
+      "crawl_source": "crawl",
+      "pages": [
+        "https://spicedrop.co.in",
+        "https://spicedrop.co.in/products/ginger",
+        "https://spicedrop.co.in/products/cardamom",
+        "https://spicedrop.co.in/products/cinnamon",
+        "https://spicedrop.co.in/products/peppermint",
+        "https://spicedrop.co.in/products/liquid-bourbon-vanilla-extract-100-ml",
+        "https://spicedrop.co.in/products/nutmeg-extract",
+        "https://spicedrop.co.in/products/pumpkin-spice",
+        "https://spicedrop.co.in/products/pumpkin-spice-blend-copy",
+        "https://spicedrop.co.in/products/garlic",
+        "https://spicedrop.co.in/products/black-pepper",
+        "https://spicedrop.co.in/products/chilli",
+        "https://spicedrop.co.in/pages/about-us",
+        "https://spicedrop.co.in/collections/all",
+        "https://spicedrop.co.in/collections/herb-brews"
+      ]
+    },
+    "culinaryconnections.co": {
+      "name": "Culinary Connections",
+      "positioning": "Extraction failed",
+      "value_props": [],
+      "key_terms": [],
+      "industry": "Unknown",
+      "target_audience": "Unknown",
+      "pages_crawled": 6,
+      "error": "Failed to parse brand profile response"
+    },
+    "spring.co.in": {
+      "name": "Spring",
+      "positioning": "Unknown - crawl failed",
+      "value_props": [],
+      "key_terms": [],
+      "industry": "Unknown",
+      "target_audience": "Unknown",
+      "pages_crawled": 0,
+      "error": "No pages found"
+    }
+  },
+  "created_at": "2026-02-07T06:06:15.650Z"
+}

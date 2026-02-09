@@ -1,0 +1,96 @@
+{
+  "analysis_id": "analysis-2026-02-07-115205",
+  "brands": {
+    "spicedrop.co.in": {
+      "name": "Spice Drop",
+      "positioning": "Natural, consistent, convenient spice extracts that transform cooking with just one drop",
+      "value_props": [
+        "100% natural spice extracts with no artificial additives",
+        "Ultimate convenience - no peeling, chopping, or crushing required",
+        "Precise dosing with dropper - one drop transforms entire portions",
+        "Long shelf life of 2 years from manufacture date",
+        "Versatile use across sweet and savory dishes, beverages",
+        "Consistent flavor intensity in every drop"
+      ],
+      "key_terms": [
+        "spice extracts",
+        "oleoresins",
+        "dropper",
+        "one drop per portion",
+        "natural",
+        "convenient",
+        "transform",
+        "authentic flavor",
+        "ready-to-use",
+        "liquid extracts"
+      ],
+      "industry": "Food ingredients and culinary extracts",
+      "target_audience": "Home cooks, food enthusiasts, and busy individuals seeking convenient cooking solutions who value natural ingredients and authentic flavors",
+      "pages_crawled": 15,
+      "crawl_source": "crawl",
+      "pages": [
+        "https://spicedrop.co.in",
+        "https://spicedrop.co.in/products/ginger",
+        "https://spicedrop.co.in/products/cardamom",
+        "https://spicedrop.co.in/products/cinnamon",
+        "https://spicedrop.co.in/products/peppermint",
+        "https://spicedrop.co.in/products/liquid-bourbon-vanilla-extract-100-ml",
+        "https://spicedrop.co.in/products/nutmeg-extract",
+        "https://spicedrop.co.in/products/pumpkin-spice",
+        "https://spicedrop.co.in/products/pumpkin-spice-blend-copy",
+        "https://spicedrop.co.in/products/garlic",
+        "https://spicedrop.co.in/products/black-pepper",
+        "https://spicedrop.co.in/products/chilli",
+        "https://spicedrop.co.in/pages/about-us",
+        "https://spicedrop.co.in/collections/all",
+        "https://spicedrop.co.in/collections/herb-brews"
+      ]
+    },
+    "www.sprig.co.in": {
+      "name": "SPRIG",
+      "positioning": "A brand that scours the world to get the finest gourmet ingredients into kitchens of people who pride themselves on preparing good food",
+      "value_props": [
+        "100% Natural and alcohol-free products",
+        "Premium quality ingredients sourced from certified growers worldwide",
+        "Artisanal extraction processes that preserve authentic flavors",
+        "Versatile products suitable for both sweet and savory applications",
+        "Professional-grade quality for discerning home cooks",
+        "Extensive range covering baking, cooking, and seasoning needs"
+      ],
+      "key_terms": [
+        "Gourmet",
+        "Natural Extract",
+        "Artisanal",
+        "Premium",
+        "Connoisseur",
+        "Madagascar Vanilla",
+        "Bourbon Vanilla",
+        "Ghost Pepper",
+        "Mediterranean Herbs",
+        "Alcohol-free"
+      ],
+      "industry": "Gourmet Food Products and Culinary Ingredients",
+      "target_audience": "Culinary enthusiasts, home bakers, and cooking connoisseurs who prioritize premium quality ingredients and take pride in preparing exceptional food",
+      "pages_crawled": 15,
+      "crawl_source": "crawl",
+      "pages": [
+        "https://www.sprig.co.in",
+        "https://www.sprig.co.in/products/extract-of-natural-bourbon-vanilla-100-ml",
+        "https://www.sprig.co.in/products/bhut-jolokia-sauce-120-g",
+        "https://www.sprig.co.in/products/classic-salted-caramel-290-g",
+        "https://www.sprig.co.in/products/natural-extract-of-cocoa-for-baking-and-beverages",
+        "https://www.sprig.co.in/products/gourmet-six-pepper-medley-85-g",
+        "https://www.sprig.co.in/products/italian-seasoning-40g",
+        "https://www.sprig.co.in/products/vanilla-bean-paste-with-seeds-125gm",
+        "https://www.sprig.co.in/products/sprig-seasoning-combo-italian-seasoning-peri-peri-seasoning",
+        "https://www.sprig.co.in/products/combo-pack-habanero-55ml-premium-woodaged-hot-sauce-mango-jalapeno-60ml-jalapeno-salsa-sauce-55ml-pack-of-4-225ml-1",
+        "https://www.sprig.co.in/products/combo-pack-habanero-55ml-premium-wood-pack-of-4-220ml",
+        "https://www.sprig.co.in/products/combo-pack-habanero-55ml-premium-woodaged-hot-sauce-mango-jalapeno-60ml-pack-of-4-230ml",
+        "https://www.sprig.co.in/products/combo-pack-mango-jalapeno-60ml-pack-of-4-240ml",
+        "https://www.sprig.co.in/products/combo-pack-jalapeno-habanero-bhut-jolokia-sauce",
+        "https://www.sprig.co.in/collections/vanilla-baking-range"
+      ]
+    }
+  },
+  "created_at": "2026-02-07T06:27:09.673Z"
+}

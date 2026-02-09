@@ -1,0 +1,98 @@
+{
+  "analysis_id": "analysis-2026-02-07-152726",
+  "themes_by_stage": {
+    "Trigger": {},
+    "Consider": {},
+    "Search/Choose": {},
+    "Buy": {
+      "spicedrop.co.in": [
+        "Individual spice extracts (ginger, cardamom, cassia, peppermint, nutmeg, garlic, black pepper, chilli)",
+        "Liquid bourbon vanilla extract",
+        "Specialty blends (pumpkin spice, orange ginger)",
+        "Herb brews",
+        "Universal oleoresins",
+        "Company information"
+      ],
+      "www.sprig.co.in": [
+        "Premium vanilla products (bourbon vanilla extract, vanilla bean paste)",
+        "Hot sauces and spicy condiments (bhut jolokia, habanero, jalapeno varieties)",
+        "Gourmet seasonings (Italian seasoning, peri peri, six pepper medley)",
+        "Specialty spreads (salted caramel)",
+        "Cocoa extract",
+        "Sauce combo packs",
+        "Vanilla and baking range category"
+      ]
+    }
+  },
+  "gaps": [
+    {
+      "theme": "Hot sauces and spicy condiments",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor offers diverse range of ready-to-use hot sauces while user only has basic chilli extract",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "Specialty seasonings and spice blends",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor offers curated seasoning blends like Italian seasoning and peri peri while user has limited blend options",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "Premium vanilla product variants",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor offers vanilla bean paste and Madagascar vanilla variants while user only has basic bourbon vanilla",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "Product combo packages",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor offers various combo packs for convenience while user has no bundled offerings",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "Non-extract specialty ingredients",
+      "stage": "Buy",
+      "priority": "Low",
+      "reason": "Competitor offers spreads and cocoa products beyond extracts, expanding product range",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    }
+  ],
+  "stage_gaps": [
+    {
+      "stage": "Trigger",
+      "your_strength": "missing",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "missing",
+      "priority": "Medium"
+    },
+    {
+      "stage": "Consider",
+      "your_strength": "missing",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "missing",
+      "priority": "Medium"
+    },
+    {
+      "stage": "Search/Choose",
+      "your_strength": "missing",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "missing",
+      "priority": "Medium"
+    }
+  ],
+  "created_at": "2026-02-07T10:07:18.328Z"
+}

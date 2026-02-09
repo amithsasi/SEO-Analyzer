@@ -1,0 +1,106 @@
+{
+  "analysis_id": "analysis-2026-02-07-115205",
+  "themes_by_stage": {
+    "Trigger": {
+      "spicedrop.co.in": [],
+      "www.sprig.co.in": []
+    },
+    "Consider": {
+      "spicedrop.co.in": [],
+      "www.sprig.co.in": []
+    },
+    "Search/Choose": {
+      "spicedrop.co.in": [
+        "Brand story and company information"
+      ],
+      "www.sprig.co.in": []
+    },
+    "Buy": {
+      "spicedrop.co.in": [
+        "Individual spice extracts",
+        "Liquid extracts and oleoresins",
+        "Specialty blends",
+        "Herb products"
+      ],
+      "www.sprig.co.in": [
+        "Premium vanilla products",
+        "Hot sauces and condiments",
+        "Gourmet seasonings",
+        "Specialty food spreads",
+        "Multi-product combo packs",
+        "Category collections"
+      ]
+    }
+  },
+  "gaps": [
+    {
+      "theme": "Premium vanilla and baking extracts with artisanal positioning",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor offers premium vanilla bean paste, bourbon vanilla extract with Madagascar beans positioning that user lacks",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "Hot sauces and condiment products",
+      "stage": "Buy",
+      "priority": "Low",
+      "reason": "Competitor covers hot sauce category which user doesn't offer, though may be outside core extract business",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "Gourmet seasoning blends and pepper medleys",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor offers sophisticated seasoning blends like Italian seasoning, six pepper medley that could complement user's extract offerings",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "Product combo packs and bundles",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor heavily features combo packs and multi-product bundles which user doesn't offer",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "Category-specific product collections",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor organizes products into themed collections like 'Vanilla & Baking Range' which user lacks",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    }
+  ],
+  "stage_gaps": [
+    {
+      "stage": "Trigger",
+      "your_strength": "missing",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "missing",
+      "priority": "Low"
+    },
+    {
+      "stage": "Consider",
+      "your_strength": "missing",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "missing",
+      "priority": "Low"
+    },
+    {
+      "stage": "Search/Choose",
+      "your_strength": "weak",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "missing",
+      "priority": "Low"
+    }
+  ],
+  "created_at": "2026-02-07T06:27:21.864Z"
+}

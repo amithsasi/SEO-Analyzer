@@ -918,187 +918,269 @@ async function pollIntelStatus(analysisId) {
 }
 
 // ============================================
-// Phase 3: Results Display
+// Phase 3: Dashboard Results Display
 // ============================================
+
+let dashExpandedBrief = 0;
+
+function switchDashTab(tabId) {
+  // Update tab buttons
+  document.querySelectorAll('.dash-tab').forEach(tab => {
+    tab.classList.toggle('active', tab.dataset.tab === tabId);
+  });
+
+  // Show/hide tab content
+  document.querySelectorAll('.dash-tab-content').forEach(content => {
+    content.classList.add('hidden');
+  });
+  document.getElementById(`dash-tab-${tabId}`).classList.remove('hidden');
+}
+
+function getDashScoreColor(score) {
+  if (score >= 70) return '#1a7a3a';
+  if (score >= 40) return '#b8860b';
+  if (score >= 1) return '#c53030';
+  return '#94a3b8';
+}
+
+function getDashScoreLabel(score) {
+  if (score >= 70) return 'Strong';
+  if (score >= 40) return 'Moderate';
+  if (score >= 1) return 'Weak';
+  return 'Missing';
+}
+
+function getDashScoreClass(score) {
+  if (score >= 70) return 'dash-score-strong';
+  if (score >= 40) return 'dash-score-moderate';
+  if (score >= 1) return 'dash-score-weak';
+  return 'dash-score-missing';
+}
+
+function getDashStrengthScore(strength) {
+  if (strength === 'strong') return 70;
+  if (strength === 'moderate') return 40;
+  if (strength === 'weak') return 1;
+  return 0;
+}
+
+function toggleBrief(index) {
+  const cards = document.querySelectorAll('.dash-brief-card');
+  cards.forEach((card, i) => {
+    if (i === index) {
+      card.classList.toggle('expanded');
+    } else {
+      card.classList.remove('expanded');
+    }
+  });
+}
 
 function showIntelResults(analysisId, results) {
   document.getElementById('intel-progress').classList.add('hidden');
   document.getElementById('intel-results').classList.remove('hidden');
-  document.getElementById('intel-results-id').textContent = `Analysis ID: ${analysisId}`;
+  window._lastBriefsAnalysisId = analysisId;
 
-  // Render brand profiles
-  if (!results.brand_profiles || !results.brand_profiles.brands) {
-    document.getElementById('intel-brands-grid').innerHTML = '<p>No brand profiles available.</p>';
-  } else {
-    renderIntelBrandProfiles(results.brand_profiles.brands);
+  // Determine user domain and competitor domains
+  const config = results.status?.config || {};
+  const brands = results.brand_profiles?.brands || {};
+  const brandContent = results.content_analysis?.brand_content || {};
+  const themeGaps = results.theme_gaps || {};
+  const briefs = results.content_briefs?.briefs || [];
+
+  const domains = Object.keys(brands);
+  let userDomain = domains[0] || '';
+  if (config.your_site) {
+    try { userDomain = new URL(config.your_site).hostname; } catch {}
   }
+  const competitorDomains = domains.filter(d => d !== userDomain);
 
-  // Render stage coverage comparison from content analysis
-  if (results.content_analysis && results.content_analysis.brand_content) {
-    renderIntelStageCoverage(results.content_analysis.brand_content);
-  }
+  // Set header comparison text
+  const userShort = userDomain.replace('www.', '');
+  const compShort = competitorDomains.map(d => d.replace('www.', '')).join(', ');
+  document.getElementById('dash-comparison').textContent = `${userShort} vs ${compShort}`;
 
-  // Render theme gaps
-  if (results.theme_gaps) {
-    renderThemeGaps(results.theme_gaps.gaps || []);
-    renderStageGaps(results.theme_gaps.stage_gaps || []);
-  }
+  // Set briefs count
+  document.getElementById('dash-briefs-count').textContent = briefs.length;
 
-  // Render content briefs
-  if (results.content_briefs && results.content_briefs.briefs) {
-    renderContentBriefs(results.content_briefs.briefs);
-    // Store for export
-    window._lastBriefsAnalysisId = analysisId;
-  }
-}
-
-function renderIntelBrandProfiles(brands) {
-  let html = '';
-
-  for (const [domain, profile] of Object.entries(brands)) {
-    const valueProps = (profile.value_props || []).map(v => `<span class="tag">${v}</span>`).join('');
-    const keyTerms = (profile.key_terms || []).map(t => `<span class="tag tag-term">${t}</span>`).join('');
-    const errorBanner = profile.error ? `<div class="brand-error">Error: ${profile.error}</div>` : '';
-
-    html += `
-      <div class="brand-card">
-        ${errorBanner}
-        <h4 class="brand-domain">${domain}</h4>
-        <p class="brand-name">${profile.name || domain}</p>
-        <div class="brand-field">
-          <strong>Positioning:</strong>
-          <span>${profile.positioning || 'N/A'}</span>
-        </div>
-        <div class="brand-field">
-          <strong>Industry:</strong>
-          <span>${profile.industry || 'N/A'}</span>
-        </div>
-        <div class="brand-field">
-          <strong>Target Audience:</strong>
-          <span>${profile.target_audience || 'N/A'}</span>
-        </div>
-        <div class="brand-field">
-          <strong>Value Propositions:</strong>
-          <div class="tag-list">${valueProps || 'N/A'}</div>
-        </div>
-        <div class="brand-field">
-          <strong>Key Terms:</strong>
-          <div class="tag-list">${keyTerms || 'N/A'}</div>
-        </div>
-        <div class="brand-meta">
-          <span>Pages crawled: ${profile.pages_crawled || 0}</span>
-        </div>
-      </div>
-    `;
-  }
-
-  document.getElementById('intel-brands-grid').innerHTML = html;
-}
-
-function renderIntelStageCoverage(brandContent) {
+  // Build sites data for coverage grid
   const stages = ['Trigger', 'Consider', 'Search/Choose', 'Buy'];
-  const domains = Object.keys(brandContent);
+  const sites = [];
 
-  let html = '<div class="matrix-header"><div class="matrix-cell entity-cell"></div>';
+  // User site
+  const userContent = brandContent[userDomain];
+  const userStages = {};
   stages.forEach(stage => {
-    html += `<div class="matrix-cell stage-header">${stage}</div>`;
+    const coverage = userContent?.stage_coverage?.[stage];
+    userStages[stage] = coverage?.avg_ct || 0;
+  });
+  sites.push({
+    name: userDomain.replace('www.', ''),
+    label: 'You',
+    stages: userStages,
+    isYou: true
+  });
+
+  // Competitor sites
+  competitorDomains.forEach(domain => {
+    const compContent = brandContent[domain];
+    const compStages = {};
+    stages.forEach(stage => {
+      const coverage = compContent?.stage_coverage?.[stage];
+      compStages[stage] = coverage?.avg_ct || 0;
+    });
+    sites.push({
+      name: domain.replace('www.', ''),
+      label: 'Competitor',
+      stages: compStages,
+      isYou: false
+    });
+  });
+
+  // Render Coverage Overview
+  renderDashStageCoverage(sites, stages);
+
+  // Render Stage Gaps
+  const stageGaps = themeGaps.stage_gaps || [];
+  renderDashStageGaps(stageGaps, stages);
+
+  // Render Content Gaps
+  renderDashContentGaps(themeGaps.gaps || [], brands);
+
+  // Render Content Briefs
+  renderDashBriefs(briefs);
+
+  // Default to overview tab
+  switchDashTab('overview');
+}
+
+function renderDashStageCoverage(sites, stages) {
+  let html = '<div class="dash-card-label">Stage Coverage Comparison</div>';
+
+  // Funnel header
+  html += '<div class="dash-funnel-header"><div></div>';
+  stages.forEach(stage => {
+    html += `<div class="dash-stage-name">${stage}</div>`;
   });
   html += '</div>';
 
-  domains.forEach(domain => {
-    const coverage = brandContent[domain].stage_coverage || {};
-    html += `<div class="matrix-row"><div class="matrix-cell entity-cell">${domain}</div>`;
+  // Arrow
+  html += '<div class="dash-funnel-arrow"><div></div><div class="dash-arrow-line"></div></div>';
+
+  // Site rows
+  sites.forEach((site, si) => {
+    html += '<div class="dash-site-row">';
+    // Label
+    html += `<div class="dash-site-label">
+      <div class="dash-site-dot" style="background: ${si === 0 ? '#1e293b' : '#94a3b8'}"></div>
+      <div>
+        <div class="dash-site-name" style="color: ${si === 0 ? '#0f172a' : '#64748b'}">${site.label}</div>
+        <div class="dash-site-domain">${site.name}</div>
+      </div>
+    </div>`;
+
+    // Stage scores
     stages.forEach(stage => {
-      const data = coverage[stage] || { strength: 'missing', count: 0, avg_ct: 0 };
-      const strengthClass = `strength-${data.strength}`;
-      const dots = data.strength === 'strong' ? '●●●' :
-                   data.strength === 'moderate' ? '●●' :
-                   data.strength === 'weak' ? '●' : '○';
-      const title = `${data.count} pages, avg CT: ${data.avg_ct}`;
-      html += `<div class="matrix-cell ${strengthClass}" title="${title}">${dots}</div>`;
+      const score = site.stages[stage] || 0;
+      const scoreClass = getDashScoreClass(score);
+      const label = getDashScoreLabel(score);
+
+      html += `<div class="${scoreClass}"><div class="dash-score-cell">
+        <div class="dash-score-circle">
+          <span>${score > 0 ? score : '—'}</span>
+        </div>
+        <span class="dash-score-label">${label}</span>
+      </div></div>`;
     });
     html += '</div>';
   });
 
-  document.getElementById('intel-stage-matrix').innerHTML = html;
-  document.getElementById('intel-stage-coverage').classList.remove('hidden');
+  // Legend
+  html += `<div class="dash-legend">
+    <div class="dash-legend-item"><div class="dash-legend-dot" style="background: #1a7a3a"></div>Strong (70+)</div>
+    <div class="dash-legend-item"><div class="dash-legend-dot" style="background: #b8860b"></div>Moderate (40-69)</div>
+    <div class="dash-legend-item"><div class="dash-legend-dot" style="background: #c53030"></div>Weak (1-39)</div>
+    <div class="dash-legend-item"><div class="dash-legend-dot" style="background: #94a3b8"></div>Missing</div>
+  </div>`;
+
+  document.getElementById('dash-stage-coverage').innerHTML = html;
 }
 
-function renderThemeGaps(gaps) {
+function renderDashStageGaps(stageGaps, stages) {
+  let html = '<div class="dash-card-label">Stage-by-Stage Gaps</div>';
+  html += '<div class="dash-stage-gaps-grid">';
+
+  // Use all 4 stages, filling from stageGaps data
+  stages.forEach(stage => {
+    const gap = stageGaps.find(g => g.stage === stage);
+    const yourStrength = gap ? gap.your_strength : 'missing';
+    const compStrength = gap ? gap.competitor_strength : 'missing';
+    const priority = gap ? gap.priority : 'Low';
+    const priorityClass = `dash-priority dash-priority-${priority.toLowerCase()}`;
+
+    const yourScore = getDashStrengthScore(yourStrength);
+    const compScore = getDashStrengthScore(compStrength);
+
+    html += `<div class="dash-stage-gap-card">
+      <div class="dash-stage-gap-header">
+        <span class="dash-stage-gap-name">${stage}</span>
+        <span class="${priorityClass}">${priority.toUpperCase()}</span>
+      </div>
+      <div>
+        <div class="dash-gap-row">
+          <span class="dash-gap-side-label">You</span>
+          <span class="dash-gap-side-value" style="color: ${getDashScoreColor(yourScore)}">${yourStrength.charAt(0).toUpperCase() + yourStrength.slice(1)}</span>
+        </div>
+        <div class="dash-gap-row">
+          <span class="dash-gap-side-label">Competitor</span>
+          <span class="dash-gap-side-value" style="color: ${getDashScoreColor(compScore)}">${compStrength.charAt(0).toUpperCase() + compStrength.slice(1)}</span>
+        </div>
+      </div>
+    </div>`;
+  });
+
+  html += '</div>';
+  document.getElementById('dash-stage-gaps').innerHTML = html;
+}
+
+function renderDashContentGaps(gaps, brands) {
   if (!gaps || gaps.length === 0) {
-    document.getElementById('intel-content-gaps').classList.add('hidden');
+    document.getElementById('dash-gaps-list').innerHTML = '<p style="color: #64748b; text-align: center; padding: 40px;">No content gaps identified.</p>';
     return;
   }
 
-  // Sort by priority: High first, then Medium, then Low
   const priorityOrder = { 'High': 0, 'Medium': 1, 'Low': 2 };
   const sorted = [...gaps].sort((a, b) => (priorityOrder[a.priority] || 2) - (priorityOrder[b.priority] || 2));
 
   let html = '';
   sorted.forEach(gap => {
-    const priorityClass = `priority-${gap.priority.toLowerCase()}`;
-    const competitors = (gap.competitors_covering || []).join(', ');
+    const priorityClass = `dash-priority dash-priority-${gap.priority.toLowerCase()}`;
+    const coveredBy = (gap.competitors_covering || []).map(d => {
+      const brand = brands[d];
+      return (brand?.name || d).replace('www.', '');
+    }).join(', ');
 
-    html += `
-      <div class="gap-card">
-        <div class="gap-card-header">
-          <span class="priority-badge ${priorityClass}">${gap.priority}</span>
-          <span class="gap-stage-badge">${gap.stage}</span>
+    html += `<div class="dash-gap-card">
+      <div>
+        <div class="dash-gap-badges">
+          <span class="${priorityClass}">${gap.priority.toUpperCase()}</span>
+          <span class="dash-stage-badge">${gap.stage}</span>
         </div>
-        <h4 class="gap-theme">${gap.theme}</h4>
-        <p class="gap-reason">${gap.reason}</p>
-        ${competitors ? `<p class="gap-competitors"><strong>Covered by:</strong> ${competitors}</p>` : ''}
+        <div class="dash-gap-title">${gap.theme}</div>
+        <div class="dash-gap-description">${gap.reason}</div>
       </div>
-    `;
+      ${coveredBy ? `<div class="dash-gap-covered-by">
+        <div class="dash-gap-covered-dot"></div>
+        <span class="dash-gap-covered-name">${coveredBy}</span>
+      </div>` : ''}
+    </div>`;
   });
 
-  document.getElementById('intel-gaps-list').innerHTML = html;
-  document.getElementById('intel-content-gaps').classList.remove('hidden');
+  document.getElementById('dash-gaps-list').innerHTML = html;
 }
 
-function renderStageGaps(stageGaps) {
-  if (!stageGaps || stageGaps.length === 0) {
-    document.getElementById('intel-stage-gaps').classList.add('hidden');
-    return;
-  }
-
-  const priorityOrder = { 'High': 0, 'Medium': 1, 'Low': 2 };
-  const sorted = [...stageGaps].sort((a, b) => (priorityOrder[a.priority] || 2) - (priorityOrder[b.priority] || 2));
-
-  let html = '';
-  sorted.forEach(gap => {
-    const priorityClass = `priority-${gap.priority.toLowerCase()}`;
-    const yourClass = `strength-label-${gap.your_strength}`;
-    const compClass = `strength-label-${gap.competitor_strength}`;
-
-    html += `
-      <div class="stage-gap-card">
-        <div class="stage-gap-header">
-          <span class="priority-badge ${priorityClass}">${gap.priority}</span>
-          <span class="gap-stage-badge">${gap.stage}</span>
-        </div>
-        <div class="stage-gap-comparison">
-          <div class="stage-gap-side">
-            <span class="stage-gap-label">You</span>
-            <span class="strength-label ${yourClass}">${gap.your_strength}</span>
-          </div>
-          <span class="stage-gap-vs">vs</span>
-          <div class="stage-gap-side">
-            <span class="stage-gap-label">${gap.strongest_competitor}</span>
-            <span class="strength-label ${compClass}">${gap.competitor_strength}</span>
-          </div>
-        </div>
-      </div>
-    `;
-  });
-
-  document.getElementById('intel-stage-gaps-list').innerHTML = html;
-  document.getElementById('intel-stage-gaps').classList.remove('hidden');
-}
-
-function renderContentBriefs(briefs) {
+function renderDashBriefs(briefs) {
   if (!briefs || briefs.length === 0) {
-    document.getElementById('intel-content-briefs').classList.add('hidden');
+    document.getElementById('dash-briefs-list').innerHTML = '<p style="color: #64748b; text-align: center; padding: 40px;">No content briefs generated.</p>';
     return;
   }
 
@@ -1107,49 +1189,71 @@ function renderContentBriefs(briefs) {
 
   let html = '';
   sorted.forEach((brief, index) => {
-    const priorityClass = `priority-${brief.priority.toLowerCase()}`;
-    const whatTheyCover = (brief.competitor_coverage.what_they_cover || []).join(', ');
-    const whatTheyMiss = (brief.competitor_coverage.what_they_miss || []).join(', ');
-    const sections = (brief.suggested_sections || []).map(s => `<li>${s}</li>`).join('');
+    const ct = brief.recommended_ct_bv?.ct || 0;
+    const bv = brief.recommended_ct_bv?.bv || 0;
+    const priorityClass = `dash-priority dash-priority-${brief.priority.toLowerCase()}`;
+    const isExpanded = index === 0;
 
-    html += `
-      <div class="brief-card">
-        <div class="brief-card-header">
-          <span class="brief-number">Brief ${index + 1}</span>
-          <span class="priority-badge ${priorityClass}">${brief.priority}</span>
-          <span class="gap-stage-badge">${brief.target_stage}</span>
-          <span class="brief-ct-bv">CT ${brief.recommended_ct_bv.ct} / BV ${brief.recommended_ct_bv.bv}</span>
-        </div>
-        <h4 class="brief-theme">${brief.target_theme}</h4>
-        <p class="brief-question"><strong>Consumer Question:</strong> ${brief.consumer_question}</p>
-        <div class="brief-section">
-          <h5>Content Angle</h5>
-          <p>${brief.content_angle}</p>
-        </div>
-        <div class="brief-section">
-          <h5>Your Differentiator</h5>
-          <p>${brief.differentiator}</p>
-        </div>
-        <div class="brief-section brief-gap-section">
-          <div class="brief-gap-col">
-            <h5>What Competitors Cover</h5>
-            <p>${whatTheyCover || 'N/A'}</p>
-          </div>
-          <div class="brief-gap-col">
-            <h5>What They Miss</h5>
-            <p>${whatTheyMiss || 'N/A'}</p>
+    const coverItems = (brief.competitor_coverage?.what_they_cover || [])
+      .map(item => `<div class="dash-brief-cover-item"><span style="color: #cbd5e1; font-size: 14px;">&#9675;</span>${item}</div>`).join('');
+    const missItems = (brief.competitor_coverage?.what_they_miss || [])
+      .map(item => `<div class="dash-brief-cover-item"><span style="color: #b8860b; font-size: 8px;">&#9679;</span>${item}</div>`).join('');
+    const sections = (brief.suggested_sections || [])
+      .map((s, i) => `<div class="dash-brief-section-item"><span class="dash-brief-section-num">${i + 1}.</span><span class="dash-brief-section-text">${s}</span></div>`).join('');
+
+    html += `<div class="dash-brief-card${isExpanded ? ' expanded' : ''}">
+      <button class="dash-brief-header" onclick="toggleBrief(${index})">
+        <div class="dash-brief-number">${index + 1}</div>
+        <div style="flex: 1; min-width: 0;">
+          <div class="dash-brief-title">${brief.target_theme}</div>
+          <div class="dash-brief-meta">
+            <span class="${priorityClass}">${brief.priority.toUpperCase()}</span>
+            <span class="dash-stage-badge">${brief.target_stage}</span>
+            <span class="dash-brief-ct-bv">CT ${ct} · BV ${bv}</span>
           </div>
         </div>
-        <div class="brief-section">
-          <h5>Suggested Sections</h5>
-          <ol class="brief-sections-list">${sections}</ol>
+        <svg class="dash-brief-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M5 7.5L10 12.5L15 7.5" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <div class="dash-brief-body">
+        <div class="dash-brief-question">
+          <div class="dash-brief-question-label">Consumer Question</div>
+          <div class="dash-brief-question-text">${brief.consumer_question}</div>
+        </div>
+
+        <div class="dash-brief-grid">
+          <div>
+            <div class="dash-brief-field-label">Content Angle</div>
+            <div class="dash-brief-field-text">${brief.content_angle}</div>
+          </div>
+          <div>
+            <div class="dash-brief-field-label">Your Differentiator</div>
+            <div class="dash-brief-field-text">${brief.differentiator}</div>
+          </div>
+        </div>
+
+        <div class="dash-brief-coverage">
+          <div class="dash-brief-cover-col left">
+            <div class="dash-brief-cover-label">What competitors cover</div>
+            ${coverItems}
+          </div>
+          <div class="dash-brief-cover-col right">
+            <div class="dash-brief-cover-label">What they miss &#10022;</div>
+            ${missItems}
+          </div>
+        </div>
+
+        <div>
+          <div class="dash-brief-sections-label">Suggested Article Sections</div>
+          ${sections}
         </div>
       </div>
-    `;
+    </div>`;
   });
 
-  document.getElementById('intel-briefs-list').innerHTML = html;
-  document.getElementById('intel-content-briefs').classList.remove('hidden');
+  document.getElementById('dash-briefs-list').innerHTML = html;
 }
 
 async function exportBriefsMarkdown() {

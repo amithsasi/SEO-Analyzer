@@ -1,0 +1,106 @@
+{
+  "analysis_id": "analysis-2026-02-07-152550",
+  "themes_by_stage": {
+    "Trigger": {
+      "spicedrop.co.in": [],
+      "www.sprig.co.in": []
+    },
+    "Consider": {
+      "spicedrop.co.in": [],
+      "www.sprig.co.in": []
+    },
+    "Search/Choose": {
+      "spicedrop.co.in": [],
+      "www.sprig.co.in": []
+    },
+    "Buy": {
+      "spicedrop.co.in": [
+        "Spice extracts",
+        "Individual spice products",
+        "Herb brews",
+        "Flavor blends",
+        "Dropper-based products"
+      ],
+      "www.sprig.co.in": [
+        "Vanilla and baking extracts",
+        "Hot sauces",
+        "Seasoning blends",
+        "Gourmet pepper mixes",
+        "Combo packs",
+        "Salted caramel spread",
+        "Cocoa extract"
+      ]
+    }
+  },
+  "gaps": [
+    {
+      "theme": "Hot sauces and spicy condiments",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor offers hot sauce products while user focuses only on spice extracts",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "Seasoning blends and medleys",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor offers Italian seasoning and pepper medleys while user has limited blend offerings",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "Sweet spreads and confectionery products",
+      "stage": "Buy",
+      "priority": "Low",
+      "reason": "Competitor offers salted caramel spread which expands beyond extracts",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "Combo and gift packs",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor offers multiple combo pack options while user has no bundled offerings",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "Specialized baking products",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor has dedicated vanilla bean paste and baking range while user has limited baking focus",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    }
+  ],
+  "stage_gaps": [
+    {
+      "stage": "Trigger",
+      "your_strength": "missing",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "missing",
+      "priority": "High"
+    },
+    {
+      "stage": "Consider",
+      "your_strength": "missing",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "missing",
+      "priority": "High"
+    },
+    {
+      "stage": "Search/Choose",
+      "your_strength": "missing",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "missing",
+      "priority": "High"
+    }
+  ],
+  "created_at": "2026-02-07T10:06:16.984Z"
+}

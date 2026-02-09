@@ -1,0 +1,274 @@
+{
+  "analysis_id": "analysis-2026-02-07-113334",
+  "briefs": [
+    {
+      "priority": "High",
+      "target_theme": "Cooking convenience revolution",
+      "target_stage": "Trigger",
+      "consumer_question": "Why is cooking taking so much time and effort when I just want to enjoy good food?",
+      "recommended_ct_bv": {
+        "ct": 85,
+        "bv": 15
+      },
+      "content_angle": "The hidden time trap in traditional spice preparation and how modern cooking is evolving",
+      "differentiator": "Eliminates prep work - no more peeling, cleaning, chopping, crushing while maintaining 100% natural authenticity",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Time-saving cooking solutions",
+          "Spice preparation pain points",
+          "Modern cooking convenience trends"
+        ]
+      },
+      "suggested_sections": [
+        "The 20-Minute Cooking Time Trap Most Home Cooks Fall Into",
+        "Why Traditional Spice Prep is Holding Back Your Culinary Dreams",
+        "The Science Behind Flavor Without the Fuss",
+        "What Professional Chefs Know About Cooking Efficiency",
+        "Signs You're Ready for a Kitchen Revolution"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Authentic flavor consistency challenges",
+      "target_stage": "Trigger",
+      "consumer_question": "Why do my dishes never taste the same even when I follow the same recipe?",
+      "recommended_ct_bv": {
+        "ct": 80,
+        "bv": 20
+      },
+      "content_angle": "The frustrating inconsistency problem in home cooking and why traditional spicing methods fail",
+      "differentiator": "Convenient dropper format for precise measurement and consistent flavor every single time",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Flavor consistency issues",
+          "Cooking frustration points",
+          "Recipe reliability problems"
+        ]
+      },
+      "suggested_sections": [
+        "The Flavor Lottery: Why Your Cooking Results Vary So Much",
+        "The Hidden Variables in Traditional Spice Usage",
+        "How Inconsistent Flavoring Ruins Confidence in the Kitchen",
+        "The Psychology of Cooking Disappointment",
+        "When Good Recipes Go Wrong: A Flavor Investigation"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Natural vs artificial flavoring education",
+      "target_stage": "Consider",
+      "consumer_question": "How can I tell if flavor enhancers are actually natural and safe for my family?",
+      "recommended_ct_bv": {
+        "ct": 70,
+        "bv": 30
+      },
+      "content_angle": "Decoding the truth about natural flavoring and what to look for in authentic spice products",
+      "differentiator": "100% natural spice extracts made from real spices with no artificial additives or preservatives and 2-year shelf life",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Natural flavoring education",
+          "Ingredient transparency",
+          "Health-conscious cooking guidance"
+        ]
+      },
+      "suggested_sections": [
+        "Natural vs. Artificial: What Food Labels Really Mean",
+        "The Real Spice Test: How to Identify Authentic Extracts",
+        "Health Implications of Different Flavoring Methods",
+        "Reading Between the Lines on Ingredient Lists",
+        "Building a Natural Flavor Pantry for Your Family"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Convenience cooking solutions comparison",
+      "target_stage": "Consider",
+      "consumer_question": "What are my options for making cooking faster without using processed foods?",
+      "recommended_ct_bv": {
+        "ct": 65,
+        "bv": 35
+      },
+      "content_angle": "Complete guide to natural cooking shortcuts that don't compromise on health or authenticity",
+      "differentiator": "Versatile usage across sweet and savory dishes, beverages, and cuisines while being ready-to-use and transforming food instantly",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Comprehensive cooking convenience options",
+          "Natural shortcut solutions",
+          "Multi-cuisine flexibility"
+        ]
+      },
+      "suggested_sections": [
+        "The Spectrum of Cooking Convenience: From Scratch to Instant",
+        "Natural Shortcuts That Actually Work",
+        "Comparing Time-Saving Methods: Pros and Cons",
+        "Building Your Quick-Cook Strategy",
+        "When Convenience Meets Quality: Finding the Sweet Spot"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Liquid spice extract benefits",
+      "target_stage": "Consider",
+      "consumer_question": "Are liquid spice extracts better than traditional spices for home cooking?",
+      "recommended_ct_bv": {
+        "ct": 60,
+        "bv": 40
+      },
+      "content_angle": "Scientific comparison of liquid extracts versus traditional spices for modern cooking needs",
+      "differentiator": "Precise measurement through dropper format, instant transformation capability, and consistent authentic flavor delivery",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Liquid vs traditional spice comparison",
+          "Extract technology benefits",
+          "Precision cooking advantages"
+        ]
+      },
+      "suggested_sections": [
+        "The Evolution of Spice Technology: From Powder to Precision",
+        "Liquid Extracts vs Traditional Spices: A Scientific Comparison",
+        "Concentration and Potency: Understanding Extract Benefits",
+        "Storage, Shelf Life, and Practical Considerations",
+        "When to Choose Extracts Over Traditional Spices"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Spice extract product comparison",
+      "target_stage": "Search/Choose",
+      "consumer_question": "Which liquid spice extract brand offers the best value and quality for home cooking?",
+      "recommended_ct_bv": {
+        "ct": 45,
+        "bv": 55
+      },
+      "content_angle": "Comprehensive buyer's guide to liquid spice extracts with quality indicators and value assessment",
+      "differentiator": "Dropper format precision, 2-year shelf life, versatile usage across multiple cuisines and applications, and authentic flavor from real spices",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Brand comparison framework",
+          "Quality evaluation criteria",
+          "Value assessment for extracts"
+        ]
+      },
+      "suggested_sections": [
+        "Quality Indicators: What to Look for in Spice Extracts",
+        "Packaging and Delivery Systems: Why Format Matters",
+        "Shelf Life and Storage: Long-term Value Considerations",
+        "Versatility Test: Multi-cuisine and Multi-application Usage"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Professional cooking techniques at home",
+      "target_stage": "Search/Choose",
+      "consumer_question": "How can I achieve restaurant-quality flavors in my home kitchen?",
+      "recommended_ct_bv": {
+        "ct": 40,
+        "bv": 60
+      },
+      "content_angle": "Professional chef secrets adapted for home cooks using modern flavoring techniques",
+      "differentiator": "Instant transformation capability and precise measurement that mimics professional kitchen consistency",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Professional technique translation",
+          "Restaurant-quality home cooking",
+          "Precision flavoring methods"
+        ]
+      },
+      "suggested_sections": [
+        "Restaurant Secrets: How Professional Chefs Achieve Consistent Flavor",
+        "Precision Techniques for Home Kitchen Success",
+        "Scaling Professional Methods for Home Cooking",
+        "Tools and Techniques That Make the Difference"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Time-saving cooking innovations",
+      "target_stage": "Trigger",
+      "consumer_question": "Is there a way to cook flavorful meals without spending hours in the kitchen?",
+      "recommended_ct_bv": {
+        "ct": 85,
+        "bv": 15
+      },
+      "content_angle": "Revolutionary cooking methods that cut prep time while enhancing flavor authenticity",
+      "differentiator": "Ready-to-use format that transforms ordinary food and beverages instantly without any prep work",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Instant cooking transformation",
+          "Zero-prep flavor solutions",
+          "Time-efficient authentic cooking"
+        ]
+      },
+      "suggested_sections": [
+        "The 30-Second Flavor Revolution in Modern Kitchens",
+        "Why Prep Time is the Biggest Barrier to Home Cooking",
+        "Instant Transformation: Science Meets Convenience",
+        "Real Stories: From Hours to Minutes in the Kitchen",
+        "The Future of Effortless Authentic Cooking"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Beverage flavoring innovation",
+      "target_stage": "Trigger",
+      "consumer_question": "Why are homemade drinks and beverages so bland compared to what I get at cafes?",
+      "recommended_ct_bv": {
+        "ct": 80,
+        "bv": 20
+      },
+      "content_angle": "The untapped potential of spice-enhanced beverages and why most home beverage makers miss this opportunity",
+      "differentiator": "Versatile usage across beverages with precise dropper measurement for perfect drink enhancement every time",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Beverage spice enhancement",
+          "Drink flavoring innovation",
+          "Home beverage improvement"
+        ]
+      },
+      "suggested_sections": [
+        "The Missing Ingredient in Home Beverage Making",
+        "Why Cafe Drinks Taste Better: The Spice Factor",
+        "From Chai to Cocktails: Expanding Your Drink Horizons",
+        "The Art of Beverage Spice Balancing",
+        "Common Mistakes in Home Drink Flavoring"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Indian cuisine authenticity at home",
+      "target_stage": "Consider",
+      "consumer_question": "How can I make authentic Indian food at home without the complex spice preparation?",
+      "recommended_ct_bv": {
+        "ct": 65,
+        "bv": 35
+      },
+      "content_angle": "Preserving Indian culinary traditions through modern extraction methods that maintain authenticity",
+      "differentiator": "Authentic flavor from real spices with convenient application that eliminates traditional grinding and prep while maintaining cultural integrity",
+      "competitor_coverage": {
+        "what_they_cover": [],
+        "what_they_miss": [
+          "Indian cuisine simplification",
+          "Authentic flavor preservation",
+          "Cultural cooking adaptation"
+        ]
+      },
+      "suggested_sections": [
+        "The Challenge of Authentic Indian Cooking in Modern Kitchens",
+        "Traditional Techniques vs Modern Convenience: Finding Balance",
+        "Preserving Cultural Flavors Through Innovation",
+        "Essential Indian Flavors Made Accessible",
+        "Building Your Indian Spice Extract Collection"
+      ]
+    }
+  ],
+  "created_at": "2026-02-07T06:07:07.387Z"
+}

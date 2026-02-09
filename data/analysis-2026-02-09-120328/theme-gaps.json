@@ -1,0 +1,107 @@
+{
+  "analysis_id": "analysis-2026-02-09-120328",
+  "themes_by_stage": {
+    "Trigger": {
+      "spicedrop.co.in": [],
+      "www.sprig.co.in": []
+    },
+    "Consider": {
+      "spicedrop.co.in": [],
+      "www.sprig.co.in": []
+    },
+    "Search/Choose": {
+      "spicedrop.co.in": [
+        "brand story and company information"
+      ],
+      "www.sprig.co.in": []
+    },
+    "Buy": {
+      "spicedrop.co.in": [
+        "individual spice extracts",
+        "liquid extracts and oleoresins",
+        "vanilla extracts",
+        "spice blends",
+        "herb products"
+      ],
+      "www.sprig.co.in": [
+        "premium vanilla products",
+        "hot sauces and condiments",
+        "gourmet seasonings",
+        "specialty food products",
+        "artisanal extracts",
+        "combo packs and bundles"
+      ]
+    }
+  },
+  "gaps": [
+    {
+      "theme": "hot sauces and spicy condiments",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor has extensive hot sauce product line with various heat levels and flavor combinations, user has no hot sauce offerings",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "gourmet seasoning blends and specialty mixtures",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor offers Italian seasoning, peri peri seasoning, and pepper medleys while user only has basic pumpkin spice blend",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "specialty food products and spreads",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor offers caramel spreads and other specialty food items that user does not cover",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "product combo packs and bundles",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor has extensive combo pack offerings for gift sets and bulk purchases, user has no bundle options",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "vanilla bean paste with seeds",
+      "stage": "Buy",
+      "priority": "Low",
+      "reason": "Competitor offers textured vanilla products with visible seeds, user only has liquid vanilla extract",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    }
+  ],
+  "stage_gaps": [
+    {
+      "stage": "Trigger",
+      "your_strength": "missing",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "missing",
+      "priority": "Low"
+    },
+    {
+      "stage": "Consider",
+      "your_strength": "missing",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "missing",
+      "priority": "Low"
+    },
+    {
+      "stage": "Search/Choose",
+      "your_strength": "moderate",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "missing",
+      "priority": "Low"
+    }
+  ],
+  "created_at": "2026-02-09T06:38:20.914Z"
+}

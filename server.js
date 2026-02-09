@@ -1481,29 +1481,167 @@ Response Format (JSON only, no markdown):
   };
   await saveAnalysisFile(analysisId, 'content-briefs.json', contentBriefs);
 
-  // Generate and save content-briefs.md (human-readable)
+  // Generate and save content-briefs.md (human-readable, plain language)
   const now = new Date().toISOString().split('T')[0];
-  let markdown = `# Content Strategy Recommendations\nGenerated: ${now} | Analysis ID: ${analysisId}\n\n---\n`;
 
-  (briefsData.briefs || []).forEach((brief, index) => {
-    markdown += `\n## Brief ${index + 1}: ${brief.target_theme}\n`;
-    markdown += `**Priority:** ${brief.priority}\n`;
-    markdown += `**Target Stage:** ${brief.target_stage} (CT ${brief.recommended_ct_bv.ct} / BV ${brief.recommended_ct_bv.bv})\n`;
-    markdown += `**Consumer Question:** ${brief.consumer_question}\n\n`;
-    markdown += `### Content Angle\n${brief.content_angle}`;
-    if (brief.differentiator) {
-      markdown += ` ${brief.differentiator}`;
-    }
-    markdown += `\n\n`;
-    markdown += `### Competitor Gap\n`;
-    markdown += `- **What they cover:** ${(brief.competitor_coverage.what_they_cover || []).join(', ')}\n`;
-    markdown += `- **What they miss:** ${(brief.competitor_coverage.what_they_miss || []).join(', ')}\n\n`;
-    markdown += `### Suggested Sections\n`;
-    (brief.suggested_sections || []).forEach((section, i) => {
-      markdown += `${i + 1}. ${section}\n`;
-    });
-    markdown += `\n---\n`;
+  // Plain-language mappings (keep CT/BV internal, never expose to client)
+  const stageToPlain = {
+    'Trigger': 'Awareness (educational content)',
+    'Consider': 'Consideration (comparing options)',
+    'Search/Choose': 'Evaluation (narrowing choices)',
+    'Buy': 'Decision (ready to purchase)'
+  };
+  const stageToContentType = {
+    'Trigger': 'Educational content (for people discovering the category)',
+    'Consider': 'Comparison content (for people exploring options)',
+    'Search/Choose': 'Evaluation content (for people narrowing choices)',
+    'Buy': 'Product-focused content (for people ready to buy)'
+  };
+
+  // Gather brand info
+  const userBrand = brandProfiles.brands[userDomain] || {};
+  const userBrandName = userBrand.name || userDomain;
+  const competitorDomains = Object.keys(brandProfiles.brands).filter(d => d !== userDomain);
+
+  let markdown = `# Content Strategy Report\n`;
+  markdown += `**Prepared for:** ${userBrandName}  \n`;
+  markdown += `**Date:** ${now}  \n`;
+  markdown += `**Compared against:** ${competitorDomains.map(d => (brandProfiles.brands[d]?.name || d)).join(', ')}\n\n`;
+  markdown += `---\n\n`;
+
+  // --- Section 1: What We Looked At ---
+  const userPageCount = userBrand.pages_crawled || (userBrand.pages || []).length || 0;
+  let totalCompPages = 0;
+  competitorDomains.forEach(d => {
+    const cp = brandProfiles.brands[d];
+    totalCompPages += cp.pages_crawled || (cp.pages || []).length || 0;
   });
+
+  markdown += `## What We Looked At\n\n`;
+  markdown += `We analyzed **${userPageCount} pages** on your site and **${totalCompPages} pages** across ${competitorDomains.length} competitor site${competitorDomains.length > 1 ? 's' : ''} to find content your competitors have that you're missing.\n\n`;
+
+  // Brand summary table
+  markdown += `| Brand | Domain | Positioning | Pages Analyzed |\n`;
+  markdown += `|-------|--------|-------------|----------------|\n`;
+  markdown += `| **${userBrandName}** (You) | ${userDomain} | ${userBrand.positioning || '—'} | ${userPageCount} |\n`;
+  competitorDomains.forEach(d => {
+    const cp = brandProfiles.brands[d];
+    const cpName = cp.name || d;
+    const cpPages = cp.pages_crawled || (cp.pages || []).length || 0;
+    markdown += `| ${cpName} | ${d} | ${cp.positioning || '—'} | ${cpPages} |\n`;
+  });
+  markdown += `\n---\n\n`;
+
+  // --- Section 2: Where You Stand Today ---
+  markdown += `## Where You Stand Today\n\n`;
+  const stages = ['Trigger', 'Consider', 'Search/Choose', 'Buy'];
+
+  // Build header row
+  const allDomains = [userDomain, ...competitorDomains];
+  let headerRow = '| Stage |';
+  let separatorRow = '|-------|';
+  allDomains.forEach(d => {
+    const name = d === userDomain ? `**You** (${userBrandName})` : (brandProfiles.brands[d]?.name || d);
+    headerRow += ` ${name} |`;
+    separatorRow += '--------|';
+  });
+  markdown += `${headerRow}\n${separatorRow}\n`;
+
+  stages.forEach(stage => {
+    let row = `| ${stageToPlain[stage] || stage} |`;
+    allDomains.forEach(d => {
+      const siteData = contentAnalysis.brand_content[d];
+      let count = 0;
+      if (siteData && siteData.stage_coverage && siteData.stage_coverage[stage]) {
+        count = siteData.stage_coverage[stage].count || 0;
+      } else if (siteData && siteData.pages) {
+        count = siteData.pages.filter(p => p.stage === stage).length;
+      }
+      row += ` ${count === 0 ? 'No content' : `${count} page${count > 1 ? 's' : ''}`} |`;
+    });
+    markdown += `${row}\n`;
+  });
+
+  // Generate a plain-English takeaway
+  const userStages = {};
+  stages.forEach(stage => {
+    const siteData = contentAnalysis.brand_content[userDomain];
+    let count = 0;
+    if (siteData && siteData.stage_coverage && siteData.stage_coverage[stage]) {
+      count = siteData.stage_coverage[stage].count || 0;
+    } else if (siteData && siteData.pages) {
+      count = siteData.pages.filter(p => p.stage === stage).length;
+    }
+    userStages[stage] = count;
+  });
+
+  const missingStages = stages.filter(s => userStages[s] === 0).map(s => stageToPlain[s] || s);
+  if (missingStages.length > 0) {
+    markdown += `\n**What this means:** You have no content in: ${missingStages.join(', ')}. `;
+    markdown += `This means potential customers can't find you during those parts of their buying journey.\n`;
+  }
+  markdown += `\n---\n\n`;
+
+  // --- Section 3: Content Gaps We Found ---
+  const relevantGaps = (themeGaps.gaps || []).filter(g => g.priority !== 'Low');
+  if (relevantGaps.length > 0) {
+    markdown += `## Content Gaps We Found\n\n`;
+    relevantGaps.forEach((gap, i) => {
+      markdown += `### ${i + 1}. ${gap.theme}\n`;
+      markdown += `**Priority:** ${gap.priority}  \n`;
+      markdown += `**Why it matters:** ${gap.reason}  \n`;
+      markdown += `**Competitor${(gap.competitors_covering || []).length > 1 ? 's' : ''}:** ${(gap.competitors_covering || []).map(d => (brandProfiles.brands[d]?.name || d).replace('www.', '')).join(', ')}\n\n`;
+    });
+    markdown += `---\n\n`;
+  }
+
+  // --- Section 4: Recommended Content to Create ---
+  const briefs = briefsData.briefs || [];
+  if (briefs.length > 0) {
+    markdown += `## Recommended Content to Create\n\n`;
+
+    briefs.forEach((brief, index) => {
+      markdown += `### ${index + 1}. ${brief.target_theme}\n`;
+      markdown += `**Priority:** ${brief.priority}  \n`;
+      markdown += `**Type:** ${stageToContentType[brief.target_stage] || brief.target_stage}\n\n`;
+
+      markdown += `**Question your customer is asking:**\n`;
+      markdown += `> "${brief.consumer_question}"\n\n`;
+
+      markdown += `**Your angle:**  \n`;
+      markdown += `${brief.content_angle}\n\n`;
+
+      if (brief.differentiator) {
+        markdown += `**What makes you different:**  \n`;
+        markdown += `${brief.differentiator}\n\n`;
+      }
+
+      if (brief.competitor_coverage) {
+        const covers = brief.competitor_coverage.what_they_cover || [];
+        const misses = brief.competitor_coverage.what_they_miss || [];
+        if (covers.length > 0) {
+          markdown += `**What competitors talk about:**\n`;
+          covers.forEach(item => { markdown += `- ${item}\n`; });
+          markdown += `\n`;
+        }
+        if (misses.length > 0) {
+          markdown += `**What they're missing (your opportunity):**\n`;
+          misses.forEach(item => { markdown += `- ${item}\n`; });
+          markdown += `\n`;
+        }
+      }
+
+      if (brief.suggested_sections && brief.suggested_sections.length > 0) {
+        markdown += `**Suggested article outline:**\n`;
+        brief.suggested_sections.forEach((section, i) => {
+          markdown += `${i + 1}. ${section}\n`;
+        });
+        markdown += `\n`;
+      }
+
+      markdown += `---\n\n`;
+    });
+  }
 
   // Save markdown file
   const dir = await getAnalysisDir(analysisId);

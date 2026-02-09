@@ -1,0 +1,1148 @@
+import { useState } from "react";
+
+const data = {
+  sites: [
+    {
+      name: "spicedrop.co.in",
+      label: "You",
+      stages: { Trigger: 0, Consider: 0, "Search/Choose": 18, Buy: 25 },
+    },
+    {
+      name: "www.sprig.co.in",
+      label: "Competitor",
+      stages: { Trigger: 0, Consider: 0, "Search/Choose": 0, Buy: 35 },
+    },
+  ],
+  contentGaps: [
+    {
+      title: "Premium vanilla & baking extracts",
+      subtitle: "Artisanal positioning",
+      priority: "MEDIUM",
+      stage: "Buy",
+      description:
+        "Competitor offers premium vanilla bean paste, bourbon vanilla extract with Madagascar beans positioning that user lacks",
+      coveredBy: "www.sprig.co.in",
+    },
+    {
+      title: "Gourmet seasoning blends",
+      subtitle: "Pepper medleys",
+      priority: "MEDIUM",
+      stage: "Buy",
+      description:
+        "Competitor offers sophisticated seasoning blends like Italian seasoning, six pepper medley that could complement user's extract offerings",
+      coveredBy: "www.sprig.co.in",
+    },
+    {
+      title: "Product combo packs & bundles",
+      subtitle: "Multi-product bundles",
+      priority: "MEDIUM",
+      stage: "Buy",
+      description:
+        "Competitor heavily features combo packs and multi-product bundles which user doesn't offer",
+      coveredBy: "www.sprig.co.in",
+    },
+    {
+      title: "Category-specific collections",
+      subtitle: "Themed product groupings",
+      priority: "MEDIUM",
+      stage: "Buy",
+      description:
+        "Competitor organizes products into themed collections like 'Vanilla & Baking Range' which user lacks",
+      coveredBy: "www.sprig.co.in",
+    },
+    {
+      title: "Hot sauces & condiments",
+      subtitle: "Condiment products",
+      priority: "LOW",
+      stage: "Buy",
+      description:
+        "Competitor covers hot sauce category which user doesn't offer, though may be outside core extract business",
+      coveredBy: "www.sprig.co.in",
+    },
+  ],
+  stageGaps: [
+    { stage: "Trigger", you: "Missing", competitor: "Missing", priority: "LOW" },
+    { stage: "Consider", you: "Missing", competitor: "Missing", priority: "LOW" },
+    { stage: "Search/Choose", you: "Weak", competitor: "Missing", priority: "LOW" },
+    { stage: "Buy", you: "Weak", competitor: "Weak", priority: "MEDIUM" },
+  ],
+  briefs: [
+    {
+      id: 1,
+      title: "Premium Vanilla & Baking Extracts",
+      subtitle: "Artisanal Positioning",
+      priority: "Medium",
+      stage: "Buy",
+      ct: 20,
+      bv: 80,
+      question: "What's the best vanilla extract for premium baking that gives consistent results?",
+      angle: "Precision-dosed vanilla extracts that eliminate guesswork in premium baking",
+      differentiator:
+        "Precise dosing with dropper — one drop transforms entire portions, ensuring consistent flavor intensity in every drop unlike traditional splash bottles",
+      competitorsCover: [
+        "Madagascar vanilla beans",
+        "Bourbon vanilla positioning",
+        "Premium quality sourcing",
+        "Artisanal extraction",
+      ],
+      competitorsMiss: [
+        "Precise dosing control",
+        "Dropper convenience",
+        "Exact portion measurements",
+        "Consistent intensity per drop",
+      ],
+      sections: [
+        "Why Precision Matters in Premium Baking",
+        "One Drop Vanilla vs Traditional Extracts",
+        "Achieving Consistent Results Every Time",
+        "From Cookies to Crème Brûlée: Perfect Dosing Guide",
+      ],
+    },
+    {
+      id: 2,
+      title: "Gourmet Seasoning Blends",
+      subtitle: "Pepper Medleys",
+      priority: "Medium",
+      stage: "Buy",
+      ct: 25,
+      bv: 75,
+      question: "How can I create restaurant-quality seasoning blends at home?",
+      angle: "Create custom gourmet blends using precision liquid extracts instead of pre-made mixes",
+      differentiator:
+        "Ultimate convenience — no peeling, chopping, or crushing required, plus versatile use across sweet and savory dishes allows for infinite blend customization",
+      competitorsCover: [
+        "Pre-made Italian seasoning",
+        "Six pepper medley",
+        "Fixed blend ratios",
+        "Traditional dry seasonings",
+      ],
+      competitorsMiss: [
+        "Custom blend flexibility",
+        "Liquid extract convenience",
+        "Adjustable intensity",
+        "Cross-category versatility",
+      ],
+      sections: [
+        "Building Flavor Profiles with Liquid Extracts",
+        "5-Minute Gourmet Blends Using Spice Drops",
+        "From Mediterranean to Asian: Versatile Extract Combinations",
+        "Adjusting Intensity to Your Taste Preference",
+      ],
+    },
+    {
+      id: 3,
+      title: "Product Combo Packs & Bundles",
+      subtitle: "Bundle Strategy",
+      priority: "Medium",
+      stage: "Buy",
+      ct: 15,
+      bv: 85,
+      question: "What spice extract combinations work best together for different cooking styles?",
+      angle: "Curated extract combinations that maximize convenience and minimize kitchen clutter",
+      differentiator:
+        "Long shelf life of 2 years from manufacture date means bundle investments last longer, plus one drop per portion makes each bundle incredibly cost-effective",
+      competitorsCover: [
+        "Multi-product packaging",
+        "Theme-based groupings",
+        "Bulk purchasing options",
+        "Gift-ready presentations",
+      ],
+      competitorsMiss: [
+        "Long-term value proposition",
+        "Space-saving liquid format",
+        "Usage efficiency per bundle",
+        "Cross-category versatility",
+      ],
+      sections: [
+        "Essential Extract Starter Packs for New Cooks",
+        "Maximizing Value: Why Liquid Extracts Go Further",
+        "Storage Solutions: From Cluttered Spice Rack to Streamlined Drops",
+        "Mix & Match: Creating Your Perfect Extract Collection",
+      ],
+    },
+    {
+      id: 4,
+      title: "Category-Specific Collections",
+      subtitle: "Product Collections",
+      priority: "Medium",
+      stage: "Buy",
+      ct: 30,
+      bv: 70,
+      question:
+        "What are the must-have extracts for specific types of cooking like baking or Indian cuisine?",
+      angle: "Cross-category extract collections that break traditional cooking boundaries",
+      differentiator:
+        "Versatile use across sweet and savory dishes, beverages means single extracts work across multiple cooking categories, unlike traditional single-purpose products",
+      competitorsCover: [
+        "Vanilla & Baking Range",
+        "Category-specific groupings",
+        "Traditional use cases",
+        "Single-purpose positioning",
+      ],
+      competitorsMiss: [
+        "Cross-category versatility",
+        "Beverage applications",
+        "Sweet-to-savory flexibility",
+        "Multi-purpose value",
+      ],
+      sections: [
+        "Breaking the Rules: Vanilla in Savory Dishes",
+        "Essential Extracts for Modern Fusion Cooking",
+        "From Cocktails to Curries: Multi-Purpose Extract Guide",
+        "Building Your Universal Extract Pantry",
+      ],
+    },
+  ],
+};
+
+function getScoreColor(score) {
+  if (score >= 70) return "#1a7a3a";
+  if (score >= 40) return "#b8860b";
+  if (score >= 1) return "#c53030";
+  return "#94a3b8";
+}
+
+function getScoreLabel(score) {
+  if (score >= 70) return "Strong";
+  if (score >= 40) return "Moderate";
+  if (score >= 1) return "Weak";
+  return "Missing";
+}
+
+function getScoreBg(score) {
+  if (score >= 70) return "rgba(26,122,58,0.08)";
+  if (score >= 40) return "rgba(184,134,11,0.08)";
+  if (score >= 1) return "rgba(197,48,48,0.06)";
+  return "rgba(148,163,184,0.06)";
+}
+
+function StageCell({ score, isYou }) {
+  const color = getScoreColor(score);
+  const label = getScoreLabel(score);
+  return (
+    <div
+      style={{
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        gap: 6,
+        padding: "14px 12px",
+        borderRadius: 10,
+        background: getScoreBg(score),
+        border: `1.5px solid ${score > 0 ? color + "22" : "transparent"}`,
+        minWidth: 90,
+      }}
+    >
+      <div
+        style={{
+          width: 32,
+          height: 32,
+          borderRadius: "50%",
+          background: score > 0 ? color + "18" : "#f1f5f9",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          border: `2px solid ${score > 0 ? color : "#cbd5e1"}`,
+        }}
+      >
+        {score > 0 ? (
+          <span style={{ fontFamily: "'DM Mono', monospace", fontSize: 11, fontWeight: 600, color }}>
+            {score}
+          </span>
+        ) : (
+          <span style={{ fontSize: 10, color: "#94a3b8" }}>—</span>
+        )}
+      </div>
+      <span
+        style={{
+          fontSize: 11,
+          fontWeight: 600,
+          color,
+          textTransform: "uppercase",
+          letterSpacing: "0.05em",
+          fontFamily: "'DM Mono', monospace",
+        }}
+      >
+        {label}
+      </span>
+    </div>
+  );
+}
+
+function PriorityBadge({ priority, small }) {
+  const colors = {
+    MEDIUM: { bg: "#fef3c7", text: "#92400e", border: "#fcd34d" },
+    LOW: { bg: "#f1f5f9", text: "#64748b", border: "#cbd5e1" },
+    HIGH: { bg: "#fee2e2", text: "#991b1b", border: "#fca5a5" },
+  };
+  const c = colors[priority] || colors.LOW;
+  return (
+    <span
+      style={{
+        fontSize: small ? 9 : 10,
+        fontWeight: 700,
+        textTransform: "uppercase",
+        letterSpacing: "0.08em",
+        color: c.text,
+        background: c.bg,
+        border: `1px solid ${c.border}`,
+        padding: small ? "2px 6px" : "3px 8px",
+        borderRadius: 4,
+        fontFamily: "'DM Mono', monospace",
+      }}
+    >
+      {priority}
+    </span>
+  );
+}
+
+function StageBadge({ stage }) {
+  return (
+    <span
+      style={{
+        fontSize: 10,
+        fontWeight: 600,
+        textTransform: "uppercase",
+        letterSpacing: "0.06em",
+        color: "#475569",
+        background: "#f8fafc",
+        border: "1px solid #e2e8f0",
+        padding: "3px 8px",
+        borderRadius: 4,
+        fontFamily: "'DM Mono', monospace",
+      }}
+    >
+      {stage}
+    </span>
+  );
+}
+
+function BriefCard({ brief, isExpanded, onToggle }) {
+  return (
+    <div
+      style={{
+        background: "#fff",
+        borderRadius: 14,
+        border: "1px solid #e8ecf1",
+        overflow: "hidden",
+        transition: "box-shadow 0.2s",
+        boxShadow: isExpanded ? "0 4px 24px rgba(0,0,0,0.06)" : "0 1px 3px rgba(0,0,0,0.04)",
+      }}
+    >
+      <button
+        onClick={onToggle}
+        style={{
+          width: "100%",
+          padding: "20px 24px",
+          display: "flex",
+          alignItems: "center",
+          gap: 16,
+          background: isExpanded ? "#fafbfd" : "#fff",
+          border: "none",
+          cursor: "pointer",
+          textAlign: "left",
+          transition: "background 0.15s",
+        }}
+        onMouseEnter={(e) => !isExpanded && (e.currentTarget.style.background = "#fafbfd")}
+        onMouseLeave={(e) => !isExpanded && (e.currentTarget.style.background = "#fff")}
+      >
+        <div
+          style={{
+            width: 36,
+            height: 36,
+            borderRadius: 10,
+            background: "linear-gradient(135deg, #1e293b, #334155)",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "center",
+            flexShrink: 0,
+          }}
+        >
+          <span
+            style={{
+              color: "#fff",
+              fontSize: 14,
+              fontWeight: 700,
+              fontFamily: "'DM Mono', monospace",
+            }}
+          >
+            {brief.id}
+          </span>
+        </div>
+        <div style={{ flex: 1, minWidth: 0 }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 8, marginBottom: 4 }}>
+            <span
+              style={{
+                fontFamily: "'Instrument Serif', Georgia, serif",
+                fontSize: 18,
+                fontWeight: 400,
+                color: "#0f172a",
+              }}
+            >
+              {brief.title}
+            </span>
+          </div>
+          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+            <PriorityBadge priority={brief.priority.toUpperCase()} small />
+            <StageBadge stage={brief.stage} />
+            <span
+              style={{
+                fontSize: 10,
+                color: "#94a3b8",
+                fontFamily: "'DM Mono', monospace",
+                fontWeight: 500,
+              }}
+            >
+              CT {brief.ct} · BV {brief.bv}
+            </span>
+          </div>
+        </div>
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 20 20"
+          fill="none"
+          style={{
+            transform: isExpanded ? "rotate(180deg)" : "rotate(0deg)",
+            transition: "transform 0.25s cubic-bezier(0.4,0,0.2,1)",
+            flexShrink: 0,
+          }}
+        >
+          <path
+            d="M5 7.5L10 12.5L15 7.5"
+            stroke="#94a3b8"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+        </svg>
+      </button>
+
+      {isExpanded && (
+        <div
+          style={{
+            padding: "0 24px 24px",
+            borderTop: "1px solid #f1f5f9",
+          }}
+        >
+          {/* Consumer Question */}
+          <div
+            style={{
+              margin: "20px 0 24px",
+              padding: "16px 20px",
+              background: "linear-gradient(135deg, #f8fafc, #f1f5f9)",
+              borderRadius: 10,
+              borderLeft: "3px solid #1e293b",
+            }}
+          >
+            <div
+              style={{
+                fontSize: 10,
+                fontWeight: 700,
+                textTransform: "uppercase",
+                letterSpacing: "0.1em",
+                color: "#64748b",
+                marginBottom: 6,
+                fontFamily: "'DM Mono', monospace",
+              }}
+            >
+              Consumer Question
+            </div>
+            <div
+              style={{
+                fontFamily: "'Instrument Serif', Georgia, serif",
+                fontSize: 16,
+                color: "#1e293b",
+                lineHeight: 1.5,
+              }}
+            >
+              {brief.question}
+            </div>
+          </div>
+
+          {/* Angle + Differentiator */}
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "1fr 1fr",
+              gap: 16,
+              marginBottom: 24,
+            }}
+          >
+            <div>
+              <div
+                style={{
+                  fontSize: 10,
+                  fontWeight: 700,
+                  textTransform: "uppercase",
+                  letterSpacing: "0.1em",
+                  color: "#64748b",
+                  marginBottom: 8,
+                  fontFamily: "'DM Mono', monospace",
+                }}
+              >
+                Content Angle
+              </div>
+              <div style={{ fontSize: 14, color: "#334155", lineHeight: 1.6 }}>{brief.angle}</div>
+            </div>
+            <div>
+              <div
+                style={{
+                  fontSize: 10,
+                  fontWeight: 700,
+                  textTransform: "uppercase",
+                  letterSpacing: "0.1em",
+                  color: "#64748b",
+                  marginBottom: 8,
+                  fontFamily: "'DM Mono', monospace",
+                }}
+              >
+                Your Differentiator
+              </div>
+              <div style={{ fontSize: 14, color: "#334155", lineHeight: 1.6 }}>
+                {brief.differentiator}
+              </div>
+            </div>
+          </div>
+
+          {/* Competitor Analysis */}
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "1fr 1fr",
+              gap: 0,
+              marginBottom: 24,
+              borderRadius: 10,
+              overflow: "hidden",
+              border: "1px solid #e8ecf1",
+            }}
+          >
+            <div style={{ padding: 18, background: "#fafbfd" }}>
+              <div
+                style={{
+                  fontSize: 10,
+                  fontWeight: 700,
+                  textTransform: "uppercase",
+                  letterSpacing: "0.1em",
+                  color: "#94a3b8",
+                  marginBottom: 12,
+                  fontFamily: "'DM Mono', monospace",
+                }}
+              >
+                What competitors cover
+              </div>
+              <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
+                {brief.competitorsCover.map((item, i) => (
+                  <div
+                    key={i}
+                    style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 13, color: "#64748b" }}
+                  >
+                    <span style={{ color: "#cbd5e1", fontSize: 14 }}>○</span>
+                    {item}
+                  </div>
+                ))}
+              </div>
+            </div>
+            <div style={{ padding: 18, background: "#fffbf5", borderLeft: "1px solid #e8ecf1" }}>
+              <div
+                style={{
+                  fontSize: 10,
+                  fontWeight: 700,
+                  textTransform: "uppercase",
+                  letterSpacing: "0.1em",
+                  color: "#b8860b",
+                  marginBottom: 12,
+                  fontFamily: "'DM Mono', monospace",
+                }}
+              >
+                What they miss ✦
+              </div>
+              <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
+                {brief.competitorsMiss.map((item, i) => (
+                  <div
+                    key={i}
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      gap: 8,
+                      fontSize: 13,
+                      color: "#1e293b",
+                      fontWeight: 500,
+                    }}
+                  >
+                    <span style={{ color: "#b8860b", fontSize: 8 }}>●</span>
+                    {item}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          {/* Suggested Sections */}
+          <div>
+            <div
+              style={{
+                fontSize: 10,
+                fontWeight: 700,
+                textTransform: "uppercase",
+                letterSpacing: "0.1em",
+                color: "#64748b",
+                marginBottom: 12,
+                fontFamily: "'DM Mono', monospace",
+              }}
+            >
+              Suggested Article Sections
+            </div>
+            <div style={{ display: "flex", flexDirection: "column", gap: 0 }}>
+              {brief.sections.map((section, i) => (
+                <div
+                  key={i}
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: 12,
+                    padding: "10px 0",
+                    borderBottom: i < brief.sections.length - 1 ? "1px solid #f1f5f9" : "none",
+                  }}
+                >
+                  <span
+                    style={{
+                      fontFamily: "'DM Mono', monospace",
+                      fontSize: 11,
+                      fontWeight: 600,
+                      color: "#94a3b8",
+                      width: 20,
+                      textAlign: "right",
+                      flexShrink: 0,
+                    }}
+                  >
+                    {i + 1}.
+                  </span>
+                  <span style={{ fontSize: 14, color: "#334155" }}>{section}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+export default function ContentStrategyDashboard() {
+  const [expandedBrief, setExpandedBrief] = useState(0);
+  const [activeTab, setActiveTab] = useState("overview");
+
+  const stages = ["Trigger", "Consider", "Search/Choose", "Buy"];
+
+  return (
+    <div
+      style={{
+        minHeight: "100vh",
+        background: "#f6f7f9",
+        fontFamily: "'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif",
+      }}
+    >
+      <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Instrument+Serif&display=swap"
+        rel="stylesheet"
+      />
+      <style>{`
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+      `}</style>
+
+      {/* Header */}
+      <div
+        style={{
+          background: "#fff",
+          borderBottom: "1px solid #e8ecf1",
+          padding: "24px 40px 0",
+        }}
+      >
+        <div style={{ maxWidth: 1100, margin: "0 auto" }}>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "flex-end",
+              justifyContent: "space-between",
+              marginBottom: 24,
+            }}
+          >
+            <div>
+              <div
+                style={{
+                  fontSize: 11,
+                  fontWeight: 600,
+                  textTransform: "uppercase",
+                  letterSpacing: "0.12em",
+                  color: "#94a3b8",
+                  marginBottom: 6,
+                  fontFamily: "'DM Mono', monospace",
+                }}
+              >
+                Content Strategy
+              </div>
+              <h1
+                style={{
+                  fontFamily: "'Instrument Serif', Georgia, serif",
+                  fontSize: 32,
+                  fontWeight: 400,
+                  color: "#0f172a",
+                  lineHeight: 1.2,
+                }}
+              >
+                Competitive Analysis & Briefs
+              </h1>
+            </div>
+            <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+              <div
+                style={{
+                  fontSize: 12,
+                  color: "#64748b",
+                  fontFamily: "'DM Mono', monospace",
+                }}
+              >
+                spicedrop.co.in vs sprig.co.in
+              </div>
+              <button
+                style={{
+                  padding: "8px 20px",
+                  background: "#1e293b",
+                  color: "#fff",
+                  border: "none",
+                  borderRadius: 8,
+                  fontSize: 13,
+                  fontWeight: 600,
+                  cursor: "pointer",
+                  fontFamily: "'DM Sans', sans-serif",
+                }}
+              >
+                Export Briefs ↓
+              </button>
+            </div>
+          </div>
+
+          {/* Tabs */}
+          <div style={{ display: "flex", gap: 0 }}>
+            {[
+              { id: "overview", label: "Coverage Overview" },
+              { id: "gaps", label: "Content Gaps" },
+              { id: "briefs", label: "Content Briefs" },
+            ].map((tab) => (
+              <button
+                key={tab.id}
+                onClick={() => setActiveTab(tab.id)}
+                style={{
+                  padding: "10px 20px",
+                  fontSize: 13,
+                  fontWeight: 600,
+                  color: activeTab === tab.id ? "#0f172a" : "#94a3b8",
+                  background: "none",
+                  border: "none",
+                  borderBottom: activeTab === tab.id ? "2px solid #0f172a" : "2px solid transparent",
+                  cursor: "pointer",
+                  fontFamily: "'DM Sans', sans-serif",
+                  transition: "all 0.15s",
+                  marginBottom: -1,
+                }}
+              >
+                {tab.label}
+                {tab.id === "briefs" && (
+                  <span
+                    style={{
+                      marginLeft: 6,
+                      fontSize: 10,
+                      background: "#f1f5f9",
+                      color: "#64748b",
+                      padding: "2px 6px",
+                      borderRadius: 4,
+                      fontFamily: "'DM Mono', monospace",
+                    }}
+                  >
+                    {data.briefs.length}
+                  </span>
+                )}
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* Body */}
+      <div style={{ maxWidth: 1100, margin: "0 auto", padding: "32px 40px 60px" }}>
+        {/* Overview Tab */}
+        {activeTab === "overview" && (
+          <div>
+            {/* Stage Coverage */}
+            <div
+              style={{
+                background: "#fff",
+                borderRadius: 16,
+                border: "1px solid #e8ecf1",
+                padding: 28,
+                marginBottom: 24,
+              }}
+            >
+              <div
+                style={{
+                  fontSize: 10,
+                  fontWeight: 700,
+                  textTransform: "uppercase",
+                  letterSpacing: "0.1em",
+                  color: "#94a3b8",
+                  marginBottom: 20,
+                  fontFamily: "'DM Mono', monospace",
+                }}
+              >
+                Stage Coverage Comparison
+              </div>
+
+              {/* Funnel Header */}
+              <div
+                style={{
+                  display: "grid",
+                  gridTemplateColumns: "140px 1fr 1fr 1fr 1fr",
+                  gap: 8,
+                  marginBottom: 8,
+                }}
+              >
+                <div />
+                {stages.map((stage) => (
+                  <div
+                    key={stage}
+                    style={{
+                      textAlign: "center",
+                      fontSize: 11,
+                      fontWeight: 700,
+                      textTransform: "uppercase",
+                      letterSpacing: "0.08em",
+                      color: "#475569",
+                      fontFamily: "'DM Mono', monospace",
+                      padding: "8px 0",
+                    }}
+                  >
+                    {stage}
+                  </div>
+                ))}
+              </div>
+
+              {/* Arrow connecting stages */}
+              <div
+                style={{
+                  display: "grid",
+                  gridTemplateColumns: "140px 1fr 1fr 1fr 1fr",
+                  gap: 8,
+                  marginBottom: 12,
+                }}
+              >
+                <div />
+                <div
+                  style={{
+                    gridColumn: "2 / -1",
+                    height: 2,
+                    background:
+                      "linear-gradient(90deg, #e2e8f0, #cbd5e1 30%, #94a3b8 60%, #64748b)",
+                    borderRadius: 1,
+                    position: "relative",
+                  }}
+                >
+                  <div
+                    style={{
+                      position: "absolute",
+                      right: -2,
+                      top: -4,
+                      width: 0,
+                      height: 0,
+                      borderTop: "5px solid transparent",
+                      borderBottom: "5px solid transparent",
+                      borderLeft: "8px solid #64748b",
+                    }}
+                  />
+                </div>
+              </div>
+
+              {/* Rows */}
+              {data.sites.map((site, si) => (
+                <div
+                  key={si}
+                  style={{
+                    display: "grid",
+                    gridTemplateColumns: "140px 1fr 1fr 1fr 1fr",
+                    gap: 8,
+                    marginBottom: si === 0 ? 8 : 0,
+                  }}
+                >
+                  <div
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      gap: 8,
+                    }}
+                  >
+                    <div
+                      style={{
+                        width: 8,
+                        height: 8,
+                        borderRadius: 2,
+                        background: si === 0 ? "#1e293b" : "#94a3b8",
+                        flexShrink: 0,
+                      }}
+                    />
+                    <div>
+                      <div
+                        style={{
+                          fontSize: 12,
+                          fontWeight: 700,
+                          color: si === 0 ? "#0f172a" : "#64748b",
+                        }}
+                      >
+                        {site.label}
+                      </div>
+                      <div
+                        style={{
+                          fontSize: 10,
+                          color: "#94a3b8",
+                          fontFamily: "'DM Mono', monospace",
+                        }}
+                      >
+                        {site.name.replace("www.", "")}
+                      </div>
+                    </div>
+                  </div>
+                  {stages.map((stage) => (
+                    <StageCell key={stage} score={site.stages[stage]} isYou={si === 0} />
+                  ))}
+                </div>
+              ))}
+
+              {/* Legend */}
+              <div
+                style={{
+                  display: "flex",
+                  gap: 20,
+                  marginTop: 20,
+                  paddingTop: 16,
+                  borderTop: "1px solid #f1f5f9",
+                }}
+              >
+                {[
+                  { label: "Strong (70+)", color: "#1a7a3a" },
+                  { label: "Moderate (40–69)", color: "#b8860b" },
+                  { label: "Weak (1–39)", color: "#c53030" },
+                  { label: "Missing", color: "#94a3b8" },
+                ].map((item) => (
+                  <div key={item.label} style={{ display: "flex", alignItems: "center", gap: 6 }}>
+                    <div
+                      style={{
+                        width: 8,
+                        height: 8,
+                        borderRadius: "50%",
+                        background: item.color,
+                      }}
+                    />
+                    <span
+                      style={{
+                        fontSize: 11,
+                        color: "#64748b",
+                        fontFamily: "'DM Mono', monospace",
+                      }}
+                    >
+                      {item.label}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Stage Gaps */}
+            <div
+              style={{
+                background: "#fff",
+                borderRadius: 16,
+                border: "1px solid #e8ecf1",
+                padding: 28,
+              }}
+            >
+              <div
+                style={{
+                  fontSize: 10,
+                  fontWeight: 700,
+                  textTransform: "uppercase",
+                  letterSpacing: "0.1em",
+                  color: "#94a3b8",
+                  marginBottom: 20,
+                  fontFamily: "'DM Mono', monospace",
+                }}
+              >
+                Stage-by-Stage Gaps
+              </div>
+
+              <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr 1fr 1fr", gap: 12 }}>
+                {data.stageGaps.map((gap, i) => (
+                  <div
+                    key={i}
+                    style={{
+                      padding: 18,
+                      borderRadius: 12,
+                      border: "1px solid #e8ecf1",
+                      background: "#fafbfd",
+                    }}
+                  >
+                    <div
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        justifyContent: "space-between",
+                        marginBottom: 14,
+                      }}
+                    >
+                      <span
+                        style={{
+                          fontSize: 13,
+                          fontWeight: 700,
+                          color: "#0f172a",
+                        }}
+                      >
+                        {gap.stage}
+                      </span>
+                      <PriorityBadge priority={gap.priority} small />
+                    </div>
+                    <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+                        <span style={{ fontSize: 11, color: "#64748b", fontWeight: 500 }}>You</span>
+                        <span
+                          style={{
+                            fontSize: 11,
+                            fontWeight: 700,
+                            color: getScoreColor(gap.you === "Weak" ? 18 : 0),
+                            fontFamily: "'DM Mono', monospace",
+                          }}
+                        >
+                          {gap.you}
+                        </span>
+                      </div>
+                      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+                        <span style={{ fontSize: 11, color: "#64748b", fontWeight: 500 }}>Competitor</span>
+                        <span
+                          style={{
+                            fontSize: 11,
+                            fontWeight: 700,
+                            color: getScoreColor(gap.competitor === "Weak" ? 18 : 0),
+                            fontFamily: "'DM Mono', monospace",
+                          }}
+                        >
+                          {gap.competitor}
+                        </span>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* Gaps Tab */}
+        {activeTab === "gaps" && (
+          <div>
+            <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+              {data.contentGaps.map((gap, i) => (
+                <div
+                  key={i}
+                  style={{
+                    background: "#fff",
+                    borderRadius: 14,
+                    border: "1px solid #e8ecf1",
+                    padding: "20px 24px",
+                    display: "grid",
+                    gridTemplateColumns: "1fr auto",
+                    gap: 16,
+                    alignItems: "center",
+                    transition: "box-shadow 0.15s",
+                  }}
+                  onMouseEnter={(e) =>
+                    (e.currentTarget.style.boxShadow = "0 2px 12px rgba(0,0,0,0.05)")
+                  }
+                  onMouseLeave={(e) => (e.currentTarget.style.boxShadow = "none")}
+                >
+                  <div>
+                    <div
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: 10,
+                        marginBottom: 6,
+                      }}
+                    >
+                      <PriorityBadge priority={gap.priority} small />
+                      <StageBadge stage={gap.stage} />
+                    </div>
+                    <div
+                      style={{
+                        fontFamily: "'Instrument Serif', Georgia, serif",
+                        fontSize: 18,
+                        color: "#0f172a",
+                        marginBottom: 4,
+                      }}
+                    >
+                      {gap.title}
+                    </div>
+                    <div style={{ fontSize: 13, color: "#64748b", lineHeight: 1.5 }}>
+                      {gap.description}
+                    </div>
+                  </div>
+                  <div
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      gap: 6,
+                      padding: "6px 12px",
+                      background: "#f8fafc",
+                      borderRadius: 8,
+                      border: "1px solid #e8ecf1",
+                    }}
+                  >
+                    <div
+                      style={{
+                        width: 6,
+                        height: 6,
+                        borderRadius: "50%",
+                        background: "#94a3b8",
+                      }}
+                    />
+                    <span
+                      style={{
+                        fontSize: 11,
+                        color: "#64748b",
+                        fontFamily: "'DM Mono', monospace",
+                      }}
+                    >
+                      {gap.coveredBy.replace("www.", "")}
+                    </span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Briefs Tab */}
+        {activeTab === "briefs" && (
+          <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+            {data.briefs.map((brief, i) => (
+              <BriefCard
+                key={brief.id}
+                brief={brief}
+                isExpanded={expandedBrief === i}
+                onToggle={() => setExpandedBrief(expandedBrief === i ? -1 : i)}
+              />
+            ))}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}

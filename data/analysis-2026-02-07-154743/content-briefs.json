@@ -1,0 +1,156 @@
+{
+  "analysis_id": "analysis-2026-02-07-154743",
+  "briefs": [
+    {
+      "priority": "Medium",
+      "target_theme": "Premium gourmet positioning and international sourcing",
+      "target_stage": "Buy",
+      "consumer_question": "How do Spice Drop extracts compare to expensive imported spices in terms of quality and authenticity?",
+      "recommended_ct_bv": {
+        "ct": 30,
+        "bv": 70
+      },
+      "content_angle": "Premium convenience - achieve gourmet results without the premium hassle or waste",
+      "differentiator": "Dropper format delivers precise, consistent gourmet flavor without the variability, prep time, or waste of whole imported spices",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "International sourcing stories",
+          "Premium ingredient certification",
+          "Artisanal extraction processes"
+        ],
+        "what_they_miss": [
+          "Convenience factor in gourmet cooking",
+          "Precision and consistency benefits",
+          "Zero waste solution"
+        ]
+      },
+      "suggested_sections": [
+        "Why Gourmet Chefs Are Switching to Extract Format",
+        "Precision vs Premium: Getting Consistent Results Every Time",
+        "The Hidden Costs of Traditional Premium Spices",
+        "Quality Testing: Extract Potency vs Whole Spice Variability"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Hot sauces and condiment products",
+      "target_stage": "Buy",
+      "consumer_question": "Can I create custom hot sauces and condiments at home without buying pre-made versions?",
+      "recommended_ct_bv": {
+        "ct": 40,
+        "bv": 60
+      },
+      "content_angle": "DIY condiment mastery - create unlimited custom hot sauces and condiments with precise heat and flavor control",
+      "differentiator": "Single drops allow precise heat and flavor customization, enabling infinite condiment variations without buying multiple bottles",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Pre-made hot sauce varieties",
+          "Fixed flavor profiles",
+          "Ghost pepper and specialty pepper products"
+        ],
+        "what_they_miss": [
+          "Customization control",
+          "Heat level precision",
+          "Multi-condiment versatility from single products"
+        ]
+      },
+      "suggested_sections": [
+        "From Mild to Wild: Controlling Heat Levels Drop by Drop",
+        "5 Base Condiment Recipes You Can Customize Infinitely",
+        "Hot Sauce Economics: Why Making Your Own Saves Money",
+        "Flavor Layering Techniques for Complex Condiment Profiles"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "International spice blends and seasonings",
+      "target_stage": "Buy",
+      "consumer_question": "How can I create authentic international spice blends without buying multiple pre-mixed seasonings?",
+      "recommended_ct_bv": {
+        "ct": 35,
+        "bv": 65
+      },
+      "content_angle": "Build-your-own global spice blends with precision ratios and fresh potency every time",
+      "differentiator": "Create custom international blend ratios with dropper precision, ensuring authentic flavor balance and 2-year consistent potency",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Pre-mixed international blends",
+          "Italian seasoning and peri peri mixes",
+          "Fixed spice combinations"
+        ],
+        "what_they_miss": [
+          "Custom ratio control",
+          "Blend experimentation flexibility",
+          "Long-term potency consistency"
+        ]
+      },
+      "suggested_sections": [
+        "Master Ratios for 10 Popular International Spice Blends",
+        "Why Fresh-Mixed Always Beats Pre-Mixed Seasonings",
+        "Troubleshooting Bland Blends: Adjusting Ratios Drop by Drop",
+        "Storing and Scaling Your Custom Blend Recipes"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Baking-focused product categorization",
+      "target_stage": "Buy",
+      "consumer_question": "Which spice extracts work best for baking and how do I use them without overpowering my desserts?",
+      "recommended_ct_bv": {
+        "ct": 25,
+        "bv": 75
+      },
+      "content_angle": "Precision baking with extracts - never ruin a batch with overpowering or inconsistent flavoring again",
+      "differentiator": "Dropper format prevents over-flavoring disasters common in baking, with consistent potency that ensures reliable results every batch",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Vanilla and baking extract varieties",
+          "Premium baking ingredient sourcing",
+          "Traditional extract formats"
+        ],
+        "what_they_miss": [
+          "Precision measurement for baking success",
+          "Disaster prevention focus",
+          "Consistent batch-to-batch results"
+        ]
+      },
+      "suggested_sections": [
+        "Baking Disasters Avoided: Why Precision Matters in Desserts",
+        "Extract-to-Batch Size Conversion Guide for Perfect Results",
+        "Beyond Vanilla: Unexpected Spice Extracts That Transform Baking",
+        "Professional Baker Secrets: Layering Extracts for Depth"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Product combo packs and bundles",
+      "target_stage": "Buy",
+      "consumer_question": "What combination of spice extracts should I buy together to cover all my cooking needs?",
+      "recommended_ct_bv": {
+        "ct": 20,
+        "bv": 80
+      },
+      "content_angle": "Essential extract starter kits for different cooking styles and cuisine preferences",
+      "differentiator": "Curated extract combinations that eliminate guesswork, with precise usage guides for maximum versatility across sweet and savory applications",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Pre-packaged combo deals",
+          "Multiple product variety",
+          "Fixed bundle combinations"
+        ],
+        "what_they_miss": [
+          "Cuisine-specific curation",
+          "Usage guidance for combinations",
+          "Sweet and savory versatility focus"
+        ]
+      },
+      "suggested_sections": [
+        "The Essential 5: Must-Have Extracts for Every Kitchen",
+        "Cuisine Starter Kits: Indian vs Mediterranean vs Asian",
+        "Sweet & Savory Crossovers: Extracts That Work for Both",
+        "Building Your Extract Collection: Beginner to Expert Progression"
+      ]
+    }
+  ],
+  "created_at": "2026-02-07T10:23:46.671Z"
+}

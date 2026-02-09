@@ -1,0 +1,96 @@
+{
+  "analysis_id": "analysis-2026-02-07-154743",
+  "themes_by_stage": {
+    "Trigger": {},
+    "Consider": {},
+    "Search/Choose": {},
+    "Buy": {
+      "spicedrop.co.in": [
+        "Natural spice extracts",
+        "Dropper format convenience",
+        "Individual spice varieties",
+        "Herb brewing products",
+        "Universal oleoresins"
+      ],
+      "www.sprig.co.in": [
+        "Gourmet premium ingredients",
+        "Madagascar vanilla products",
+        "Hot sauces and condiments",
+        "International spice blends",
+        "Artisanal seasoning combinations",
+        "Baking extracts range"
+      ]
+    }
+  },
+  "gaps": [
+    {
+      "theme": "Premium gourmet positioning and international sourcing",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor positions as premium gourmet with world-class sourcing story, user focuses on convenience without premium positioning",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "Hot sauces and condiment products",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor has extensive hot sauce and condiment range, user has no condiment products",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "International spice blends and seasonings",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor offers Italian seasoning, six pepper medley, peri peri - user has limited blend options",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "Baking-focused product categorization",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor has dedicated vanilla & baking range, user has baking ingredients but no clear categorization",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    },
+    {
+      "theme": "Product combo packs and bundles",
+      "stage": "Buy",
+      "priority": "Medium",
+      "reason": "Competitor offers multiple combo pack options, user has no bundled offerings",
+      "competitors_covering": [
+        "www.sprig.co.in"
+      ]
+    }
+  ],
+  "stage_gaps": [
+    {
+      "stage": "Trigger",
+      "your_strength": "missing",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "missing",
+      "priority": "Low"
+    },
+    {
+      "stage": "Consider",
+      "your_strength": "missing",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "missing",
+      "priority": "Low"
+    },
+    {
+      "stage": "Search/Choose",
+      "your_strength": "missing",
+      "strongest_competitor": "www.sprig.co.in",
+      "competitor_strength": "missing",
+      "priority": "Low"
+    }
+  ],
+  "created_at": "2026-02-07T10:23:17.676Z"
+}

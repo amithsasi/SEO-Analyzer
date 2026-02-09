@@ -1,0 +1,253 @@
+{
+  "analysis_id": "analysis-2026-02-07-152550",
+  "briefs": [
+    {
+      "priority": "High",
+      "target_theme": "Stage coverage - Trigger content",
+      "target_stage": "Trigger",
+      "consumer_question": "Why is my cooking missing that authentic restaurant flavor even when I use good spices?",
+      "recommended_ct_bv": {
+        "ct": 90,
+        "bv": 10
+      },
+      "content_angle": "The science behind flavor intensity and why traditional spice powders lose potency",
+      "differentiator": "Consistent flavor intensity in every drop with precise dosing that eliminates guesswork",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Premium spice sourcing",
+          "Natural ingredients"
+        ],
+        "what_they_miss": [
+          "Flavor consistency issues",
+          "Dosing precision problems",
+          "Extract concentration benefits"
+        ]
+      },
+      "suggested_sections": [
+        "The Hidden Problem with Traditional Spices",
+        "Why Restaurant Food Tastes Different",
+        "The Science of Spice Potency Loss",
+        "How Professional Chefs Achieve Consistent Results",
+        "The Extract Advantage"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Stage coverage - Consider content",
+      "target_stage": "Consider",
+      "consumer_question": "What are the different ways I can add authentic flavor to my cooking without the hassle?",
+      "recommended_ct_bv": {
+        "ct": 70,
+        "bv": 30
+      },
+      "content_angle": "Comprehensive comparison of flavor enhancement methods with focus on convenience and authenticity",
+      "differentiator": "Instant convenience with no peeling, chopping, or crushing required while maintaining 100% natural authenticity",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Premium whole spices",
+          "Gourmet blends"
+        ],
+        "what_they_miss": [
+          "Time-saving convenience factor",
+          "Mess-free cooking solutions",
+          "Instant transformation capability"
+        ]
+      },
+      "suggested_sections": [
+        "Traditional Spices vs Modern Solutions",
+        "The Convenience Spectrum in Cooking",
+        "Why Busy Cooks Are Switching to Extracts",
+        "Authenticity Without the Effort",
+        "Making the Right Choice for Your Kitchen"
+      ]
+    },
+    {
+      "priority": "High",
+      "target_theme": "Stage coverage - Search/Choose content",
+      "target_stage": "Search/Choose",
+      "consumer_question": "How do I choose the best spice extracts and what should I look for in quality?",
+      "recommended_ct_bv": {
+        "ct": 50,
+        "bv": 50
+      },
+      "content_angle": "Expert buyer's guide focusing on extraction methods, purity, and practical usage benefits",
+      "differentiator": "Precise dosing with dropper system and 2-year shelf life that outperforms traditional alternatives",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Natural sourcing",
+          "Premium quality claims"
+        ],
+        "what_they_miss": [
+          "Precise dosing systems",
+          "Shelf life advantages",
+          "Drop-by-drop control",
+          "Storage convenience"
+        ]
+      },
+      "suggested_sections": [
+        "Understanding Spice Extract Quality",
+        "Extraction Methods That Matter",
+        "The Importance of Precise Dosing",
+        "Storage and Shelf Life Considerations",
+        "What to Look for in Packaging and Design"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Hot sauces and spicy condiments",
+      "target_stage": "Buy",
+      "consumer_question": "How can I create custom hot sauces and spicy condiments at home with professional results?",
+      "recommended_ct_bv": {
+        "ct": 30,
+        "bv": 70
+      },
+      "content_angle": "DIY hot sauce creation using spice extracts for precise heat control and flavor complexity",
+      "differentiator": "One drop per portion transforms dishes with precise heat control that ready-made sauces can't offer",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Pre-made hot sauces",
+          "Bhut jolokia products"
+        ],
+        "what_they_miss": [
+          "Custom heat level control",
+          "DIY sauce creation",
+          "Precise spice dosing",
+          "Personalized flavor profiles"
+        ]
+      },
+      "suggested_sections": [
+        "Building Your Hot Sauce Base",
+        "Controlling Heat Levels with Precision",
+        "Flavor Layering Techniques",
+        "Storage and Preservation Tips",
+        "Recipe Variations for Every Palate"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Seasoning blends and medleys",
+      "target_stage": "Buy",
+      "consumer_question": "How can I create my own signature seasoning blends that taste consistent every time?",
+      "recommended_ct_bv": {
+        "ct": 25,
+        "bv": 75
+      },
+      "content_angle": "Custom blend creation using liquid extracts for consistent flavor profiles and longer shelf life",
+      "differentiator": "Consistent flavor intensity in every drop allows for reproducible custom blends unlike powder variations",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Pre-mixed seasoning blends",
+          "Italian seasoning",
+          "Pepper medleys"
+        ],
+        "what_they_miss": [
+          "Custom blend creation",
+          "Consistent reproducibility",
+          "Liquid blend advantages",
+          "Personalized ratios"
+        ]
+      },
+      "suggested_sections": [
+        "The Art of Flavor Balancing",
+        "Creating Liquid Seasoning Blends",
+        "Achieving Consistent Results Every Time",
+        "Popular Blend Combinations to Try",
+        "Storage and Usage Tips for Liquid Blends"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Combo and gift packs",
+      "target_stage": "Buy",
+      "consumer_question": "What spice extract combinations work best together for complete cooking versatility?",
+      "recommended_ct_bv": {
+        "ct": 20,
+        "bv": 80
+      },
+      "content_angle": "Curated extract collections for specific cooking styles and gift occasions with usage guides",
+      "differentiator": "Versatile usage across sweet and savory dishes with precise dropper system makes perfect gift sets",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Pre-packaged combo offers",
+          "Gift box presentations"
+        ],
+        "what_they_miss": [
+          "Versatile sweet/savory combinations",
+          "Precise dosing education",
+          "Complete meal transformation sets",
+          "Beginner-friendly starter packs"
+        ]
+      },
+      "suggested_sections": [
+        "Essential Starter Collections",
+        "Regional Cuisine Extract Sets",
+        "Sweet and Savory Combinations",
+        "Gift Giving Made Simple",
+        "Usage Guides for Maximum Impact"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Specialized baking products",
+      "target_stage": "Buy",
+      "consumer_question": "How can I achieve professional bakery flavors in my home baking with natural ingredients?",
+      "recommended_ct_bv": {
+        "ct": 35,
+        "bv": 65
+      },
+      "content_angle": "Professional baking results using liquid extracts for superior distribution and flavor control",
+      "differentiator": "100% natural extracts with precise dosing system eliminates baking guesswork and ensures consistent results",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Vanilla bean paste",
+          "Premium baking extracts"
+        ],
+        "what_they_miss": [
+          "Precise liquid dosing for baking",
+          "Multi-use versatility",
+          "Consistent distribution advantages",
+          "No-waste portion control"
+        ]
+      },
+      "suggested_sections": [
+        "Why Liquid Extracts Excel in Baking",
+        "Achieving Even Flavor Distribution",
+        "Professional Techniques with Home Tools",
+        "Measuring and Dosing for Perfect Results",
+        "Beyond Vanilla: Exploring Spice Extracts in Desserts"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Sweet spreads and confectionery products",
+      "target_stage": "Buy",
+      "consumer_question": "How can I make gourmet flavored spreads and confections using natural spice extracts?",
+      "recommended_ct_bv": {
+        "ct": 40,
+        "bv": 60
+      },
+      "content_angle": "Artisanal sweet creation using spice extracts for unique flavor profiles without artificial additives",
+      "differentiator": "Versatile usage across sweet applications with no artificial additives creates cleaner, more authentic flavored spreads",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Pre-made salted caramel spreads",
+          "Ready-to-use sweet products"
+        ],
+        "what_they_miss": [
+          "DIY artisanal creation",
+          "Natural extract applications",
+          "Custom flavor intensity",
+          "Additive-free alternatives"
+        ]
+      },
+      "suggested_sections": [
+        "Natural Extract Applications in Sweets",
+        "Creating Signature Flavored Spreads",
+        "Balancing Spice and Sweetness",
+        "Preservation Without Artificial Additives",
+        "Gift-Worthy Homemade Confections"
+      ]
+    }
+  ],
+  "created_at": "2026-02-07T10:07:38.867Z"
+}

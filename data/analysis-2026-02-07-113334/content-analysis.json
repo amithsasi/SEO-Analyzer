@@ -1,0 +1,207 @@
+{
+  "analysis_id": "analysis-2026-02-07-113334",
+  "brand_content": {
+    "spicedrop.co.in": {
+      "pages": [
+        {
+          "url": "https://spicedrop.co.in",
+          "title": "Indian Spice Extract Online - Universal Oleoresins | Spice Drop\n– Spice Drop India",
+          "ct_score": 25,
+          "bv_score": 75,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product catalog/homepage heavily focused on brand-specific products, pricing, and purchase actions. While it mentions some category concepts like 'natural.consistent.convenient' and includes customer testimonials that reference category behaviors (dosage anxiety, ritual replacement), the primary purpose is commerce - showing specific Spice Drop products with prices and 'Add to cart' functionality. The brief educational elements about 'how to USE SPICE DROP' and customer feedback are subordinate to the dominant commercial intent.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/ginger",
+          "title": "Ginger\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page focused entirely on selling Spice Drop's ginger extract. It addresses brand-specific features (dropper, one drop per portion), showcases product benefits (no peeling/chopping), includes pricing, purchase options, and a branded recipe. There's minimal category education - it doesn't explain what oleoresins are, compare liquid vs powder formats, or address the broader category truths like the purity paradox or dosage anxiety. The content assumes the user already understands the category and is ready to purchase this specific brand solution.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/cardamom",
+          "title": "Cardamom\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is primarily a product page focused on selling a specific Cardamom extract. While it briefly mentions category problems like 'tricky to decipher how much ingredient you need', the content is overwhelmingly about this specific product's features (dropper, dosage, applications), pricing (₹300.00), purchase options (Add to cart), and brand-specific usage instructions. The recipe and usage suggestions are branded marketing content rather than educational category guidance. The content assumes the user already understands liquid spice extracts and is ready to purchase this specific solution.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/cinnamon",
+          "title": "Cassia\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a pure product page focused entirely on Spice Drop's Cassia product. Content includes specific pricing (₹300.00), product specs (EAN code, expiry), brand-specific usage instructions ('Best used at the end of cooking'), and a branded recipe featuring 'Cardamom Spice Drop™'. No category education about oleoresins, liquid extracts vs powders, or addressing category truths like the Purity Paradox or Dosage Anxiety. This assumes the user already understands the category and is ready to purchase this specific brand's product.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/peppermint",
+          "title": "Peppermint\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page focused almost entirely on selling Spice Drop's specific Peppermint Extract. It uses heavy brand-specific language like 'our extraordinary Peppermint Extract,' 'liquid elixir,' and 'this liquid gem.' The content addresses none of the core category truths like the Purity Paradox, Dosage Anxiety, or Ritual Void that would educate users about liquid spice extracts in general. Instead, it's pure brand marketing with flowery copy, specific product pricing, recipes using their branded drops, and purchase functionality.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/liquid-bourbon-vanilla-extract-100-ml",
+          "title": "Liquid Bourbon Vanilla Extract (50ml/100 ml)\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page focused almost entirely on selling this specific vanilla extract with detailed product descriptions, pricing, sizing options, and purchase functionality. While it briefly mentions general usage applications (baking, beverages, savory dishes) and provides a conversion ratio (1 tsp = 1 vanilla bean), the content is overwhelmingly brand-specific rather than educational about the liquid extract category. It doesn't address core category truths like the purity paradox, dosage anxiety, or ritual void that users experience with liquid extracts.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/nutmeg-extract",
+          "title": "Nutmeg\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page focused almost entirely on selling Spice Drop's specific nutmeg extract. It uses brand-specific marketing language like 'aromatic elixir', 'liquid gold', and 'passport to enhancing' rather than educating about nutmeg as a category or addressing the core category truths like dosage anxiety, ritual void, or purity paradox. The content assumes the user already understands what liquid spice extracts are and is ready to purchase this specific product at ₹300.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/pumpkin-spice",
+          "title": "Pumpkin Spice Blend\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a pure product page focused entirely on selling the specific Pumpkin Spice Blend extract. The content is overwhelmingly brand-focused with promotional language ('liquid masterpiece', 'exquisite'), product features ('100% natural', 'liquid form'), pricing, and purchase options. While it briefly mentions the category concept of liquid extracts, there's no educational content about the oleoresin category, no comparison of extraction methods vs powders, and no addressing of the core category truths like the purity paradox or dosage anxiety. The included recipe is brand-specific (using 'Spice Drop™' products) rather than educational about the category.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/pumpkin-spice-blend-copy",
+          "title": "Orange Ginger Extract\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page heavily focused on Spice Drop brand-specific features like 'one drop transforms', 'No peeling. No grating. No fuss', and specific product pricing/purchase elements. While it briefly touches on the category benefit of liquid extracts vs raw preparation, the content is overwhelmingly about this specific Orange Ginger product's brand value proposition of frictionless convenience. The inclusion of purchase buttons, pricing, specific recipe using 'Ginger Spice Drop™', and similar products section confirms this is conversion-focused content.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/garlic",
+          "title": "Garlic\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is heavily brand-focused content with minimal category education. While it briefly addresses the category problem of 'hassle of peeling, chopping, crushing' garlic, the content is predominantly about Spice Drop's specific product features, pricing (₹100.00), usage instructions, detailed recipe using multiple Spice Drop products, and direct purchase prompts. The content assumes the user already understands liquid spice extracts and is ready to buy this specific brand's garlic extract.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/black-pepper",
+          "title": "Black Pepper\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is heavily brand-focused product page content. While it briefly mentions category problems like 'headache of grinding peppercorns' and 'storing the ingredient,' the vast majority focuses on Spice Drop-specific features (one drop convenience, 2-year expiry, specific product applications, pricing, cart functionality). The content assumes the user already understands liquid spice extracts and is ready to purchase this specific black pepper variant.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/products/chilli",
+          "title": "Chilli\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product page focused entirely on Spice Drop's chilli product with specific pricing, features, and brand benefits. While it briefly touches on category concepts like convenience and authentic taste, the content is dominated by product-specific details (₹150 price, 2-year expiry, EAN code), brand-specific recipe using multiple Spice Drop products, and direct purchase elements. The minimal category education present serves only to support the brand's value proposition rather than educate about liquid spice extracts broadly.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/pages/about-us",
+          "title": "About Us\n– Spice Drop India",
+          "ct_score": 35,
+          "bv_score": 65,
+          "stage": "Search/Choose",
+          "ct_reasoning": "Content addresses some category education (explaining oleoresins, extraction process, format benefits) but is heavily branded with company history, specific product positioning, and brand differentiation. It balances category concepts like 'what are oleoresins' with brand-specific messaging about their heritage, quality approach, and customization capabilities.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/collections/all",
+          "title": "All\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product catalog page showing 54 spice extract products with prices, stock status, and purchasing options. There's no educational content about liquid extracts, oleoresins, category problems like the Purity Paradox or Irreversible Drop anxiety, or general spice education. It's purely transactional - focused on product selection, pricing (₹100-₹300), and purchase facilitation with cart functionality.",
+          "aligned": true,
+          "success": true
+        },
+        {
+          "url": "https://spicedrop.co.in/collections/herb-brews",
+          "title": "Herb Brews\n– Spice Drop India",
+          "ct_score": 15,
+          "bv_score": 85,
+          "stage": "Buy",
+          "ct_reasoning": "This is a product catalog page showing specific Spice Drop branded products (Tulsi Extract, Kaadha, Kashmiri Kaahwa, etc.) with prices and stock status. It provides zero educational content about herb brewing, liquid extracts, or category problems like the Purity Paradox or Dosage Anxiety. Users here are already past learning about the category and are comparing specific branded solutions with clear purchase intent.",
+          "aligned": true,
+          "success": true
+        }
+      ],
+      "stage_coverage": {
+        "Trigger": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        },
+        "Consider": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        },
+        "Search/Choose": {
+          "count": 1,
+          "strength": "weak",
+          "avg_ct": 35
+        },
+        "Buy": {
+          "count": 14,
+          "strength": "weak",
+          "avg_ct": 16
+        }
+      }
+    },
+    "culinaryconnections.co": {
+      "pages": [],
+      "stage_coverage": {
+        "Trigger": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        },
+        "Consider": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        },
+        "Search/Choose": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        },
+        "Buy": {
+          "count": 0,
+          "strength": "missing",
+          "avg_ct": 0
+        }
+      }
+    }
+  },
+  "created_at": "2026-02-07T06:06:15.654Z"
+}

@@ -1,0 +1,134 @@
+{
+  "analysis_id": "analysis-2026-02-07-115205",
+  "briefs": [
+    {
+      "priority": "Medium",
+      "target_theme": "Premium vanilla and baking extracts with artisanal positioning",
+      "target_stage": "Buy",
+      "consumer_question": "What's the best vanilla extract for premium baking that gives consistent results?",
+      "recommended_ct_bv": {
+        "ct": 20,
+        "bv": 80
+      },
+      "content_angle": "Precision-dosed vanilla extracts that eliminate guesswork in premium baking",
+      "differentiator": "Precise dosing with dropper - one drop transforms entire portions, ensuring consistent flavor intensity in every drop unlike traditional splash bottles",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Madagascar vanilla beans",
+          "Bourbon vanilla positioning",
+          "Premium quality sourcing",
+          "Artisanal extraction"
+        ],
+        "what_they_miss": [
+          "Precise dosing control",
+          "Dropper convenience",
+          "Exact portion measurements",
+          "Consistent intensity per drop"
+        ]
+      },
+      "suggested_sections": [
+        "Why Precision Matters in Premium Baking",
+        "One Drop Vanilla vs Traditional Extracts",
+        "Achieving Consistent Results Every Time",
+        "From Cookies to Crème Brûlée: Perfect Dosing Guide"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Gourmet seasoning blends and pepper medleys",
+      "target_stage": "Buy",
+      "consumer_question": "How can I create restaurant-quality seasoning blends at home?",
+      "recommended_ct_bv": {
+        "ct": 25,
+        "bv": 75
+      },
+      "content_angle": "Create custom gourmet blends using precision liquid extracts instead of pre-made mixes",
+      "differentiator": "Ultimate convenience - no peeling, chopping, or crushing required, plus versatile use across sweet and savory dishes allows for infinite blend customization",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Pre-made Italian seasoning",
+          "Six pepper medley",
+          "Fixed blend ratios",
+          "Traditional dry seasonings"
+        ],
+        "what_they_miss": [
+          "Custom blend flexibility",
+          "Liquid extract convenience",
+          "Adjustable intensity",
+          "Cross-category versatility"
+        ]
+      },
+      "suggested_sections": [
+        "Building Flavor Profiles with Liquid Extracts",
+        "5-Minute Gourmet Blends Using Spice Drops",
+        "From Mediterranean to Asian: Versatile Extract Combinations",
+        "Adjusting Intensity to Your Taste Preference"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Product combo packs and bundles",
+      "target_stage": "Buy",
+      "consumer_question": "What spice extract combinations work best together for different cooking styles?",
+      "recommended_ct_bv": {
+        "ct": 15,
+        "bv": 85
+      },
+      "content_angle": "Curated extract combinations that maximize convenience and minimize kitchen clutter",
+      "differentiator": "Long shelf life of 2 years from manufacture date means bundle investments last longer, plus one drop per portion makes each bundle incredibly cost-effective",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Multi-product packaging",
+          "Theme-based groupings",
+          "Bulk purchasing options",
+          "Gift-ready presentations"
+        ],
+        "what_they_miss": [
+          "Long-term value proposition",
+          "Space-saving liquid format",
+          "Usage efficiency per bundle",
+          "Cross-category versatility"
+        ]
+      },
+      "suggested_sections": [
+        "Essential Extract Starter Packs for New Cooks",
+        "Maximizing Value: Why Liquid Extracts Go Further",
+        "Storage Solutions: From Cluttered Spice Rack to Streamlined Drops",
+        "Mix & Match: Creating Your Perfect Extract Collection"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Category-specific product collections",
+      "target_stage": "Buy",
+      "consumer_question": "What are the must-have extracts for specific types of cooking like baking or Indian cuisine?",
+      "recommended_ct_bv": {
+        "ct": 30,
+        "bv": 70
+      },
+      "content_angle": "Cross-category extract collections that break traditional cooking boundaries",
+      "differentiator": "Versatile use across sweet and savory dishes, beverages means single extracts work across multiple cooking categories, unlike traditional single-purpose products",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Vanilla & Baking Range",
+          "Category-specific groupings",
+          "Traditional use cases",
+          "Single-purpose positioning"
+        ],
+        "what_they_miss": [
+          "Cross-category versatility",
+          "Beverage applications",
+          "Sweet-to-savory flexibility",
+          "Multi-purpose value"
+        ]
+      },
+      "suggested_sections": [
+        "Breaking the Rules: Vanilla in Savory Dishes",
+        "Essential Extracts for Modern Fusion Cooking",
+        "From Cocktails to Curries: Multi-Purpose Extract Guide",
+        "Building Your Universal Extract Pantry"
+      ]
+    }
+  ],
+  "created_at": "2026-02-07T06:27:41.958Z"
+}

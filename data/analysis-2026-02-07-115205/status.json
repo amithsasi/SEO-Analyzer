@@ -1,0 +1,34 @@
+{
+  "analysis_id": "analysis-2026-02-07-115205",
+  "status": "complete",
+  "config": {
+    "your_site": "https://spicedrop.co.in/",
+    "competitors": [
+      {
+        "name": "Sprig",
+        "url": "https://www.sprig.co.in"
+      }
+    ]
+  },
+  "steps": {
+    "1": {
+      "name": "Crawl + Profile + Scoring",
+      "status": "complete",
+      "progress": 100,
+      "detail": "Profiled and scored 2 brands"
+    },
+    "2": {
+      "name": "Theme & Gap Mapping",
+      "status": "complete",
+      "progress": 100,
+      "detail": "Found 5 content gaps, 3 stage gaps"
+    },
+    "3": {
+      "name": "Insights & Briefs",
+      "status": "complete",
+      "progress": 100,
+      "detail": "Generated 4 content briefs"
+    }
+  },
+  "created_at": "2026-02-07T06:22:05.609Z"
+}

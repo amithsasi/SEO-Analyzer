@@ -151,46 +151,51 @@
         </div>
       </section>
 
-      <!-- Phase 3: Results Display -->
-      <section id="intel-results" class="results-section hidden">
-        <h2>Intelligence Analysis Results</h2>
-        <p id="intel-results-id" class="intel-analysis-id"></p>
+      <!-- Phase 3: Results Display (Dashboard) -->
+      <section id="intel-results" class="dashboard hidden">
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Mono:wght@400;500&family=Instrument+Serif&display=swap" rel="stylesheet">
 
-        <!-- Brand Profiles -->
-        <div id="intel-brand-profiles" class="intel-card">
-          <h3>Brand Profiles</h3>
-          <div id="intel-brands-grid" class="intel-brands-grid"></div>
-        </div>
+        <!-- Dashboard Header -->
+        <div class="dash-header">
+          <div class="dash-header-inner">
+            <div>
+              <div class="dash-label">Content Strategy</div>
+              <h1 class="dash-title">Competitive Analysis & Briefs</h1>
+            </div>
+            <div class="dash-header-right">
+              <div id="dash-comparison" class="dash-comparison"></div>
+              <button class="dash-export-btn" onclick="exportBriefsMarkdown()">Export Briefs &#8595;</button>
+            </div>
+          </div>
 
-        <!-- Stage Coverage Comparison -->
-        <div id="intel-stage-coverage" class="intel-card hidden">
-          <h3>Stage Coverage Comparison</h3>
-          <div id="intel-stage-matrix" class="matrix-grid"></div>
-          <div class="matrix-legend">
-            <span class="legend-item"><span class="dot dot-strong"></span> Strong (70+)</span>
-            <span class="legend-item"><span class="dot dot-moderate"></span> Moderate (40-69)</span>
-            <span class="legend-item"><span class="dot dot-weak"></span> Weak (1-39)</span>
-            <span class="legend-item"><span class="dot dot-missing"></span> Missing</span>
+          <!-- Tabs -->
+          <div class="dash-tabs">
+            <button class="dash-tab active" data-tab="overview" onclick="switchDashTab('overview')">Coverage Overview</button>
+            <button class="dash-tab" data-tab="gaps" onclick="switchDashTab('gaps')">Content Gaps</button>
+            <button class="dash-tab" data-tab="briefs" onclick="switchDashTab('briefs')">
+              Content Briefs
+              <span id="dash-briefs-count" class="dash-tab-count"></span>
+            </button>
           </div>
         </div>
 
-        <!-- Content Gaps -->
-        <div id="intel-content-gaps" class="intel-card hidden">
-          <h3>Content Gaps</h3>
-          <div id="intel-gaps-list" class="gaps-list"></div>
-        </div>
+        <!-- Dashboard Body -->
+        <div class="dash-body">
+          <!-- Overview Tab -->
+          <div id="dash-tab-overview" class="dash-tab-content">
+            <div id="dash-stage-coverage" class="dash-card"></div>
+            <div id="dash-stage-gaps" class="dash-card"></div>
+          </div>
 
-        <!-- Stage Gaps -->
-        <div id="intel-stage-gaps" class="intel-card hidden">
-          <h3>Stage Gaps</h3>
-          <div id="intel-stage-gaps-list" class="stage-gaps-list"></div>
-        </div>
+          <!-- Gaps Tab -->
+          <div id="dash-tab-gaps" class="dash-tab-content hidden">
+            <div id="dash-gaps-list"></div>
+          </div>
 
-        <!-- Content Briefs -->
-        <div id="intel-content-briefs" class="intel-card hidden">
-          <h3>Content Strategy Recommendations</h3>
-          <div id="intel-briefs-list" class="briefs-list"></div>
-          <button id="export-briefs-btn" class="export-btn" onclick="exportBriefsMarkdown()">Export Briefs as Markdown</button>
+          <!-- Briefs Tab -->
+          <div id="dash-tab-briefs" class="dash-tab-content hidden">
+            <div id="dash-briefs-list"></div>
+          </div>
         </div>
       </section>
 

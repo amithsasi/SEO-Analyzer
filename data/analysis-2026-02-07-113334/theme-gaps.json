@@ -1,0 +1,59 @@
+{
+  "analysis_id": "analysis-2026-02-07-113334",
+  "themes_by_stage": {
+    "Trigger": {
+      "spicedrop.co.in": [],
+      "culinaryconnections.co": [],
+      "spring.co.in": []
+    },
+    "Consider": {
+      "spicedrop.co.in": [],
+      "culinaryconnections.co": [],
+      "spring.co.in": []
+    },
+    "Search/Choose": {
+      "spicedrop.co.in": [
+        "Company information and brand story"
+      ],
+      "culinaryconnections.co": [],
+      "spring.co.in": []
+    },
+    "Buy": {
+      "spicedrop.co.in": [
+        "Individual spice extracts",
+        "Product catalog",
+        "Specialty blends",
+        "Universal oleoresins",
+        "Vanilla extracts",
+        "Herb beverages"
+      ],
+      "culinaryconnections.co": [],
+      "spring.co.in": []
+    }
+  },
+  "gaps": [],
+  "stage_gaps": [
+    {
+      "stage": "Trigger",
+      "your_strength": "missing",
+      "strongest_competitor": "none",
+      "competitor_strength": "missing",
+      "priority": "High"
+    },
+    {
+      "stage": "Consider",
+      "your_strength": "missing",
+      "strongest_competitor": "none",
+      "competitor_strength": "missing",
+      "priority": "High"
+    },
+    {
+      "stage": "Search/Choose",
+      "your_strength": "weak",
+      "strongest_competitor": "none",
+      "competitor_strength": "missing",
+      "priority": "Medium"
+    }
+  ],
+  "created_at": "2026-02-07T06:06:21.150Z"
+}

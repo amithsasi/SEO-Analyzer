@@ -1,0 +1,243 @@
+{
+  "analysis_id": "analysis-2026-02-07-152726",
+  "briefs": [
+    {
+      "priority": "Medium",
+      "target_theme": "Hot sauces and spicy condiments",
+      "target_stage": "Buy",
+      "consumer_question": "How can I create customizable hot sauce with authentic spice flavors at home?",
+      "recommended_ct_bv": {
+        "ct": 25,
+        "bv": 75
+      },
+      "content_angle": "DIY hot sauce creation using liquid spice extracts for customizable heat levels and flavor combinations",
+      "differentiator": "Precise dropper application allows users to control exact heat levels and create personalized hot sauce blends, unlike pre-made sauces with fixed flavor profiles",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Ready-made hot sauces",
+          "Fixed spice blends",
+          "Traditional bottled condiments"
+        ],
+        "what_they_miss": [
+          "Customizable heat control",
+          "Fresh homemade preparation",
+          "Precision dosing for personal preference"
+        ]
+      },
+      "suggested_sections": [
+        "Create Your Perfect Heat Level with Precision Drops",
+        "Hot Sauce Base Recipes Using Liquid Spice Extracts",
+        "Mixing Guide: Combining Chili, Garlic, and Herb Extracts",
+        "Storage and Shelf Life of Homemade Extract-Based Sauces"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Specialty seasonings and spice blends",
+      "target_stage": "Buy",
+      "consumer_question": "How can I create restaurant-quality spice blends without buying multiple individual spices?",
+      "recommended_ct_bv": {
+        "ct": 30,
+        "bv": 70
+      },
+      "content_angle": "Create custom spice blend combinations using liquid extracts for consistent, professional-grade seasoning without waste or storage issues",
+      "differentiator": "Liquid form eliminates the need to buy and store multiple whole spices, while dropper precision ensures consistent flavor ratios every time",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Pre-made seasoning blends",
+          "Fixed ratio combinations",
+          "Dry spice mixes"
+        ],
+        "what_they_miss": [
+          "Custom ratio flexibility",
+          "Elimination of spice storage clutter",
+          "Consistent flavor intensity control"
+        ]
+      },
+      "suggested_sections": [
+        "Master Blend Recipes: Italian, Mexican, and Indian Combinations",
+        "Precision Mixing: Getting Consistent Ratios with Drops",
+        "Fresh Flavor Without the Spice Cabinet Clutter",
+        "Adapting Traditional Spice Blends to Liquid Extract Format"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Premium vanilla product variants",
+      "target_stage": "Buy",
+      "consumer_question": "What's the difference between vanilla extract types and how do I choose the right one for baking?",
+      "recommended_ct_bv": {
+        "ct": 35,
+        "bv": 65
+      },
+      "content_angle": "Compare vanilla extract variants focusing on liquid convenience and precise dosing for consistent baking results",
+      "differentiator": "Dropper precision eliminates guesswork in vanilla dosing, ensuring consistent flavor intensity across batches without vanilla bean scraping or paste measuring",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Madagascar vanilla beans",
+          "Vanilla bean paste varieties",
+          "Premium vanilla sources"
+        ],
+        "what_they_miss": [
+          "Precision dosing control",
+          "Mess-free application",
+          "Consistent flavor measurement"
+        ]
+      },
+      "suggested_sections": [
+        "Vanilla Extract Types: Understanding Flavor Profiles",
+        "Precise Dosing: Why Drops Beat Teaspoon Measurements",
+        "Bourbon vs Madagascar: Choosing Your Vanilla Character",
+        "Baking Applications: Matching Vanilla Intensity to Recipes"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Product combo packages",
+      "target_stage": "Buy",
+      "consumer_question": "What spice extract combinations work best together for different cooking styles?",
+      "recommended_ct_bv": {
+        "ct": 20,
+        "bv": 80
+      },
+      "content_angle": "Curated extract combinations for specific cuisine types and cooking applications, emphasizing synergistic flavor pairing",
+      "differentiator": "Liquid extracts can be combined in real-time during cooking for fresh flavor layering, unlike pre-mixed dry combinations that can't be adjusted",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Pre-packaged spice sets",
+          "Fixed combination bundles",
+          "Traditional spice gift boxes"
+        ],
+        "what_they_miss": [
+          "Real-time flavor adjustment",
+          "Fresh combination flexibility",
+          "Cuisine-specific pairing guidance"
+        ]
+      },
+      "suggested_sections": [
+        "Essential Extract Trios for Indian, Mediterranean, and Asian Cooking",
+        "Beverage Enhancement Combinations: Tea, Coffee, and Cocktails",
+        "Baking Essentials: Sweet Extract Pairings That Work",
+        "Building Your Extract Collection: Starter to Advanced Sets"
+      ]
+    },
+    {
+      "priority": "Low",
+      "target_theme": "Non-extract specialty ingredients",
+      "target_stage": "Buy",
+      "consumer_question": "How can I expand my cooking ingredient range beyond basic spices?",
+      "recommended_ct_bv": {
+        "ct": 40,
+        "bv": 60
+      },
+      "content_angle": "Versatile applications of liquid extracts beyond traditional spice uses, including beverages, desserts, and creative culinary applications",
+      "differentiator": "Single liquid extract format works across sweet and savory applications, beverages, and cuisines, eliminating need for multiple specialized products",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Specialized spreads",
+          "Category-specific products",
+          "Single-use specialty items"
+        ],
+        "what_they_miss": [
+          "Cross-category versatility",
+          "Multi-application flexibility",
+          "Space-efficient ingredient solutions"
+        ]
+      },
+      "suggested_sections": [
+        "Beyond Cooking: Extract Applications in Beverages and Desserts",
+        "Creative Culinary Uses: From Marinades to Cocktail Garnishes",
+        "One Extract, Multiple Categories: Maximizing Ingredient Versatility",
+        "Space-Smart Cooking: Replacing Multiple Products with Liquid Extracts"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Recipe trigger content",
+      "target_stage": "Trigger",
+      "consumer_question": "Why does my homemade food never taste as good as restaurant food?",
+      "recommended_ct_bv": {
+        "ct": 80,
+        "bv": 20
+      },
+      "content_angle": "Professional cooking secrets focusing on consistent seasoning and flavor intensity that home cooks struggle with using traditional spices",
+      "differentiator": "Liquid extracts provide restaurant-level flavor consistency and intensity that's impossible to achieve with variable whole spice grinding and measuring",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Premium ingredient sourcing",
+          "Artisanal quality focus"
+        ],
+        "what_they_miss": [
+          "Consistency challenges in home cooking",
+          "Professional technique accessibility",
+          "Flavor intensity control education"
+        ]
+      },
+      "suggested_sections": [
+        "The Restaurant Secret: Why Consistency Matters More Than Premium Ingredients",
+        "Common Home Cooking Flavor Mistakes and How to Avoid Them",
+        "Professional Techniques Made Accessible for Home Kitchens",
+        "The Science of Flavor Intensity and Balance"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Cooking convenience solutions",
+      "target_stage": "Consider",
+      "consumer_question": "What are the most time-consuming aspects of cooking that I could simplify?",
+      "recommended_ct_bv": {
+        "ct": 70,
+        "bv": 30
+      },
+      "content_angle": "Comprehensive cooking pain point analysis with liquid extract solutions for prep time reduction and flavor enhancement",
+      "differentiator": "Eliminates the most tedious aspects of spice preparation - grinding, chopping, measuring - while maintaining authentic natural flavors",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Premium ingredient quality",
+          "Gourmet cooking enhancement"
+        ],
+        "what_they_miss": [
+          "Prep time reduction focus",
+          "Convenience without quality compromise",
+          "Tedious task elimination"
+        ]
+      },
+      "suggested_sections": [
+        "The Hidden Time Costs of Traditional Spice Preparation",
+        "Cooking Pain Points: From Garlic Peeling to Ginger Grating",
+        "Instant Flavor Solutions That Don't Sacrifice Authenticity",
+        "Streamlined Cooking: Professional Results in Half the Time"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "Natural ingredient comparison",
+      "target_stage": "Search/Choose",
+      "consumer_question": "How do I choose between different natural flavoring options for cooking?",
+      "recommended_ct_bv": {
+        "ct": 60,
+        "bv": 40
+      },
+      "content_angle": "Comprehensive comparison of natural flavoring formats with emphasis on liquid extract advantages for home cooking applications",
+      "differentiator": "100% natural liquid extracts combine the authenticity of fresh ingredients with precision dosing and long shelf life that other natural options can't match",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Artisanal extraction processes",
+          "Global premium sourcing"
+        ],
+        "what_they_miss": [
+          "Format comparison analysis",
+          "Practical application guidance",
+          "Shelf life and storage considerations"
+        ]
+      },
+      "suggested_sections": [
+        "Natural Flavoring Options: Fresh vs Dried vs Extract Comparison",
+        "When to Choose Liquid Extracts Over Traditional Spice Forms",
+        "Authenticity vs Convenience: Finding the Right Balance",
+        "Storage, Shelf Life, and Cost Analysis of Different Natural Options"
+      ]
+    }
+  ],
+  "created_at": "2026-02-07T10:08:01.132Z"
+}

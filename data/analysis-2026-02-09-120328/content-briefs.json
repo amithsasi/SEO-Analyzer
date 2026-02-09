@@ -1,0 +1,161 @@
+{
+  "analysis_id": "analysis-2026-02-09-120328",
+  "briefs": [
+    {
+      "priority": "Medium",
+      "target_theme": "hot sauces and spicy condiments",
+      "target_stage": "Buy",
+      "consumer_question": "Where can I find convenient spicy flavor solutions that don't require buying multiple hot sauce bottles?",
+      "recommended_ct_bv": {
+        "ct": 25,
+        "bv": 75
+      },
+      "content_angle": "Revolutionary liquid spice extracts that replace entire hot sauce collections with precise, mess-free drops",
+      "differentiator": "One drop per portion delivers consistent heat levels every time with convenient dropper packaging for precise measurement, eliminating the need for multiple bottles and messy pouring",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Various heat level hot sauces",
+          "Different flavor combination sauces",
+          "Traditional bottled condiments"
+        ],
+        "what_they_miss": [
+          "Precise portion control",
+          "Mess-free application",
+          "Space-saving alternatives to bottle collections"
+        ]
+      },
+      "suggested_sections": [
+        "Why Liquid Spice Extracts Beat Traditional Hot Sauces",
+        "Precise Heat Control: One Drop at a Time",
+        "Transform Any Dish into Spicy Perfection",
+        "Customer Success Stories",
+        "Available Spicy Extract Varieties"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "gourmet seasoning blends and specialty mixtures",
+      "target_stage": "Buy",
+      "consumer_question": "How can I achieve complex seasoning flavors without buying and storing multiple spice jars?",
+      "recommended_ct_bv": {
+        "ct": 30,
+        "bv": 70
+      },
+      "content_angle": "Liquid seasoning extracts that deliver complex flavor profiles in single drops, eliminating spice cabinet clutter",
+      "differentiator": "Eliminates ingredient prep hassle with ready-to-use liquid extracts that provide consistent flavor every time, plus 2-year shelf life beats traditional spice blends that lose potency",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Pre-mixed dry seasoning blends",
+          "Italian and international seasonings",
+          "Pepper medleys"
+        ],
+        "what_they_miss": [
+          "Liquid convenience format",
+          "Extended shelf life solutions",
+          "Instant dissolution in liquids"
+        ]
+      },
+      "suggested_sections": [
+        "The Evolution from Powder to Liquid Seasonings",
+        "How One Drop Replaces Multiple Spices",
+        "Versatile Applications Across Cuisines",
+        "Shelf Life Advantages Over Traditional Blends",
+        "Easy Integration into Any Recipe"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "specialty food products and spreads",
+      "target_stage": "Buy",
+      "consumer_question": "Can I create gourmet spreads and specialty foods at home without complex recipes?",
+      "recommended_ct_bv": {
+        "ct": 35,
+        "bv": 65
+      },
+      "content_angle": "Transform ordinary ingredients into gourmet spreads instantly using concentrated flavor drops",
+      "differentiator": "Instant flavor transformation for both food and beverages with versatile applications across sweet and savory dishes, eliminating complex prep work",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Ready-made caramel spreads",
+          "Pre-prepared specialty foods",
+          "Fixed flavor combinations"
+        ],
+        "what_they_miss": [
+          "DIY customization capability",
+          "Instant transformation of base ingredients",
+          "Multi-purpose flavor enhancement"
+        ]
+      },
+      "suggested_sections": [
+        "Create Gourmet Spreads in Seconds",
+        "From Basic to Brilliant: Transformation Recipes",
+        "Sweet and Savory Applications",
+        "Cost-Effective Gourmet Solutions",
+        "Storage and Usage Tips"
+      ]
+    },
+    {
+      "priority": "Medium",
+      "target_theme": "product combo packs and bundles",
+      "target_stage": "Buy",
+      "consumer_question": "What's the most cost-effective way to build a complete collection of flavor enhancers for my kitchen?",
+      "recommended_ct_bv": {
+        "ct": 20,
+        "bv": 80
+      },
+      "content_angle": "Curated liquid extract bundles designed for specific cooking styles and cuisines, maximizing kitchen versatility",
+      "differentiator": "Space-saving dropper packaging with 2-year shelf life makes bundles more practical than traditional spice collections, with consistent flavor delivery across all products",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Gift set combinations",
+          "Bulk purchase options",
+          "Themed product groupings"
+        ],
+        "what_they_miss": [
+          "Cuisine-specific liquid extract collections",
+          "Space-efficient packaging solutions",
+          "Long-term value propositions"
+        ]
+      },
+      "suggested_sections": [
+        "Essential Extract Bundles for Every Kitchen",
+        "Cuisine-Specific Collections",
+        "Gift Bundle Options",
+        "Value Comparison vs Individual Purchases",
+        "Bundle Customization Options"
+      ]
+    },
+    {
+      "priority": "Low",
+      "target_theme": "vanilla bean paste with seeds",
+      "target_stage": "Buy",
+      "consumer_question": "How can I get both vanilla flavor and visual appeal without dealing with whole vanilla beans?",
+      "recommended_ct_bv": {
+        "ct": 40,
+        "bv": 60
+      },
+      "content_angle": "Pure liquid vanilla extract that delivers authentic flavor without the mess and prep work of vanilla beans",
+      "differentiator": "100% natural spice extracts made from real spices with no artificial additives, eliminating the prep work of scraping vanilla beans while maintaining authentic flavor",
+      "competitor_coverage": {
+        "what_they_cover": [
+          "Vanilla paste with visible seeds",
+          "Textured vanilla products",
+          "Visual appeal in baking"
+        ],
+        "what_they_miss": [
+          "Mess-free application",
+          "Precise measurement capability",
+          "Prep work elimination"
+        ]
+      },
+      "suggested_sections": [
+        "Pure Vanilla Without the Prep Work",
+        "Authentic Flavor vs Visual Appeal",
+        "Precise Measurement Advantages",
+        "Applications in Baking and Beverages",
+        "Natural Extract Quality Standards"
+      ]
+    }
+  ],
+  "created_at": "2026-02-09T06:38:49.063Z"
+}
